@@ -1,0 +1,563 @@
+{
+ "split": {
+  "train": 3404,
+  "val": 766,
+  "test": 930
+ },
+ "protocol": "Retrain the sequence-only neural baselines (CNN and Transformer encoder) on the CLEAN split used everywhere else in the peptide paper.\n\nThe v1 CNN/Transformer (models/transformer_peptide) were trained on contaminated labels and their numbers are invalid. This script trains new ones from scratch with the same rows, the same\nsimilarity-grouped split (seed 13), the same random-fragment negatives and the same sample weights as scripts/benchmark_baselines.py and benchmark_esm_ablation.py. One binary model per taste.\nNothing is chosen on the test split: the epoch and the learning rate / width are chosen on validation average precision; each configuration is run with 3 seeds; the test split is scored once\nfor the validation-selected configuration (all configurations are written to the json).\n\n  python scripts/benchmark_neural.py [--boot 1000] [--seeds 3]\nOutputs results/benchmark/neural_baselines.json and neural_baselines.md.",
+ "tasks": {
+  "kokumi": {
+   "configs": [
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.001,
+     "val_ap": 0.32616615872192206,
+     "test_auc_per_seed": [
+      0.8025283797729619,
+      0.7337461300309598,
+      0.7663054695562436
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.003,
+     "val_ap": 0.3456531340062359,
+     "test_auc_per_seed": [
+      0.7774509803921569,
+      0.7233746130030959,
+      0.7656862745098039
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.32259215703903465,
+     "test_auc_per_seed": [
+      0.7819917440660475,
+      0.7794117647058824,
+      0.7567595459236326
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.003,
+     "val_ap": 0.31559096995722136,
+     "test_auc_per_seed": [
+      0.7811145510835914,
+      0.8254385964912282,
+      0.7695562435500516
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.0003,
+     "val_ap": 0.4116493223732265,
+     "test_auc_per_seed": [
+      0.8506191950464397,
+      0.8221878224974201,
+      0.8109907120743035
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.4177613165123884,
+     "test_auc_per_seed": [
+      0.8117131062951497,
+      0.8478844169246647,
+      0.8127966976264189
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.0003,
+     "val_ap": 0.37548707041876606,
+     "test_auc_per_seed": [
+      0.8264189886480908,
+      0.8296181630546956,
+      0.8308049535603714
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.001,
+     "val_ap": 0.3945001301749312,
+     "test_auc_per_seed": [
+      0.8281217750257999,
+      0.8237358101135192,
+      0.8081011351909184
+     ]
+    }
+   ],
+   "selected": {
+    "cnn": {
+     "width": 32,
+     "lr": 0.003,
+     "epochs": [
+      3,
+      38,
+      3
+     ],
+     "test": {
+      "auc_bg": 0.7369453044375646,
+      "ap_bg": 0.40026116237048065
+     },
+     "auc_ci": [
+      0.6262343658816711,
+      0.8353354399341225
+     ],
+     "auc_single_seed_range": [
+      0.7233746130030959,
+      0.7774509803921569
+     ]
+    },
+    "transformer": {
+     "width": 64,
+     "lr": 0.001,
+     "epochs": [
+      1,
+      6,
+      2
+     ],
+     "test": {
+      "auc_bg": 0.83890608875129,
+      "ap_bg": 0.47749865407415415
+     },
+     "auc_ci": [
+      0.7517394709975137,
+      0.9120698080673119
+     ],
+     "auc_single_seed_range": [
+      0.8117131062951497,
+      0.8478844169246647
+     ]
+    }
+   },
+   "n_test_pos": 38
+  },
+  "umami": {
+   "configs": [
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.001,
+     "val_ap": 0.46700106053972057,
+     "test_auc_per_seed": [
+      0.7816758358019468,
+      0.7613908872901678,
+      0.7496543941317535
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.003,
+     "val_ap": 0.4666586186434865,
+     "test_auc_per_seed": [
+      0.7774157144872337,
+      0.769191705459162,
+      0.7688813654958386
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.47986745310805956,
+     "test_auc_per_seed": [
+      0.7677528565382987,
+      0.7777401608125264,
+      0.7759486528424319
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.003,
+     "val_ap": 0.4621582618923969,
+     "test_auc_per_seed": [
+      0.7548314289744675,
+      0.752983495556496,
+      0.7799266469177599
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.0003,
+     "val_ap": 0.4418086809212352,
+     "test_auc_per_seed": [
+      0.7647058823529411,
+      0.7514459021018478,
+      0.7433347439695304
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.4373668758971212,
+     "test_auc_per_seed": [
+      0.7589645930314571,
+      0.7416419805332204,
+      0.7415432359994357
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.0003,
+     "val_ap": 0.4363757588794422,
+     "test_auc_per_seed": [
+      0.7616589081675835,
+      0.7390464099308787,
+      0.7126675130483848
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.001,
+     "val_ap": 0.4347911307520922,
+     "test_auc_per_seed": [
+      0.7442798702214699,
+      0.744449146565101,
+      0.7449005501481168
+     ]
+    }
+   ],
+   "selected": {
+    "cnn": {
+     "width": 64,
+     "lr": 0.001,
+     "epochs": [
+      7,
+      19,
+      60
+     ],
+     "test": {
+      "auc_bg": 0.7942163915926082,
+      "ap_bg": 0.5187058509528408,
+      "auc_exneg": 0.7888920863309352
+     },
+     "auc_ci": [
+      0.7481447250945302,
+      0.837223837589448
+     ],
+     "auc_single_seed_range": [
+      0.7677528565382987,
+      0.7777401608125264
+     ]
+    },
+    "transformer": {
+     "width": 64,
+     "lr": 0.0003,
+     "epochs": [
+      41,
+      49,
+      3
+     ],
+     "test": {
+      "auc_bg": 0.7775285653829876,
+      "ap_bg": 0.4977555910395687,
+      "auc_exneg": 0.7513669064748202
+     },
+     "auc_ci": [
+      0.733441899755686,
+      0.8176197942471052
+     ],
+     "auc_single_seed_range": [
+      0.7433347439695304,
+      0.7647058823529411
+     ]
+    }
+   },
+   "n_test_pos": 139
+  },
+  "bitter": {
+   "configs": [
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.001,
+     "val_ap": 0.616665694186227,
+     "test_auc_per_seed": [
+      0.9062058823529412,
+      0.9099509803921569,
+      0.9204215686274511
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.003,
+     "val_ap": 0.6239576351534745,
+     "test_auc_per_seed": [
+      0.9058235294117646,
+      0.9056176470588234,
+      0.8758921568627451
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.6397801407424946,
+     "test_auc_per_seed": [
+      0.8944607843137254,
+      0.8961078431372549,
+      0.8762254901960783
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.003,
+     "val_ap": 0.623511870048739,
+     "test_auc_per_seed": [
+      0.9065,
+      0.9115,
+      0.8971862745098038
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.0003,
+     "val_ap": 0.6852945246617747,
+     "test_auc_per_seed": [
+      0.8966764705882352,
+      0.8999803921568628,
+      0.913450980392157
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.6850906768445113,
+     "test_auc_per_seed": [
+      0.8793725490196078,
+      0.9154803921568627,
+      0.9095392156862745
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.0003,
+     "val_ap": 0.6769332743523089,
+     "test_auc_per_seed": [
+      0.8898235294117647,
+      0.9153529411764706,
+      0.9016176470588236
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.001,
+     "val_ap": 0.6881151319075439,
+     "test_auc_per_seed": [
+      0.8819313725490198,
+      0.8454705882352942,
+      0.8881960784313726
+     ]
+    }
+   ],
+   "selected": {
+    "cnn": {
+     "width": 64,
+     "lr": 0.001,
+     "epochs": [
+      10,
+      13,
+      52
+     ],
+     "test": {
+      "auc_bg": 0.8950294117647057,
+      "ap_bg": 0.8204901434375258,
+      "auc_exneg": 0.7765420560747663
+     },
+     "auc_ci": [
+      0.8669681843032158,
+      0.920291646687445
+     ],
+     "auc_single_seed_range": [
+      0.8762254901960783,
+      0.8961078431372549
+     ]
+    },
+    "transformer": {
+     "width": 128,
+     "lr": 0.001,
+     "epochs": [
+      10,
+      58,
+      7
+     ],
+     "test": {
+      "auc_bg": 0.8913725490196078,
+      "ap_bg": 0.8015895610888895,
+      "auc_exneg": 0.7686915887850467
+     },
+     "auc_ci": [
+      0.864235292403117,
+      0.9167188430845116
+     ],
+     "auc_single_seed_range": [
+      0.8454705882352942,
+      0.8881960784313726
+     ]
+    }
+   },
+   "n_test_pos": 200
+  },
+  "sweet": {
+   "configs": [
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.001,
+     "val_ap": 0.20699516754423442,
+     "test_auc_per_seed": [
+      0.7281045751633987,
+      0.7483660130718955,
+      0.7685620915032679
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 32,
+     "lr": 0.003,
+     "val_ap": 0.18884407814535023,
+     "test_auc_per_seed": [
+      0.7415686274509805,
+      0.6964052287581699,
+      0.748562091503268
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.193427178005896,
+     "test_auc_per_seed": [
+      0.734640522875817,
+      0.7631372549019608,
+      0.7616339869281046
+     ]
+    },
+    {
+     "kind": "cnn",
+     "width": 64,
+     "lr": 0.003,
+     "val_ap": 0.18654771168068718,
+     "test_auc_per_seed": [
+      0.7383006535947713,
+      0.7325490196078431,
+      0.7410457516339869
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.0003,
+     "val_ap": 0.2663559328772828,
+     "test_auc_per_seed": [
+      0.7313725490196078,
+      0.7869934640522875,
+      0.765032679738562
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 64,
+     "lr": 0.001,
+     "val_ap": 0.2857118383853923,
+     "test_auc_per_seed": [
+      0.7274509803921569,
+      0.801437908496732,
+      0.7196078431372549
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.0003,
+     "val_ap": 0.30627059149378005,
+     "test_auc_per_seed": [
+      0.7734640522875816,
+      0.6997385620915033,
+      0.7864705882352941
+     ]
+    },
+    {
+     "kind": "transformer",
+     "width": 128,
+     "lr": 0.001,
+     "val_ap": 0.26854492707677036,
+     "test_auc_per_seed": [
+      0.7119607843137256,
+      0.7301960784313726,
+      0.7849673202614379
+     ]
+    }
+   ],
+   "selected": {
+    "cnn": {
+     "width": 32,
+     "lr": 0.001,
+     "epochs": [
+      18,
+      4,
+      3
+     ],
+     "test": {
+      "auc_bg": 0.7507843137254901,
+      "ap_bg": 0.16791604814688088
+     },
+     "auc_ci": [
+      0.6599075741291311,
+      0.8287025360335706
+     ],
+     "auc_single_seed_range": [
+      0.7281045751633987,
+      0.7685620915032679
+     ]
+    },
+    "transformer": {
+     "width": 128,
+     "lr": 0.0003,
+     "epochs": [
+      9,
+      10,
+      2
+     ],
+     "test": {
+      "auc_bg": 0.7494771241830066,
+      "ap_bg": 0.2668611940126983
+     },
+     "auc_ci": [
+      0.6405820654375568,
+      0.8497244946302177
+     ],
+     "auc_single_seed_range": [
+      0.6997385620915033,
+      0.7864705882352941
+     ]
+    }
+   },
+   "n_test_pos": 30
+  }
+ },
+ "seconds": 310
+}

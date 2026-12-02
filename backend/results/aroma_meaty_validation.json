@@ -1,0 +1,160 @@
+{
+ "licence_note": "Research use only. Leffingwell and Arctander are CC-BY-NC; Good Scents is a scraped dump. No data or model is stored in the repository.",
+ "label_definition": {
+  "leffingwell": "meaty OR beefy OR brothy OR chicken",
+  "goodscents": "\\b(meaty|beefy|brothy|bouillon|beef|pork|gravy|meat)\\b|\\bchicken\\b(?! coup)"
+ },
+ "leffingwell_compounds": 3400,
+ "goodscents_compounds": 4077,
+ "internal_cluster_grouped_cv": {
+  "random_forest": {
+   "n": 3400,
+   "positives": 235,
+   "prevalence": 0.0691,
+   "auc": 0.942,
+   "auc_ci95": [
+    0.929,
+    0.955
+   ],
+   "average_precision": 0.519,
+   "average_precision_ci95": [
+    0.458,
+    0.59
+   ]
+  },
+  "contains_sulfur_baseline": {
+   "n": 3400,
+   "positives": 235,
+   "prevalence": 0.0691,
+   "auc": 0.878,
+   "auc_ci95": [
+    0.857,
+    0.9
+   ],
+   "average_precision": 0.332,
+   "average_precision_ci95": [
+    0.294,
+    0.372
+   ]
+  },
+  "n_similarity_clusters": 1753
+ },
+ "external_goodscents": {
+  "all_not_in_training": {
+   "random_forest": {
+    "n": 1723,
+    "positives": 33,
+    "prevalence": 0.0192,
+    "auc": 0.898,
+    "auc_ci95": [
+     0.839,
+     0.95
+    ],
+    "average_precision": 0.206,
+    "average_precision_ci95": [
+     0.123,
+     0.348
+    ]
+   },
+   "contains_sulfur_baseline": {
+    "n": 1723,
+    "positives": 33,
+    "prevalence": 0.0192,
+    "auc": 0.832,
+    "auc_ci95": [
+     0.757,
+     0.906
+    ],
+    "average_precision": 0.109,
+    "average_precision_ci95": [
+     0.062,
+     0.164
+    ]
+   }
+  },
+  "dissimilar_max_tanimoto_below_0.5": {
+   "random_forest": {
+    "n": 785,
+    "positives": 17,
+    "prevalence": 0.0217,
+    "auc": 0.875,
+    "auc_ci95": [
+     0.753,
+     0.958
+    ],
+    "average_precision": 0.235,
+    "average_precision_ci95": [
+     0.095,
+     0.436
+    ]
+   },
+   "contains_sulfur_baseline": {
+    "n": 785,
+    "positives": 17,
+    "prevalence": 0.0217,
+    "auc": 0.801,
+    "auc_ci95": [
+     0.684,
+     0.909
+    ],
+    "average_precision": 0.098,
+    "average_precision_ci95": [
+     0.04,
+     0.172
+    ]
+   }
+  },
+  "n_overlapping_compounds_removed": 2354
+ },
+ "sanity_key_odorants": [
+  {
+   "compound": "2-methyl-3-furanthiol",
+   "score": 0.562,
+   "percentile_among_leffingwell_oof": 0.975,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 1
+  },
+  {
+   "compound": "2-furfurylthiol",
+   "score": 0.628,
+   "percentile_among_leffingwell_oof": 0.987,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 0
+  },
+  {
+   "compound": "methional",
+   "score": 0.298,
+   "percentile_among_leffingwell_oof": 0.912,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 1
+  },
+  {
+   "compound": "bis(2-methyl-3-furyl) disulfide",
+   "score": 0.744,
+   "percentile_among_leffingwell_oof": 0.996,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 1
+  },
+  {
+   "compound": "12-methyltridecanal",
+   "score": 0.05,
+   "percentile_among_leffingwell_oof": 0.751,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 1
+  },
+  {
+   "compound": "hexanal (lipid off-note, expected NOT meaty)",
+   "score": 0.018,
+   "percentile_among_leffingwell_oof": 0.566,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 0
+  },
+  {
+   "compound": "vanillin (expected NOT meaty)",
+   "score": 0.004,
+   "percentile_among_leffingwell_oof": 0.252,
+   "source": "out-of-fold (in Leffingwell)",
+   "leffingwell_label_meat_like": 0
+  }
+ ]
+}

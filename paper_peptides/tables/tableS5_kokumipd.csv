@@ -1,0 +1,3 @@
+Model,AUC,AP
+SAVOUR model (kokumi),0.842,0.492
+KokumiPD GNN,0.601,0.114

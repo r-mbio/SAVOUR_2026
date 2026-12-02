@@ -1,0 +1,23 @@
+li2002 | doi:10.1073/pnas.072090199 | Li | 2002
+uniprot2023 | doi:10.1093/nar/gkac1052 |  | 2022
+tuwani2019 | BitterSweet building machine learning models for predicting the bitter and sweet taste of small molecules Scientific Reports | Tuwani | 2019
+dagan2017 | BitterPredict a tool to predict bitterness of molecules based on their chemical structure Scientific Reports | Dagan-Wiener | 2017
+umpred2021 | UMPred-FRL: a new approach for accurate prediction of umami peptides using feature representation learning | Charoenkwan | 2021
+ibitterfuse | iBitter-Fuse: a novel sequence-based bitter peptide predictor by fusing multi-view features | Charoenkwan | 2021
+umamimrnn | Umami-MRNN: deep learning-based prediction of umami peptide using RNN and MLP | Wang | 2021
+virtuousumami | VirtuousUmami: a machine learning model for umami peptides | Zhang | 2022
+bertumami | Prediction of umami peptides based on BERT / transformer features | Jiang | 2022
+umamiscm | doi:10.1021/acs.jafc.0c05360 | Charoenkwan | 2020
+zhang2017umami | Novel umami ingredients: umami peptides and their taste | Zhang | 2017
+yu2018umami | Umami taste peptides: sources screening and mechanism review food | Yu | 2018
+zhang2019kokumi | Kokumi peptides review gamma-glutamyl peptides taste enhancing | Zhang | 2019
+kimlichan2006 | Quantitative structure-activity relationship of bitter peptides | Kim | 2006
+ney1979 | Bitterness of peptides: amino acid composition and chain length | Ney | 1979
+fu2019 | Enzymatic hydrolysis flavour plant protein hydrolysates umami bitterness review | Fu | 2019
+lacroix2012 | Evaluation of the potential of dietary proteins as precursors of dipeptidyl peptidase (DPP)-IV inhibitors by an in silico approach | Lacroix | 2012
+rivero2020 | In silico hydrolysis bioactive peptides release proteolysis simulation food | Rivero-Pino | 2020
+gasteiger2005 | Protein identification and analysis tools on the ExPASy server | Gasteiger | 2005
+shewry1995 | Seed storage proteins: structures and biosynthesis | Shewry | 1995
+mottram1998 | Flavour formation in meat and meat products: a review | Mottram | 1998
+lee2023 | A principal odor map unifies diverse tasks in olfactory perception | Lee | 2023
+guo2017 | On calibration of modern neural networks | Guo | 2017

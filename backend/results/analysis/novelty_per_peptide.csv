@@ -1,0 +1,358 @@
+sequence,length,novelty_class,nearest_known,nearest_similarity,nearest_known_tastes,p_chance_similarity,related_known,exact_known_tastes,n_runs,best_rank
+ADA,3,known (exact literature match),ADA,1.0,umami,0.0,QAEADAR,umami,1,21
+ADAD,4,sub/superstring of a known peptide,ADA,0.75,umami,0.264,ADA,,1,19
+ADC,3,known (exact literature match),ADC,1.0,umami,0.0,,umami,1,23
+AEGEA,5,novel (similarity within chance),AEA,0.6,umami,0.516,,,1,4
+AEGEASEQ,8,novel (similarity within chance),GETGEAGER,0.556,sweet;umami,0.064,,,1,13
+AEGEASRQ,8,novel (similarity within chance),EGELPR,0.5,umami,0.468,,,1,9
+AMED,4,novel (similarity within chance),AED,0.75,umami,0.264,,,2,21
+ARELEE,6,novel (similarity within chance),EEE,0.5,kokumi;umami,0.856,,,1,8
+ASEQ,4,novel (similarity within chance),AE,0.5,umami,0.996,,,1,3
+ATEE,4,novel (similarity within chance),AE,0.5,umami,0.996,,,1,23
+CCE,3,novel (similarity within chance),CE,0.667,umami,0.9,,,1,2
+CDPD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,1,21
+CED,3,novel (similarity within chance),CE,0.667,umami,0.9,,,1,4
+CEE,3,novel (similarity within chance),CE,0.667,umami,0.9,,,1,19
+CEME,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,2
+CGDE,4,novel (similarity within chance),KGDE,0.75,umami,0.264,,,1,15
+DAAE,4,novel (similarity within chance),DAE,0.75,umami,0.264,,,1,25
+DACMDA,6,novel (similarity within chance),ADA,0.5,umami,0.856,,,2,2
+DADE,4,sub/superstring of a known peptide,ADE,0.75,sweet;umami,0.264,ADE,,1,20
+DAMK,4,novel (similarity within chance),NAMK,0.75,umami,0.264,,,1,14
+DAQR,4,novel (similarity within chance),DQR,0.75,umami,0.264,,,1,19
+DASE,4,novel (similarity within chance),DAE,0.75,umami,0.264,,,1,12
+DATE,4,known (exact literature match),DATE,1.0,umami,0.0,DAT,umami,1,6
+DCA,3,scramble of a known peptide,DA,0.667,umami,0.9,ADC,,1,10
+DCD,3,novel (similarity within chance),DD,0.667,umami,0.9,,,1,7
+DCDADY,6,novel (similarity within chance),DDD,0.5,umami,0.856,,,1,16
+DCDE,4,novel (similarity within chance),DDE,0.75,umami,0.264,,,2,3
+DCE,3,novel (similarity within chance),CE,0.667,umami,0.9,,,2,3
+DCEF,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,18
+DCEV,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,5
+DCGA,4,scramble of a known peptide,DCG,0.75,umami,0.264,AGCD;DCG,,1,3
+DCVE,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,9
+DDAER,5,sub/superstring of a known peptide,LDDALR,0.667,umami,0.036,DAE,,1,19
+DDDDE,5,sub/superstring of a known peptide,DDDD,0.8,umami,0.02,DDD;DDDD;DDE,,2,8
+DDE,3,known (exact literature match),DDE,1.0,umami,0.0,ALVDDDEWGKE;AMDDDEADLLLLAM;DED,umami,2,18
+DDEA,4,sub/superstring of a known peptide,DDE,0.75,umami,0.264,AMDDDEADLLLLAM;DDE,,1,11
+DDEDE,5,sub/superstring of a known peptide,EDEDE,0.8,umami,0.02,DDE;DED;EDE,,3,6
+DDEE,4,scramble of a known peptide,EDDEE,0.8,umami,0.0,DDE;DEE;DEED,,1,11
+DDSE,4,novel (similarity within chance),DDE,0.75,umami,0.264,,,1,22
+DE,2,known (exact literature match),DE,1.0,umami,0.0,ED,umami,1,4
+DEAK,4,sub/superstring of a known peptide,DEK,0.75,umami,0.264,EAK,,1,19
+DEAKE,5,sub/superstring of a known peptide,DAE,0.6,umami,0.516,EAK,,1,23
+DEDAK,5,sub/superstring of a known peptide,DED,0.6,umami,0.516,DED,,1,9
+DEDDE,5,sub/superstring of a known peptide,DELDFE,0.667,kokumi;umami,0.036,DDE;DED;EDD,,3,3
+DEDE,4,scramble of a known peptide,EDEDE,0.8,umami,0.0,DED;DEDEQPRPIP;DEED,,3,6
+DEDEEEEG,8,sub/superstring of a known peptide,EEEEEF,0.625,kokumi,0.036,DED;DEE;EDE,,1,2
+DEE,3,known (exact literature match),DEE,1.0,umami,0.0,AQKDEEKME;DEED;DEELNKLL,umami,5,1
+DEEA,4,sub/superstring of a known peptide,DEE,0.75,umami,0.264,DEE;FLNQDEEAR,,1,14
+DEEWR,5,sub/superstring of a known peptide,DEE,0.6,umami,0.516,DEE,,2,9
+DEGE,4,sub/superstring of a known peptide,DEE,0.75,umami,0.264,DEGEQPRPFP;EDEGEQPRPF,,1,24
+DEGK,4,scramble of a known peptide,DEK,0.75,umami,0.264,KGDE,,1,16
+DEGSE,5,sub/superstring of a known peptide,EEGSE,0.8,kokumi;umami,0.02,EGS,,2,8
+DEK,3,known (exact literature match),DEK,1.0,umami,0.0,AFDEK;DSTDEKFLR;VEDEDEKPKEK,umami,4,16
+DEKE,4,sub/superstring of a known peptide,DEE,0.75,umami,0.264,DEK,,1,10
+DER,3,sub/superstring of a known peptide,DERF,0.75,sweet;umami,0.092,DERF,,6,1
+DGA,3,scramble of a known peptide,DA,0.667,umami,0.9,DAG;FGDGAP;FSGLDGAK,,3,13
+DGCD,4,sub/superstring of a known peptide,DGC,0.75,sweet;umami,0.264,DGC,,1,6
+DGD,3,sub/superstring of a known peptide,DD,0.667,umami,0.9,YKCKDGDLR,,1,10
+DGDE,4,close to a known peptide (beyond chance),DGSDE,0.8,umami,0.0,,,1,12
+DGDK,4,novel (similarity within chance),DGSDE,0.6,umami,0.38,,,1,16
+DGEK,4,scramble of a known peptide,DEK,0.75,umami,0.264,DGEKVDFDD;KGDE,,2,8
+DGKE,4,scramble of a known peptide,DGSDE,0.6,umami,0.38,KGDE,,2,8
+DGME,4,novel (similarity within chance),DGSDE,0.6,umami,0.38,,,1,25
+DGQE,4,novel (similarity within chance),DGSDE,0.6,umami,0.38,,,1,18
+DGTE,4,novel (similarity within chance),DATE,0.75,umami,0.264,,,2,16
+DGTMG,5,novel (similarity within chance),DGG,0.6,umami,0.516,,,1,8
+DHEE,4,novel (similarity within chance),DEE,0.75,umami,0.264,,,1,25
+DHMD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,2,8
+DKDE,4,novel (similarity within chance),DDE,0.75,umami,0.264,,,1,21
+DKE,3,scramble of a known peptide,DE,0.667,umami,0.9,DEK;HEEDKEGE;HGEDKEGE,,1,20
+DLKE,4,novel (similarity within chance),DE,0.5,umami,0.996,,,1,12
+DMA,3,sub/superstring of a known peptide,DA,0.667,umami,0.9,QAEADMAR,,1,14
+DMD,3,novel (similarity within chance),DD,0.667,umami,0.9,,,1,22
+DMRA,4,novel (similarity within chance),DLRAD,0.6,umami,0.38,,,1,11
+DNM,3,novel (similarity within chance),DM,0.667,bitter,0.9,,,1,12
+DPSGQV,6,sub/superstring of a known peptide,DGV,0.5,umami,0.856,PSG,,1,10
+DQCE,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,5
+DQDE,4,novel (similarity within chance),DDE,0.75,umami,0.264,,,3,2
+DQEE,4,novel (similarity within chance),DEE,0.75,umami,0.264,,,1,10
+DQEK,4,scramble of a known peptide,DEK,0.75,umami,0.264,EDQK,,1,9
+DQGD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,1,14
+DQGSCG,6,novel (similarity within chance),DCG,0.5,umami,0.856,,,2,13
+DRE,3,sub/superstring of a known peptide,DE,0.667,umami,0.9,DREKFDE,,1,24
+DREER,5,novel (similarity within chance),DEE,0.6,umami,0.516,,,1,22
+DSAV,4,known (exact literature match),DSAV,1.0,kokumi,0.0,,kokumi,1,18
+DSDE,4,close to a known peptide (beyond chance),DGSDE,0.8,umami,0.0,,,1,7
+DSE,3,scramble of a known peptide,DE,0.667,umami,0.9,DES,,3,4
+DSEA,4,novel (similarity within chance),DA,0.5,umami,0.996,,,2,1
+DSEDE,5,sub/superstring of a known peptide,DDE,0.6,umami,0.516,EDE,,1,22
+DSEE,4,sub/superstring of a known peptide,DEE,0.75,umami,0.264,SEE,,4,2
+DSGD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,1,13
+DSGE,4,novel (similarity within chance),DGSDE,0.6,umami,0.38,,,1,15
+DSQE,4,sub/superstring of a known peptide,DSQ,0.75,umami,0.264,DSQ,,1,10
+DSRE,4,novel (similarity within chance),DGSDE,0.6,umami,0.38,,,1,24
+DSVA,4,scramble of a known peptide,DA,0.5,umami,0.996,DSAV,,1,8
+DTAE,4,scramble of a known peptide,DAE,0.75,umami,0.264,DATE,,2,13
+DTE,3,novel (similarity within chance),DATE,0.75,umami,0.092,,,2,21
+DTGD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,1,7
+DVGK,4,sub/superstring of a known peptide,EVGGK,0.6,kokumi,0.38,MAASGDVGK,,1,21
+DVGRA,5,novel (similarity within chance),DGGRYY,0.5,bitter;umami,0.708,,,1,6
+DVGSA,5,novel (similarity within chance),DEESLA,0.5,bitter;sweet,0.708,,,1,3
+DVGSE,5,novel (similarity within chance),DGSDE,0.6,umami,0.516,,,2,15
+DVSA,4,scramble of a known peptide,DA,0.5,umami,0.996,DSAV,,2,1
+DVSAKCR,7,novel (similarity within chance),DSAV,0.429,kokumi,0.964,,,1,5
+EA,2,known (exact literature match),EA,1.0,sweet;umami,0.0,AE,sweet;umami,1,12
+EACRQV,6,novel (similarity within chance),EAGIQ,0.5,sweet;umami,0.856,,,1,11
+EADA,4,sub/superstring of a known peptide,ADA,0.75,umami,0.264,ADA;QAEADAR,,1,13
+EAEA,4,sub/superstring of a known peptide,AEA,0.75,umami,0.264,AEA,,1,9
+EAGR,4,novel (similarity within chance),EAGIQ,0.6,sweet;umami,0.38,,,1,23
+EAIR,4,sub/superstring of a known peptide,EAI,0.75,kokumi,0.264,EAI,,1,8
+EAMAPKHK,8,sub/superstring of a known peptide,DALAHK,0.5,umami,0.468,APK,,1,9
+EASA,4,sub/superstring of a known peptide,EESLA,0.6,umami,0.38,AEASALR,,1,17
+EASL,4,scramble of a known peptide,EESLA,0.6,umami,0.38,ESLA,,1,25
+EASR,4,novel (similarity within chance),AEASALR,0.571,umami,0.396,,,1,2
+EASY,4,novel (similarity within chance),ESY,0.75,kokumi,0.264,,,2,6
+EATG,4,novel (similarity within chance),ETG,0.75,kokumi,0.264,,,2,9
+EATMG,5,novel (similarity within chance),ETG,0.6,kokumi,0.516,,,1,17
+EAV,3,sub/superstring of a known peptide,AV,0.667,bitter;kokumi,0.9,AEEHVEAVN;DEAVARGATF;EAVEKPQS,,2,12
+ECA,3,novel (similarity within chance),EA,0.667,sweet;umami,0.9,,,1,10
+ECD,3,novel (similarity within chance),EC,0.667,kokumi,0.9,,,2,4
+ECDG,4,novel (similarity within chance),ECG,0.75,kokumi;umami,0.264,,,1,6
+ECDP,4,novel (similarity within chance),DP,0.5,kokumi;umami,0.996,,,1,11
+ECDW,4,novel (similarity within chance),EC,0.5,kokumi,0.996,,,1,7
+ECE,3,novel (similarity within chance),CE,0.667,umami,0.9,,,2,10
+ECER,4,novel (similarity within chance),ESTER,0.6,kokumi,0.38,,,1,12
+ECHP,4,sub/superstring of a known peptide,ECH,0.75,sweet;umami,0.264,ECH,,1,18
+ECIR,4,novel (similarity within chance),EC,0.5,kokumi,0.996,,,1,15
+ECK,3,novel (similarity within chance),EC,0.667,kokumi,0.9,,,1,13
+ECMMHD,6,novel (similarity within chance),ECH,0.5,sweet;umami,0.856,,,1,1
+ECQE,4,novel (similarity within chance),EQE,0.75,umami,0.264,,,2,7
+ECV,3,scramble of a known peptide,EC,0.667,kokumi,0.9,EVC,,1,8
+ECY,3,sub/superstring of a known peptide,EC,0.667,kokumi,0.9,NALKSVECYDAR,,1,22
+ED,2,known (exact literature match),ED,1.0,sweet;umami,0.0,DE,sweet;umami,1,5
+EDA,3,scramble of a known peptide,EDAP,0.75,sweet;umami,0.092,ADE;AED;DAE,,1,20
+EDCDA,5,novel (similarity within chance),EDD,0.6,umami,0.516,,,1,1
+EDCP,4,novel (similarity within chance),EDAP,0.75,sweet;umami,0.264,,,1,21
+EDDK,4,sub/superstring of a known peptide,EDD,0.75,umami,0.264,EDD,,2,13
+EDEEEKQK,8,sub/superstring of a known peptide,VEDEDEKPKEK,0.545,umami,0.068,DEE;EDE;EEE,,1,16
+EDGDGA,6,sub/superstring of a known peptide,DGG,0.5,umami,0.856,EDG;GDG,,1,9
+EDHK,4,novel (similarity within chance),EDQK,0.75,umami,0.264,,,1,14
+EDK,3,scramble of a known peptide,EDQK,0.75,umami,0.092,DEK;HEEDKEGE;HGEDKEGE,,1,24
+EDKKE,5,novel (similarity within chance),EDE,0.6,umami,0.516,,,2,8
+EDME,4,novel (similarity within chance),EDE,0.75,umami,0.264,,,1,24
+EDQDE,5,close to a known peptide (beyond chance),EDEDE,0.8,umami,0.02,,,1,25
+EDQK,4,known (exact literature match),EDQK,1.0,umami,0.0,,umami,1,12
+EDR,3,novel (similarity within chance),DR,0.667,bitter;umami,0.9,,,3,4
+EDRK,4,novel (similarity within chance),EDQK,0.75,umami,0.264,,,1,19
+EDSE,4,novel (similarity within chance),EDE,0.75,umami,0.264,,,1,12
+EDSEDEK,7,sub/superstring of a known peptide,EDEDE,0.714,umami,0.0,DEK;EDE,,1,17
+EDSK,4,novel (similarity within chance),EDQK,0.75,umami,0.264,,,1,7
+EDTAK,5,sub/superstring of a known peptide,EAK,0.6,kokumi,0.516,QTFNTEEDTAK,,2,2
+EDV,3,known (exact literature match),EDV,1.0,umami,0.0,EDVHTK;EVD;IQKEDVPS,umami,1,24
+EDVG,4,sub/superstring of a known peptide,EDG,0.75,umami,0.264,EDV,,1,25
+EE,2,known (exact literature match),EE,1.0,kokumi;sweet;umami,0.0,,kokumi;sweet;umami,1,20
+EECEEG,6,novel (similarity within chance),EEEE,0.667,kokumi;umami,0.076,,,1,22
+EEDEG,5,sub/superstring of a known peptide,EEDE,0.8,umami,0.02,EDE;EED;EEDE,,1,18
+EEEK,4,sub/superstring of a known peptide,EQEEK,0.8,umami,0.0,EEE;EEK,,1,21
+EEESQR,6,sub/superstring of a known peptide,EEEQ,0.667,umami,0.076,EEE,,2,13
+EEGNK,5,close to a known peptide (beyond chance),EEGSK,0.8,kokumi,0.02,,,1,12
+EEGSK,5,known (exact literature match),EEGSK,1.0,kokumi,0.0,EGS;QEEGSK,kokumi,3,4
+EEK,3,known (exact literature match),EEK,1.0,kokumi;umami,0.0,AQKDEEKME;EATLWDMEEK;EEGEEK,kokumi;umami,1,3
+EEKR,4,sub/superstring of a known peptide,EEK,0.75,kokumi;umami,0.264,EEK,,2,15
+EEL,3,known (exact literature match),EEL,1.0,kokumi;umami,0.0,DEELNKLL;EELK;EELNVPG,kokumi;umami,1,16
+EELSK,5,sub/superstring of a known peptide,EELK,0.8,kokumi,0.02,EEL;ELSK,,1,18
+EERDA,5,novel (similarity within chance),EED,0.6,umami,0.516,,,2,17
+EERK,4,novel (similarity within chance),EEK,0.75,kokumi;umami,0.264,,,1,17
+EERTK,5,novel (similarity within chance),EEK,0.6,kokumi;umami,0.516,,,2,10
+EEVA,4,sub/superstring of a known peptide,EEVK,0.75,kokumi,0.264,RKYEEVAR,,1,12
+EEVKA,5,sub/superstring of a known peptide,EEVK,0.8,kokumi,0.02,EEVK;EVK,,2,5
+EGD,3,scramble of a known peptide,ED,0.667,sweet;umami,0.9,DEGDLDF;EDG;FREGDL,,1,22
+EGEA,4,novel (similarity within chance),EGA,0.75,umami,0.264,,,2,4
+EGEASEQL,8,novel (similarity within chance),EEGSE,0.5,kokumi;umami,0.468,,,2,17
+EGGD,4,sub/superstring of a known peptide,EGG,0.75,bitter,0.264,EGG,,1,20
+EGGDA,5,sub/superstring of a known peptide,EGA,0.6,umami,0.516,EGG,,1,6
+EGHA,4,novel (similarity within chance),EGA,0.75,umami,0.264,,,1,20
+EGHMQK,6,novel (similarity within chance),EDQK,0.5,umami,0.856,,,1,7
+EGIR,4,novel (similarity within chance),EAGIQ,0.6,sweet;umami,0.38,,,1,7
+EGKA,4,novel (similarity within chance),EGA,0.75,umami,0.264,,,1,15
+EGSA,4,sub/superstring of a known peptide,EGA,0.75,umami,0.264,EGS,,1,14
+EGSE,4,scramble of a known peptide,EEGSE,0.8,kokumi;umami,0.0,EEGSE;EEGSEK;EGS,,1,20
+EGSMG,5,sub/superstring of a known peptide,EGG,0.6,bitter,0.516,EGS,,1,18
+EGTV,4,novel (similarity within chance),EGTAG,0.6,umami,0.38,,,2,9
+EGVQEA,6,novel (similarity within chance),EGA,0.5,umami,0.856,,,1,17
+EHA,3,sub/superstring of a known peptide,LEHA,0.75,umami,0.092,EHAMLN;LEHA,,1,16
+EIKE,4,sub/superstring of a known peptide,EIK,0.75,kokumi,0.264,EIK,,1,20
+EIMR,4,sub/superstring of a known peptide,EIM,0.75,kokumi,0.264,EIM,,1,15
+EISK,4,novel (similarity within chance),EIK,0.75,kokumi,0.264,,,1,5
+EKE,3,scramble of a known peptide,EE,0.667,kokumi;sweet;umami,0.9,AMKLEKENAL;EEK;KEE,,2,17
+EKLG,4,novel (similarity within chance),EG,0.5,kokumi;sweet;umami,0.996,,,1,14
+EKSE,4,scramble of a known peptide,ESE,0.75,kokumi;umami,0.264,SEEK,,1,13
+ELEA,4,novel (similarity within chance),ELEEL,0.6,bitter,0.38,,,1,17
+ELK,3,sub/superstring of a known peptide,EELK,0.75,kokumi,0.092,AVLEEAQKVELK;EELK,,1,13
+ELQELQER,8,novel (similarity within chance),ELEEL,0.5,bitter,0.468,,,1,19
+ELSA,4,scramble of a known peptide,ELSK,0.75,kokumi,0.264,ESLA,,1,12
+ELSK,4,known (exact literature match),ELSK,1.0,kokumi,0.0,DVELSK;GKEKVNELSK;KENINELSK,kokumi,2,1
+EMDK,4,novel (similarity within chance),EEDGK,0.6,sweet;umami,0.38,,,2,10
+EMDR,4,novel (similarity within chance),DR,0.5,bitter;umami,0.996,,,1,15
+EMEK,4,scramble of a known peptide,EEK,0.75,kokumi;umami,0.264,EEMK,,1,25
+EMKE,4,scramble of a known peptide,EMGPE,0.6,umami,0.38,EEMK,,1,20
+EMMA,4,novel (similarity within chance),EA,0.5,sweet;umami,0.996,,,3,13
+EMTE,4,novel (similarity within chance),EMGPE,0.6,umami,0.38,,,2,17
+EMTG,4,novel (similarity within chance),ETG,0.75,kokumi,0.264,,,2,12
+EMTGQA,6,novel (similarity within chance),EGA,0.5,umami,0.856,,,1,9
+ENCA,4,novel (similarity within chance),EA,0.5,sweet;umami,0.996,,,1,7
+ENEK,4,sub/superstring of a known peptide,EEK,0.75,kokumi;umami,0.264,ENE,,1,24
+ENGE,4,sub/superstring of a known peptide,ENE,0.75,umami,0.264,ENG,,1,25
+ENL,3,known (exact literature match),ENL,1.0,kokumi,0.0,KTDLNFENL;NENLL;NMAINPSKENL,kokumi,1,15
+ENME,4,novel (similarity within chance),ENE,0.75,umami,0.264,,,1,20
+ENV,3,scramble of a known peptide,EN,0.667,kokumi;umami,0.9,EVN,,1,6
+EQA,3,sub/superstring of a known peptide,EA,0.667,sweet;umami,0.9,AREALQELGEQAK;AREIALQELGEQAK,,3,11
+EQDE,4,novel (similarity within chance),EDE,0.75,umami,0.264,,,3,16
+EQDKE,5,novel (similarity within chance),EDE,0.6,umami,0.516,,,1,18
+EQGD,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,15
+EQGKQP,6,novel (similarity within chance),EQGGEQG,0.571,bitter,0.152,,,1,22
+EQGQP,5,novel (similarity within chance),EQQQQ,0.6,umami,0.516,,,1,17
+EQGWCR,6,novel (similarity within chance),EQGGEQG,0.429,bitter,0.936,,,1,19
+EQSRR,5,novel (similarity within chance),AEASALR,0.429,umami,0.896,,,1,18
+EQV,3,scramble of a known peptide,EQ,0.667,umami,0.9,AMLEQVAMTDK;EVQ;RLGSSEVEQVQ,,1,22
+ERSE,4,novel (similarity within chance),ESE,0.75,kokumi;umami,0.264,,,2,23
+ERSSE,5,novel (similarity within chance),TESSSE,0.667,kokumi;umami,0.036,,,1,18
+ERVFDG,6,sub/superstring of a known peptide,EDG,0.5,umami,0.856,RVF,,1,20
+ESA,3,novel (similarity within chance),ESLA,0.75,umami,0.092,,,1,25
+ESAE,4,novel (similarity within chance),ESE,0.75,kokumi;umami,0.264,,,2,4
+ESD,3,scramble of a known peptide,ED,0.667,sweet;umami,0.9,DES;REESDFQSSF;RGENESDEFGAIVT,,1,15
+ESDR,4,novel (similarity within chance),ESTER,0.6,kokumi,0.38,,,1,6
+ESE,3,known (exact literature match),ESE,1.0,kokumi;umami,0.0,AADESERM;HEKLSEESEE;PKESEKPN,kokumi;umami,9,3
+ESEA,4,sub/superstring of a known peptide,ESE,0.75,kokumi;umami,0.264,ESE,,2,1
+ESEK,4,scramble of a known peptide,EEK,0.75,kokumi;umami,0.264,ESE;PKESEKPN;SEEK,,1,21
+ESENR,5,sub/superstring of a known peptide,ESE,0.6,kokumi;umami,0.516,ESE,,2,1
+ESFGVA,6,sub/superstring of a known peptide,EGA,0.5,umami,0.856,SFG,,1,18
+ESGA,4,sub/superstring of a known peptide,EGA,0.75,umami,0.264,TGESGAGKTVNTKR,,1,2
+ESGD,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,6
+ESGDMG,6,novel (similarity within chance),EDG,0.5,umami,0.856,,,1,20
+ESHG,4,novel (similarity within chance),EG,0.5,kokumi;sweet;umami,0.996,,,1,21
+ESHV,4,novel (similarity within chance),ESV,0.75,umami,0.264,,,1,3
+ESITR,5,novel (similarity within chance),ESTER,0.6,kokumi,0.516,,,2,6
+ESKL,4,scramble of a known peptide,ESKIL,0.8,umami,0.0,ELSK,,1,6
+ESL,3,scramble of a known peptide,ESLA,0.75,umami,0.092,DEESLA;DQEDDLDESLIGVK;DQEDLDESLIGVK,,1,7
+ESLA,4,known (exact literature match),ESLA,1.0,umami,0.0,DEESLA;EESLA;KGDEESLA,umami,3,2
+ESLRA,5,close to a known peptide (beyond chance),ESLA,0.8,umami,0.02,,,1,21
+ESQE,4,novel (similarity within chance),EQE,0.75,umami,0.264,,,5,7
+ESQK,4,novel (similarity within chance),EDQK,0.75,umami,0.264,,,2,10
+ESQR,4,novel (similarity within chance),ESTER,0.6,kokumi,0.38,,,1,14
+ESSA,4,novel (similarity within chance),ESLA,0.75,umami,0.264,,,1,11
+ESSE,4,novel (similarity within chance),ESE,0.75,kokumi;umami,0.264,,,1,4
+ESSSY,5,novel (similarity within chance),TESSSE,0.667,kokumi;umami,0.036,,,1,24
+ESTV,4,novel (similarity within chance),ESV,0.75,umami,0.264,,,1,1
+ESV,3,known (exact literature match),ESV,1.0,umami,0.0,DLSESV;EVS;VES,umami,5,2
+ESY,3,known (exact literature match),ESY,1.0,kokumi,0.0,,kokumi,1,19
+ET,2,known (exact literature match),ET,1.0,kokumi;umami,0.0,TE,kokumi;umami,1,19
+ETA,3,scramble of a known peptide,EA,0.667,sweet;umami,0.9,TEA,,1,14
+ETCL,4,novel (similarity within chance),ETL,0.75,kokumi,0.264,,,1,12
+ETD,3,novel (similarity within chance),ED,0.667,sweet;umami,0.9,,,1,16
+ETDG,4,novel (similarity within chance),EDG,0.75,umami,0.264,,,1,19
+ETDK,4,novel (similarity within chance),EEDGK,0.6,sweet;umami,0.38,,,2,20
+ETEG,4,novel (similarity within chance),ETG,0.75,kokumi,0.264,,,1,18
+ETGD,4,sub/superstring of a known peptide,ETG,0.75,kokumi,0.264,ETG,,1,7
+ETGE,4,sub/superstring of a known peptide,ETG,0.75,kokumi,0.264,ETG;GETGEAGER;GETGEAGERG,,2,16
+ETK,3,sub/superstring of a known peptide,EK,0.667,kokumi;umami,0.9,TETKTFTLK,,1,11
+ETL,3,known (exact literature match),ETL,1.0,kokumi,0.0,DETL;KETLEQEKSG;RDETLDDW,kokumi,1,23
+ETMD,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,11
+ETME,4,novel (similarity within chance),EE,0.5,kokumi;sweet;umami,0.996,,,1,19
+ETRDR,5,novel (similarity within chance),VYETPDR,0.571,umami,0.536,,,2,4
+ETRMA,5,novel (similarity within chance),EGA,0.4,umami,1.0,,,1,18
+ETRRKW,6,novel (similarity within chance),ERRY,0.5,umami,0.856,,,1,5
+ETTDSF,6,novel (similarity within chance),EDF,0.5,umami,0.856,,,1,23
+ETTVF,5,novel (similarity within chance),EVF,0.6,kokumi,0.516,,,1,9
+ETV,3,scramble of a known peptide,ET,0.667,kokumi;umami,0.9,EVT,,1,13
+EVAA,4,novel (similarity within chance),AA,0.5,sweet,0.996,,,1,16
+EVCE,4,sub/superstring of a known peptide,EVC,0.75,kokumi;umami,0.264,EVC,,2,17
+EVDA,4,sub/superstring of a known peptide,EVD,0.75,kokumi,0.264,EVD,,1,22
+EVEV,4,sub/superstring of a known peptide,EVE,0.75,kokumi,0.264,EVE;VEV,,1,13
+EVGA,4,sub/superstring of a known peptide,EGA,0.75,umami,0.264,EVG,,1,10
+EVIR,4,novel (similarity within chance),EVR,0.75,kokumi,0.264,,,1,10
+EVMCD,5,sub/superstring of a known peptide,EVC,0.6,kokumi;umami,0.516,EVM,,2,2
+EVQR,4,sub/superstring of a known peptide,EVQ,0.75,kokumi,0.264,EVQ,,1,13
+EVRK,4,sub/superstring of a known peptide,EVK,0.75,kokumi,0.264,EVR,,1,8
+EVSA,4,sub/superstring of a known peptide,EVS,0.75,kokumi,0.264,EVS,,1,14
+EVTA,4,sub/superstring of a known peptide,EVT,0.75,kokumi,0.264,EVT,,1,7
+GDA,3,scramble of a known peptide,DA,0.667,umami,0.9,DAG;SGDAW,,1,8
+GEASE,5,novel (similarity within chance),ESE,0.6,kokumi;umami,0.516,,,1,7
+GKDE,4,scramble of a known peptide,DGSDE,0.6,umami,0.38,KGDE,,1,4
+HDE,3,novel (similarity within chance),DE,0.667,umami,0.9,,,1,22
+KEDE,4,sub/superstring of a known peptide,EDE,0.75,umami,0.264,EDE,,1,15
+KGDE,4,known (exact literature match),KGDE,1.0,umami,0.0,KGD;KGDEE;KGDEESLA,umami,1,19
+LRTMRGR,7,novel (similarity within chance),GATGRDGAR,0.444,sweet,0.528,,,1,6
+MCDE,4,novel (similarity within chance),CE,0.5,umami,0.996,,,2,1
+MDE,3,novel (similarity within chance),DE,0.667,umami,0.9,,,2,16
+MDED,4,sub/superstring of a known peptide,DED,0.75,umami,0.264,DED,,1,9
+MEKE,4,scramble of a known peptide,EE,0.5,kokumi;sweet;umami,0.996,EEMK,,1,11
+MGCTEE,6,novel (similarity within chance),KGDEE,0.5,sweet;umami,0.856,,,1,5
+MMAE,4,novel (similarity within chance),AE,0.5,umami,0.996,,,1,24
+MNEE,4,novel (similarity within chance),FNKEE,0.6,umami,0.38,,,1,18
+MSE,3,novel (similarity within chance),ME,0.667,bitter;sweet;umami,0.9,,,2,13
+MSEL,4,novel (similarity within chance),EL,0.5,kokumi;sweet;umami,0.996,,,1,10
+MTED,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,22
+NDE,3,novel (similarity within chance),DE,0.667,umami,0.9,,,1,20
+NE,2,known (exact literature match),NE,1.0,umami,0.0,EN,umami,1,8
+NRDE,4,novel (similarity within chance),FRDEH,0.6,umami,0.38,,,1,24
+QCD,3,novel (similarity within chance),QD,0.667,umami,0.9,,,1,23
+QD,2,known (exact literature match),QD,1.0,umami,0.0,,umami,1,14
+QDEDE,5,sub/superstring of a known peptide,EDEDE,0.8,umami,0.02,DED;EDE,,2,11
+QDKE,4,scramble of a known peptide,DE,0.5,umami,0.996,EDQK,,1,7
+QDQD,4,novel (similarity within chance),DD,0.5,umami,0.996,,,1,22
+QEQQF,5,novel (similarity within chance),IQKELQF,0.571,bitter;umami,0.536,,,1,25
+QPEVMGV,7,sub/superstring of a known peptide,PEDVIMGAF,0.444,umami,0.528,EVM;PEV,,1,10
+QQDE,4,novel (similarity within chance),DE,0.5,umami,0.996,,,1,24
+QQSGQEK,7,novel (similarity within chance),QEEK,0.429,umami,0.964,,,1,24
+QRDMP,5,sub/superstring of a known peptide,DMP,0.6,umami,0.516,DMP,,1,13
+QSEE,4,sub/superstring of a known peptide,SEE,0.75,umami,0.264,SEE,,2,1
+REDE,4,sub/superstring of a known peptide,EDE,0.75,umami,0.264,EDE,,1,21
+SAE,3,sub/superstring of a known peptide,AE,0.667,umami,0.9,FQLSAER;KSAEN;SAEFG,,2,5
+SAEQQA,6,novel (similarity within chance),SAEQK,0.667,umami,0.076,,,1,2
+SDD,3,novel (similarity within chance),DD,0.667,umami,0.9,,,1,20
+SDDE,4,sub/superstring of a known peptide,DDE,0.75,umami,0.264,DDE,,2,11
+SDE,3,scramble of a known peptide,DE,0.667,umami,0.9,DES;DGSDE;RGENESDEFGAIVT,,1,2
+SDNE,4,novel (similarity within chance),SNGNE,0.6,sweet;umami,0.38,,,2,11
+SED,3,scramble of a known peptide,ED,0.667,sweet;umami,0.9,DES,,4,1
+SEE,3,known (exact literature match),SEE,1.0,umami,0.0,ESE;HEKLSEESEE;KALSEEL,umami,6,7
+SEKE,4,scramble of a known peptide,SEE,0.75,umami,0.264,SEEK,,1,19
+SEQD,4,novel (similarity within chance),SAEQK,0.6,umami,0.38,,,1,6
+SEQLQCER,8,sub/superstring of a known peptide,FQLSAER,0.5,umami,0.468,QLQ,,1,11
+SGDE,4,novel (similarity within chance),KGDE,0.75,umami,0.264,,,1,6
+SKW,3,known (exact literature match),SKW,1.0,kokumi,0.0,,kokumi,1,24
+SQEE,4,novel (similarity within chance),SEE,0.75,umami,0.264,,,1,13
+SREE,4,novel (similarity within chance),SEE,0.75,umami,0.264,,,2,22
+SSEE,4,sub/superstring of a known peptide,SEE,0.75,umami,0.264,SEE,,1,4
+SSSEE,5,sub/superstring of a known peptide,SEE,0.6,umami,0.516,SEE,,1,3
+SVE,3,scramble of a known peptide,SE,0.667,umami,0.9,EIVPNSVEQK;ESV;EVS,,1,14
+TAEE,4,novel (similarity within chance),TDEE,0.75,umami,0.264,,,1,25
+TDD,3,sub/superstring of a known peptide,DD,0.667,umami,0.9,DWTDDVEAR,,2,3
+TDE,3,sub/superstring of a known peptide,TDEE,0.75,umami,0.092,DSTDEKFLR;TDEE,,2,3
+TDVE,4,sub/superstring of a known peptide,TDEE,0.75,umami,0.264,TDVENLHLPLPL;TDVENLHLPPLL;TDVEQEGD,,1,5
+TE,2,known (exact literature match),TE,1.0,umami,0.0,ET,umami,1,11
+TEA,3,known (exact literature match),TEA,1.0,kokumi,0.0,EEHPVLLTEA;VLSLNSGTEAVEAAIK,kokumi,6,1
+TED,3,sub/superstring of a known peptide,ED,0.667,sweet;umami,0.9,TEDWGR,,2,5
+THED,4,novel (similarity within chance),THEA,0.75,umami,0.264,,,1,12
+TMED,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,8
+TPCEK,5,novel (similarity within chance),TPE,0.6,umami,0.516,,,1,9
+TQEE,4,novel (similarity within chance),TDEE,0.75,umami,0.264,,,1,23
+TSDE,4,novel (similarity within chance),TSE,0.75,umami,0.264,,,1,1
+TSE,3,known (exact literature match),TSE,1.0,umami,0.0,,umami,5,5
+TTAEGE,6,novel (similarity within chance),AGE,0.5,umami,0.856,,,1,18
+TV,2,known (exact literature match),TV,1.0,kokumi,0.0,VT,kokumi,1,19
+VAEGE,5,close to a known peptide (beyond chance),VAEQE,0.8,umami,0.02,,,1,12
+VCDE,4,novel (similarity within chance),CE,0.5,umami,0.996,,,1,4
+VDQQ,4,novel (similarity within chance),VD,0.5,umami,0.996,,,1,15
+VDR,3,known (exact literature match),VDR,1.0,umami,0.0,EVDRLLKN;TPLVDR,umami,3,21
+VES,3,known (exact literature match),VES,1.0,umami,0.0,ESV;EVS;VESER,umami,4,2
+VGQGT,5,novel (similarity within chance),VGG,0.6,umami,0.516,,,1,3
+VMED,4,novel (similarity within chance),ED,0.5,sweet;umami,0.996,,,1,23
+VMTS,4,novel (similarity within chance),MS,0.5,bitter;umami,0.996,,,1,16
+VNT,3,known (exact literature match),VNT,1.0,kokumi,0.0,TGESGAGKTVNTKR,kokumi,1,1
+VQGQG,5,novel (similarity within chance),VGG,0.6,umami,0.516,,,1,9
+VSAEHQ,6,novel (similarity within chance),VEH,0.5,umami,0.856,,,1,6
+VSAEQQ,6,novel (similarity within chance),SAEQK,0.667,umami,0.076,,,1,1
+VSVEHQ,6,sub/superstring of a known peptide,VEH,0.5,umami,0.856,VEH,,1,16

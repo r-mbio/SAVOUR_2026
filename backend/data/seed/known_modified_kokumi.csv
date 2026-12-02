@@ -1,0 +1,11 @@
+sequence,label,casr_active,source,reference,note
+gCG,kokumi,True,glutathione,Ueda1990,written as the alpha-peptide ECG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gCGG,kokumi,True,glutathione-like,Ueda1990,written as the alpha-peptide ECGG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gVG,kokumi,True,gamma-Glu-Val-Gly,Ohsu2010,written as the alpha-peptide EVG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gV,kokumi,True,gamma-Glu-Val,Ueda1990,written as the alpha-peptide EV in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gL,kokumi,True,gamma-Glu-Leu,Ueda1990,written as the alpha-peptide EL in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gA,kokumi,True,gamma-Glu-Ala,Ueda1990,written as the alpha-peptide EA in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gM,kokumi,True,gamma-Glu-Met,Ueda1990,written as the alpha-peptide EM in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gLG,kokumi,True,gamma-Glu-Leu-Gly,Ohsu2010,written as the alpha-peptide ELG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gSG,kokumi,True,gamma-Glu-Ser-Gly,Ohsu2010,written as the alpha-peptide ESG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide
+gVG,kokumi,True,gamma-Glu-Val-Gly,Amino2016,written as the alpha-peptide EVG in known_kokumi_peptides.csv until 2026-10-27; the source names the gamma-linked peptide

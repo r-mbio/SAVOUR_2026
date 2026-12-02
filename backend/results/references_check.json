@@ -1,0 +1,268 @@
+[
+  {
+    "ref": "Amino Y, Nakazawa M, Kaneko M, et al. Structure\u2013CaSR-activity relation of kokumi \u03b3-glutamyl peptides. Chem Pharm Bull. 2016;64:1181\u20131189.",
+    "match": {
+      "title": "Structure\u2013CaSR\u2013Activity Relation of &lt;i&gt;Kokumi&lt;/i&gt; \u03b3-Glutamyl Peptides",
+      "journal": "CHEMICAL &amp; PHARMACEUTICAL BULLETIN",
+      "year": 2016,
+      "volume": "64",
+      "pages": "1181-1189",
+      "doi": "10.1248/cpb.c16-00293",
+      "authors": [
+        "Amino",
+        "Nakazawa",
+        "Kaneko",
+        "Miyaki"
+      ],
+      "similarity": 0.66
+    }
+  },
+  {
+    "ref": "Charoenkwan P, Yana J, Schaduangrat N, et al. iBitter-SCM: identification and characterization of bitter peptides using a scoring card method with propensity scores of dipeptides. Genomics. 2020;112:2813\u20132822.",
+    "match": {
+      "title": "iBitter-SCM: Identification and characterization of bitter peptides using a scoring card method with propensity scores of dipeptides",
+      "journal": "Genomics",
+      "year": 2020,
+      "volume": "112",
+      "pages": "2813-2822",
+      "doi": "10.1016/j.ygeno.2020.03.019",
+      "authors": [
+        "Charoenkwan",
+        "Yana",
+        "Schaduangrat",
+        "Nantasenamat"
+      ],
+      "similarity": 0.84
+    }
+  },
+  {
+    "ref": "Charoenkwan P, Yana J, Nantasenamat C, Hasan MM, Shoombuatong W. iUmami-SCM: a novel sequence-based predictor for prediction and analysis of umami peptides using a scoring card method with propensity scores of dipeptides. J Chem Inf Model. 2020;60:6666\u20136678.",
+    "match": {
+      "title": "iUmami-SCM: A Novel Sequence-Based Predictor for Prediction and Analysis of Umami Peptides Using a Scoring Card Method with Propensity Scores of Dipeptides",
+      "journal": "",
+      "year": null,
+      "volume": null,
+      "pages": null,
+      "doi": "10.1021/acs.jcim.0c00707.s001",
+      "authors": [],
+      "similarity": 0.76
+    }
+  },
+  {
+    "ref": "FAO/WHO. Evaluation of allergenicity of genetically modified foods. Report of a joint FAO/WHO expert consultation. Rome; 2001.",
+    "match": {
+      "title": "Comments on Report of a joint FAO/WHO expert consultation on protein quality evaluation, Rome 1990",
+      "journal": "Zeitschrift f\u00fcr Ern\u00e4hrungswissenschaft",
+      "year": 1991,
+      "volume": "30",
+      "pages": "81-88",
+      "doi": "10.1007/bf01610063",
+      "authors": [
+        "Eggum"
+      ],
+      "similarity": 0.44
+    }
+  },
+  {
+    "ref": "Geng Y, Mosyak L, Kurinov I, et al. Structural mechanism of ligand activation in human calcium-sensing receptor. eLife. 2016;5:e13662.",
+    "match": {
+      "title": "Structural mechanism of ligand activation in human calcium-sensing receptor",
+      "journal": "eLife",
+      "year": 2016,
+      "volume": "5",
+      "pages": null,
+      "doi": "10.7554/elife.13662",
+      "authors": [
+        "Geng",
+        "Mosyak",
+        "Kurinov",
+        "Zuo"
+      ],
+      "similarity": 0.8
+    }
+  },
+  {
+    "ref": "Hodge JE. Dehydrated foods: chemistry of browning reactions in model systems. J Agric Food Chem. 1953;1:928\u2013943.",
+    "match": {
+      "title": "Dehydrated Foods, Chemistry of Browning Reactions in Model Systems",
+      "journal": "Journal of Agricultural and Food Chemistry",
+      "year": 1953,
+      "volume": "1",
+      "pages": "928-943",
+      "doi": "10.1021/jf60015a004",
+      "authors": [
+        "Hodge"
+      ],
+      "similarity": 0.8
+    }
+  },
+  {
+    "ref": "Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science. 2023;379:1123\u20131130.",
+    "match": {
+      "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+      "journal": "Science",
+      "year": 2023,
+      "volume": "379",
+      "pages": "1123-1130",
+      "doi": "10.1126/science.ade2574",
+      "authors": [
+        "Lin",
+        "Akin",
+        "Rao",
+        "Hie"
+      ],
+      "similarity": 0.83
+    }
+  },
+  {
+    "ref": "McNutt AT, Francoeur P, Aggarwal R, et al. GNINA 1.0: molecular docking with deep learning. J Cheminform. 2021;13:43.",
+    "match": {
+      "title": "GNINA 1.0: molecular docking with deep learning",
+      "journal": "Journal of Cheminformatics",
+      "year": 2021,
+      "volume": "13",
+      "pages": null,
+      "doi": "10.1186/s13321-021-00522-2",
+      "authors": [
+        "McNutt",
+        "Francoeur",
+        "Aggarwal",
+        "Masuda"
+      ],
+      "similarity": 0.68
+    }
+  },
+  {
+    "ref": "Mottram DS. Flavour formation in meat and meat products: a review. Food Chem. 1998;62:415\u2013424.",
+    "match": {
+      "title": "Flavour formation in meat and meat products: a review",
+      "journal": "Food Chemistry",
+      "year": 1998,
+      "volume": "62",
+      "pages": "415-424",
+      "doi": "10.1016/s0308-8146(98)00076-4",
+      "authors": [
+        "Mottram"
+      ],
+      "similarity": 0.83
+    }
+  },
+  {
+    "ref": "Ney KH. Voraussage der Bitterkeit von Peptiden aus deren Aminos\u00e4urezusammensetzung. Z Lebensm Unters Forsch. 1971;147:64\u201368.",
+    "match": {
+      "title": "Voraussage der Bitterkeit von Peptiden aus deren Aminos\u00e4urezu-sammensetzung",
+      "journal": "Zeitschrift f\u00fcr Lebensmittel-Untersuchung und -Forschung",
+      "year": 1971,
+      "volume": "147",
+      "pages": "64-68",
+      "doi": "10.1007/bf01879606",
+      "authors": [
+        "Ney"
+      ],
+      "similarity": 0.8
+    }
+  },
+  {
+    "ref": "Ohsu T, Amino Y, Nagasaki H, et al. Involvement of the calcium-sensing receptor in human taste perception. J Biol Chem. 2010;285:1016\u20131022.",
+    "match": {
+      "title": "Involvement of the Calcium-sensing Receptor in Human Taste Perception",
+      "journal": "Journal of Biological Chemistry",
+      "year": 2010,
+      "volume": "285",
+      "pages": "1016-1022",
+      "doi": "10.1074/jbc.m109.029165",
+      "authors": [
+        "Ohsu",
+        "Amino",
+        "Nagasaki",
+        "Yamanaka"
+      ],
+      "similarity": 0.72
+    }
+  },
+  {
+    "ref": "Rathore AS, Choudhury S, Arora A, Tijare P, Raghava GPS. ToxinPred 3.0: an improved method for predicting the toxicity of peptides. Comput Biol Med. 2024;179:108926.",
+    "match": {
+      "title": "ToxinPred 3.0: An improved method for predicting the toxicity of peptides",
+      "journal": "Computers in Biology and Medicine",
+      "year": 2024,
+      "volume": "179",
+      "pages": "108926",
+      "doi": "10.1016/j.compbiomed.2024.108926",
+      "authors": [
+        "Rathore",
+        "Choudhury",
+        "Arora",
+        "Tijare"
+      ],
+      "similarity": 0.69
+    }
+  },
+  {
+    "ref": "Sharma N, Patiyal S, Dhall A, Pande A, Arora C, Raghava GPS. AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes. Brief Bioinform. 2021;22:bbaa294.",
+    "match": {
+      "title": "AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2020,
+      "volume": "22",
+      "pages": null,
+      "doi": "10.1093/bib/bbaa294",
+      "authors": [
+        "Sharma",
+        "Patiyal",
+        "Dhall",
+        "Pande"
+      ],
+      "similarity": 0.74
+    }
+  },
+  {
+    "ref": "The UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2023. Nucleic Acids Res. 2023;51:D523\u2013D531.",
+    "match": {
+      "title": "UniProt: the universal protein knowledgebase",
+      "journal": "Nucleic Acids Research",
+      "year": 2018,
+      "volume": "46",
+      "pages": "2699-2699",
+      "doi": "10.1093/nar/gky092",
+      "authors": [
+        "UniProt\u00a0Consortium"
+      ],
+      "similarity": 0.71
+    }
+  },
+  {
+    "ref": "Yamasaki Y, Maekawa K. A peptide with delicious taste. Agric Biol Chem. 1978;42:1761\u20131765.",
+    "match": {
+      "title": "A peptide with delicious taste.",
+      "journal": "Agricultural and Biological Chemistry",
+      "year": 1978,
+      "volume": "42",
+      "pages": "1761-1765",
+      "doi": "10.1271/bbb1961.42.1761",
+      "authors": [
+        "YAMASAKI",
+        "MAEKAWA"
+      ],
+      "similarity": 0.64
+    }
+  },
+  {
+    "ref": "Zhang F, Klebansky B, Fine RM, et al. Molecular mechanism for the umami taste synergism. Proc Natl Acad Sci USA. 2008;105:20930\u201320934.",
+    "match": {
+      "title": "Molecular mechanism for the umami taste synergism",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2008,
+      "volume": "105",
+      "pages": "20930-20934",
+      "doi": "10.1073/pnas.0810174106",
+      "authors": [
+        "Zhang",
+        "Klebansky",
+        "Fine",
+        "Xu"
+      ],
+      "similarity": 0.64
+    }
+  }
+]

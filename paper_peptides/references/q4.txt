@@ -1,0 +1,12 @@
+tastepepai | doi:10.1371/journal.pcbi.1013602 | | 2025
+shi2025 | Structural and functional characterization of human sweet taste receptor | Shi | 2025
+juen2025 | The structure of human sweetness | Juen | 2025
+kim2024 | Bitter taste receptor activation by cholesterol and an intracellular tastant | Kim | 2024
+mirzapour2023 | Strategies for oral delivery of bioactive peptides with focus on debittering and masking | Mirzapour-Kouhdasht | 2023
+xia2022 | Comparative study of various methods used for bitterness reduction from pea (Pisum sativum L.) protein hydrolysates | Xia | 2022
+umamirev2022 | Research progress in the screening and evaluation of umami peptides | Zhang | 2022
+gunning2025 | A systematic review of data and models for predicting food flavor and texture | Gunning | 2025
+kokumirev2020 | doi:10.1080/10408398.2020.1837726 | | 2020
+umamigen | Toward a general and interpretable umami taste predictor using a multi-objective machine learning approach | Pallante | 2022
+bitterrev | Research on bitter peptides in the field of bioinformatics: a comprehensive review | Jia | 2024
+soyumami2025 | In silico analysis of soybean-derived umami peptides: discovery and interaction mechanisms with T1R1/T1R3 receptor | Li | 2025

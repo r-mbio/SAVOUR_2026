@@ -1,0 +1,5 @@
+Task,Test positives,Random-fragment negatives,Benchmark negatives,ESM-2 layer used
+kokumi,38,510,0,33
+umami,139,510,125,16
+bitter,200,510,107,22
+sweet,30,510,0,22

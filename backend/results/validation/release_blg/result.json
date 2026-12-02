@@ -1,0 +1,38 @@
+{
+ "n_observed_unique": 137,
+ "n_in_length_range": 137,
+ "n_candidates": 5809,
+ "dh": 0.1197,
+ "length_range": [
+  4,
+  40
+ ],
+ "models": {
+  "release model with AlphaFold accessibility (native)": {
+   "auc": 0.7667380575472577,
+   "n_pairs": 21478.0,
+   "observed_with_nonzero_prediction": 137,
+   "median_percentile_among_predicted_same_length": 0.8698224852071006
+  },
+  "release model, structure ignored": {
+   "auc": 0.8521510382717199,
+   "n_pairs": 21478.0,
+   "observed_with_nonzero_prediction": 137,
+   "median_percentile_among_predicted_same_length": 0.9005847953216374
+  },
+  "release model with AlphaFold accessibility, 50 % denatured": {
+   "auc": 0.8552472297234379,
+   "n_pairs": 21478.0,
+   "observed_with_nonzero_prediction": 137,
+   "median_percentile_among_predicted_same_length": 0.9107142857142857
+  },
+  "trivial rule: both ends at a trypsin site": {
+   "auc": 0.6042229257845237,
+   "n_pairs": 21478.0
+  },
+  "trivial rule: longer peptide wins": {
+   "auc": 0.5,
+   "n_pairs": 21478.0
+  }
+ }
+}

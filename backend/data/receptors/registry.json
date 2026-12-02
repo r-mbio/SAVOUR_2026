@@ -1,0 +1,3744 @@
+{
+ "retrieved": "2026-10-31",
+ "sources": [
+  "UniProt REST",
+  "RCSB PDB search and GraphQL",
+  "AlphaFold DB API"
+ ],
+ "targets": [
+  {
+   "gene": "TAS1R1",
+   "name": "Taste receptor type 1 member 1 (umami, with TAS1R3)",
+   "modality": "umami",
+   "mechanism": "gpcr_vft",
+   "note": "human T1R1/T1R3 has no experimental structure; docking uses an ortholog proxy",
+   "controls": [
+    "L-glutamic acid",
+    "inosine monophosphate"
+   ],
+   "uniprot": {
+    "accession": "Q7RTX1",
+    "length": 841,
+    "protein_name": "Taste receptor type 1 member 1",
+    "genes": [
+     "TAS1R1"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q7RTX1-F1",
+    "mean_plddt": 88.38,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7RTX1-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.015
+   }
+  },
+  {
+   "gene": "TAS1R2",
+   "name": "Taste receptor type 1 member 2 (sweet, with TAS1R3)",
+   "modality": "sweet",
+   "mechanism": "gpcr_vft",
+   "note": "",
+   "controls": [
+    "sucralose",
+    "aspartame"
+   ],
+   "uniprot": {
+    "accession": "Q8TE23",
+    "length": 839,
+    "protein_name": "Taste receptor type 1 member 2",
+    "genes": [
+     "TAS1R2"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9NOU",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains from the combined datasets",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OPW",
+     "title": "Structure of the sweet receptor in the apo state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.86,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OQ1",
+     "title": "Structure of the sweet receptor bound to sucralose in the loose state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.98,
+     "bound_components": [],
+     "released": "2025-11-19"
+    },
+    {
+     "id": "9O38",
+     "title": "Transmembrane domains of the human sweet receptor (TAS1R2 + TAS1R3) from Class 3 particles (rigidly fitted from PDB:9NOX and 9NOR)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9NOX",
+     "title": "Transmembrane domains of the human TAS1R2 sweet receptor subunit in complex with miniGs/gust25",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9NOW",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains bound to aspartame",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OQ3",
+     "title": "Structure of the sweet receptor bound to advantame in the loose state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.11,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OPZ",
+     "title": "Structure of the sweet receptor bound to sucralose in the compact state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.16,
+     "bound_components": [],
+     "released": "2025-08-27"
+    },
+    {
+     "id": "9UT9",
+     "title": "The VFT domains of human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.18,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9OQ2",
+     "title": "Structure of the sweet receptor bound to advantame in the compact state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.27,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9NOV",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains bound to sucralose",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9UTC",
+     "title": "The VFT domains of human sweet taste receptor TAS1R2 and TAS1R3 in the sucralose-bound state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.33,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOR",
+     "title": "Human sweet taste receptor composed of TAS1R2 and TAS1R3 GPCRs from the combined datasets",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9UT8",
+     "title": "The full-length human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.41,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOS",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) from the PEG400 dataset",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OPY",
+     "title": "Structure of the sweet receptor in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.51,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OQ6",
+     "title": "Structure of the human sweet receptor bound to advantame in the loose state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.57,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OQ4",
+     "title": "Structure of the human sweet receptor bound to advantame in the compact state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.59,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9UTB",
+     "title": "The full-length human sweet taste receptor TAS1R2 and TAS1R3 in the sucralose-bound state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.59,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9OPX",
+     "title": "Structure of the sweet receptor in the apo state, transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.63,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OQ0",
+     "title": "Structure of the sweet receptor bound to sucralose in the compact state, transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.67,
+     "bound_components": [],
+     "released": "2025-08-27"
+    },
+    {
+     "id": "9NOY",
+     "title": "Human TAS1R2 transmembrane domains from the TAS1R2-TM-G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.7,
+     "bound_components": [],
+     "released": "2025-05-21"
+    },
+    {
+     "id": "9UTA",
+     "title": "The transmembrane domains of human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.77,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOT",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) from the sucralose dataset",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.8,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OQ5",
+     "title": "Structure of the human sweet receptor bound to advantame in the intermediate state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.93,
+     "bound_components": [],
+     "released": "2025-09-03"
+    }
+   ],
+   "n_experimental": 25,
+   "alphafold": {
+    "id": "AF-Q8TE23-F1",
+    "mean_plddt": 86.0,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q8TE23-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.03
+   }
+  },
+  {
+   "gene": "TAS1R3",
+   "name": "Taste receptor type 1 member 3 (shared sweet/umami subunit)",
+   "modality": "umami",
+   "mechanism": "gpcr_vft",
+   "note": "",
+   "controls": [
+    "sucralose"
+   ],
+   "uniprot": {
+    "accession": "Q7RTX0",
+    "length": 852,
+    "protein_name": "Taste receptor type 1 member 3",
+    "genes": [
+     "TAS1R3"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9NOU",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains from the combined datasets",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9NOX",
+     "title": "Transmembrane domains of the human TAS1R2 sweet receptor subunit in complex with miniGs/gust25",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9O38",
+     "title": "Transmembrane domains of the human sweet receptor (TAS1R2 + TAS1R3) from Class 3 particles (rigidly fitted from PDB:9NOX and 9NOR)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9NOW",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains bound to aspartame",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9UT9",
+     "title": "The VFT domains of human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.18,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOV",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) VFT domains bound to sucralose",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9UTC",
+     "title": "The VFT domains of human sweet taste receptor TAS1R2 and TAS1R3 in the sucralose-bound state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.33,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOR",
+     "title": "Human sweet taste receptor composed of TAS1R2 and TAS1R3 GPCRs from the combined datasets",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9UT8",
+     "title": "The full-length human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.41,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOS",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) from the PEG400 dataset",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OQ6",
+     "title": "Structure of the human sweet receptor bound to advantame in the loose state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.57,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9OQ4",
+     "title": "Structure of the human sweet receptor bound to advantame in the compact state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.59,
+     "bound_components": [],
+     "released": "2025-09-03"
+    },
+    {
+     "id": "9UTB",
+     "title": "The full-length human sweet taste receptor TAS1R2 and TAS1R3 in the sucralose-bound state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.59,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9UTA",
+     "title": "The transmembrane domains of human sweet taste receptor TAS1R2 and TAS1R3 in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.77,
+     "bound_components": [],
+     "released": "2025-07-16"
+    },
+    {
+     "id": "9NOT",
+     "title": "Human sweet taste receptor (TAS1R2 + TAS1R3) from the sucralose dataset",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.8,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2025-05-14"
+    },
+    {
+     "id": "9OQ5",
+     "title": "Structure of the human sweet receptor bound to advantame in the intermediate state, extracellular domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.93,
+     "bound_components": [],
+     "released": "2025-09-03"
+    }
+   ],
+   "n_experimental": 16,
+   "alphafold": {
+    "id": "AF-Q7RTX0-F1",
+    "mean_plddt": 87.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7RTX0-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.048
+   }
+  },
+  {
+   "gene": "GRM1",
+   "name": "Metabotropic glutamate receptor 1 (candidate umami receptor)",
+   "modality": "umami",
+   "mechanism": "gpcr_vft",
+   "note": "candidate umami receptor in taste buds",
+   "controls": [
+    "glutamic acid"
+   ],
+   "uniprot": {
+    "accession": "Q13255",
+    "length": 1194,
+    "protein_name": "Metabotropic glutamate receptor 1",
+    "genes": [
+     "GRM1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "3KS9",
+     "title": "Metabotropic glutamate receptor mGluR1 complexed with LY341495 antagonist",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 1.9,
+     "bound_components": [
+      "MG",
+      "NAG"
+     ],
+     "released": "2009-12-08"
+    },
+    {
+     "id": "4OR2",
+     "title": "Human class C G protein-coupled metabotropic glutamate receptor 1 in complex with a negative allosteric modulator",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2014-03-19"
+    },
+    {
+     "id": "9WQO",
+     "title": "GRM1-Acc State Conformation 1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2026-05-27"
+    },
+    {
+     "id": "27TM",
+     "title": "GRM1-Acc State Conformation 2",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2026-06-24"
+    },
+    {
+     "id": "9WQM",
+     "title": "GRM1-Gi Complex Structure",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2026-05-27"
+    },
+    {
+     "id": "7DGE",
+     "title": "intermediate state of class C GPCR",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.65,
+     "bound_components": [],
+     "released": "2021-09-22"
+    },
+    {
+     "id": "9WQN",
+     "title": "GRM1-Gq Complex Structure",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.7,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2026-05-27"
+    },
+    {
+     "id": "7DGD",
+     "title": "apo state of class C GPCR",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.96,
+     "bound_components": [],
+     "released": "2021-09-22"
+    }
+   ],
+   "n_experimental": 8,
+   "alphafold": {
+    "id": "AF-Q13255-F1",
+    "mean_plddt": 70.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q13255-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.333
+   }
+  },
+  {
+   "gene": "GRM4",
+   "name": "Metabotropic glutamate receptor 4 (candidate umami receptor)",
+   "modality": "umami",
+   "mechanism": "gpcr_vft",
+   "note": "taste-variant of mGluR4 in rodents; candidate",
+   "controls": [
+    "L-AP4"
+   ],
+   "uniprot": {
+    "accession": "Q14833",
+    "length": 912,
+    "protein_name": "Metabotropic glutamate receptor 4",
+    "genes": [
+     "GRM4"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8JD4",
+     "title": "Cryo-EM structure of G protein-free mGlu2-mGlu4 heterodimer in Acc state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8JD6",
+     "title": "Cryo-EM structure of Gi1-bound metabotropic glutamate receptor mGlu4",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8JD5",
+     "title": "Cryo-EM structure of Gi1-bound mGlu2-mGlu4 heterodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8WGB",
+     "title": "mGlu2-4 heterodimer bound with Gi",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.7,
+     "bound_components": [],
+     "released": "2024-10-30"
+    },
+    {
+     "id": "7E9H",
+     "title": "Cryo-EM structure of Gi-bound metabotropic glutamate receptor mGlu4",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.0,
+     "bound_components": [],
+     "released": "2021-06-23"
+    },
+    {
+     "id": "8WGD",
+     "title": "mGlu2-4 inactive heterodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.45,
+     "bound_components": [],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "8WG9",
+     "title": "mGlu2-mGlu4 heterodimer bound mGlu4 agonist E7P",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.46,
+     "bound_components": [],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "8WGC",
+     "title": "heterodimer of mGlu2 and mGlu4 bound with mGlu2 agonist LY379268",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 5.95,
+     "bound_components": [],
+     "released": "2024-11-27"
+    }
+   ],
+   "n_experimental": 8,
+   "alphafold": {
+    "id": "AF-Q14833-F1",
+    "mean_plddt": 83.69,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q14833-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.094
+   }
+  },
+  {
+   "gene": "CASR",
+   "name": "Extracellular calcium-sensing receptor (kokumi)",
+   "modality": "kokumi",
+   "mechanism": "gpcr_vft",
+   "note": "",
+   "controls": [
+    "cinacalcet",
+    "L-tryptophan",
+    "L-phenylalanine"
+   ],
+   "uniprot": {
+    "accession": "P41180",
+    "length": 1078,
+    "protein_name": "Extracellular calcium-sensing receptor",
+    "genes": [
+     "CASR"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "5FBK",
+     "title": "Crystal structure of the extracellular domain of human calcium sensing receptor",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.1,
+     "bound_components": [
+      "MG",
+      "NAG"
+     ],
+     "released": "2016-06-22"
+    },
+    {
+     "id": "7M3G",
+     "title": "Asymmetric Activation of the Calcium Sensing Receptor Homodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.5,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-06-30"
+    },
+    {
+     "id": "5K5S",
+     "title": "Crystal structure of the active form of human calcium-sensing receptor extracellular domain",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.6,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2016-08-03"
+    },
+    {
+     "id": "5FBH",
+     "title": "Crystal structure of the extracellular domain of human calcium sensing receptor with bound Gd3+",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.7,
+     "bound_components": [
+      "GD3",
+      "MG",
+      "NAG"
+     ],
+     "released": "2016-06-22"
+    },
+    {
+     "id": "7SIM",
+     "title": "Structure of positive allosteric modulator-free active human calcium-sensing receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2022-01-19"
+    },
+    {
+     "id": "8WPG",
+     "title": "Human calcium-sensing receptor bound with cinacalcet in detergent",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2023-11-22"
+    },
+    {
+     "id": "7SIL",
+     "title": "Structure of positive allosteric modulator-bound active human calcium-sensing receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2022-01-19"
+    },
+    {
+     "id": "7M3F",
+     "title": "Asymmetric Activation of the Calcium Sensing Receptor Homodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-06-30"
+    },
+    {
+     "id": "8SZF",
+     "title": "Cryo-EM structure of cinacalcet-bound active-state human calcium-sensing receptor CaSR in lipid nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-02-07"
+    },
+    {
+     "id": "9C1P",
+     "title": "Structure of Calcium-Sensing Receptor in complex with positive allosteric modulator '6218",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-10-02"
+    },
+    {
+     "id": "9C2F",
+     "title": "Structure of Calcium-Sensing Receptor in complex with positive allosteric modulator '54149",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-10-02"
+    },
+    {
+     "id": "7E6T",
+     "title": "Structural insights into the activation of human calcium-sensing receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-09-22"
+    },
+    {
+     "id": "5K5T",
+     "title": "Crystal structure of the inactive form of human calcium-sensing receptor extracellular domain",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 3.1,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2016-08-03"
+    },
+    {
+     "id": "8WPU",
+     "title": "Human calcium-sensing receptor(CaSR) bound to cinacalcet in complex with Gq protein",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2023-11-22"
+    },
+    {
+     "id": "8SZH",
+     "title": "Cryo-EM structure of cinacalcet-bound human calcium-sensing receptor CaSR-Gi complex in lipid nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-02-07"
+    },
+    {
+     "id": "7M3E",
+     "title": "Asymmetric Activation of the Calcium Sensing Receptor Homodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-06-30"
+    },
+    {
+     "id": "9ASB",
+     "title": "Structure of human calcium-sensing receptor in complex with chimeric Gq (miniGisq) protein in nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "7DTV",
+     "title": "Human Calcium-Sensing Receptor bound with L-Trp and calcium ions",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-03-10"
+    },
+    {
+     "id": "8SZI",
+     "title": "Cryo-EM structure of PAM-free human calcium-sensing receptor CaSR-Gi complex in lipid nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-02-07"
+    },
+    {
+     "id": "9AXF",
+     "title": "Structure of human calcium-sensing receptor in complex with chimeric Gq (miniGisq) protein in detergent",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "9J7I",
+     "title": "Cryo-EM Structure of calcium sensing receptor in complex gamma-glutamyl-valyl-glycine as a kokumi substance",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.55,
+     "bound_components": [],
+     "released": "2025-02-19"
+    },
+    {
+     "id": "8SZG",
+     "title": "Cryo-EM structure of cinacalcet-bound human calcium-sensing receptor CaSR-Gq complex in lipid nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-02-07"
+    },
+    {
+     "id": "9AVG",
+     "title": "Structure of human calcium-sensing receptor in complex with chimeric Gs (miniGis) protein in nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "9AYF",
+     "title": "Structure of human calcium-sensing receptor in complex with Gi1 (miniGi1) protein in detergent",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "7DTT",
+     "title": "Human Calcium-Sensing Receptor bound with calcium ions",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2021-03-10"
+    },
+    {
+     "id": "9AVL",
+     "title": "Structure of human calcium-sensing receptor in complex with Gi3 protein in nanodiscs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.8,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "7M3J",
+     "title": "Asymmetric Activation of the Calcium Sensing Receptor Homodimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.1,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2021-06-30"
+    },
+    {
+     "id": "7DTU",
+     "title": "Human Calcium-Sensing Receptor bound with L-Trp",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.4,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2021-03-10"
+    },
+    {
+     "id": "7DTW",
+     "title": "Human Calcium-Sensing Receptor in the inactive close-close conformation",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.5,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2021-03-10"
+    },
+    {
+     "id": "7SIN",
+     "title": "Structure of negative allosteric modulator-bound inactive human calcium-sensing receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 5.9,
+     "bound_components": [],
+     "released": "2022-01-19"
+    },
+    {
+     "id": "7E6U",
+     "title": "the complex of inactive CaSR and NB2D11",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 6.0,
+     "bound_components": [],
+     "released": "2021-09-22"
+    }
+   ],
+   "n_experimental": 31,
+   "alphafold": {
+    "id": "AF-P41180-F1",
+    "mean_plddt": 75.69,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P41180-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.205
+   }
+  },
+  {
+   "gene": "GPRC6A",
+   "name": "G-protein coupled receptor family C group 6 member A (amino acids, kokumi candidate)",
+   "modality": "kokumi",
+   "mechanism": "gpcr_vft",
+   "note": "",
+   "controls": [
+    "L-ornithine",
+    "L-arginine"
+   ],
+   "uniprot": {
+    "accession": "Q5T6X5",
+    "length": 926,
+    "protein_name": "G protein-coupled receptor family C group 6 member A",
+    "genes": [
+     "GPRC6A"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q5T6X5-F1",
+    "mean_plddt": 84.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5T6X5-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.078
+   }
+  },
+  {
+   "gene": "TAS2R1",
+   "name": "Taste receptor type 2 member 1 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "picrotoxinin"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW7",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 1",
+    "genes": [
+     "TAS2R1"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW7-F1",
+    "mean_plddt": 80.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW7-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.033
+   }
+  },
+  {
+   "gene": "TAS2R3",
+   "name": "Taste receptor type 2 member 3 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q9NYW6",
+    "length": 316,
+    "protein_name": "Taste receptor type 2 member 3",
+    "genes": [
+     "TAS2R3"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW6-F1",
+    "mean_plddt": 87.0,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW6-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.028
+   }
+  },
+  {
+   "gene": "TAS2R4",
+   "name": "Taste receptor type 2 member 4 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "quinine"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW5",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 4",
+    "genes": [
+     "TAS2R4"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "25ST",
+     "title": "cryo-EM structure of human TAS2R4 with amino acids",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2026-06-24"
+    },
+    {
+     "id": "25SU",
+     "title": "cryo-EM structure of human TAS2R4",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2026-07-15"
+    }
+   ],
+   "n_experimental": 2,
+   "alphafold": {
+    "id": "AF-Q9NYW5-F1",
+    "mean_plddt": 84.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW5-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.043
+   }
+  },
+  {
+   "gene": "TAS2R5",
+   "name": "Taste receptor type 2 member 5 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "cycloheximide"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW4",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 5",
+    "genes": [
+     "TAS2R5"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW4-F1",
+    "mean_plddt": 80.12,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW4-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.01
+   }
+  },
+  {
+   "gene": "TAS2R7",
+   "name": "Taste receptor type 2 member 7 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "quinine"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW3",
+    "length": 318,
+    "protein_name": "Taste receptor type 2 member 7",
+    "genes": [
+     "TAS2R7"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW3-F1",
+    "mean_plddt": 84.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW3-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.0
+   }
+  },
+  {
+   "gene": "TAS2R8",
+   "name": "Taste receptor type 2 member 8 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "denatonium benzoate"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW2",
+    "length": 309,
+    "protein_name": "Taste receptor type 2 member 8",
+    "genes": [
+     "TAS2R8"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW2-F1",
+    "mean_plddt": 81.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW2-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.029
+   }
+  },
+  {
+   "gene": "TAS2R9",
+   "name": "Taste receptor type 2 member 9 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "ofloxacin"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW1",
+    "length": 312,
+    "protein_name": "Taste receptor type 2 member 9",
+    "genes": [
+     "TAS2R9"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW1-F1",
+    "mean_plddt": 82.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW1-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.035
+   }
+  },
+  {
+   "gene": "TAS2R10",
+   "name": "Taste receptor type 2 member 10 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "strychnine"
+   ],
+   "uniprot": {
+    "accession": "Q9NYW0",
+    "length": 307,
+    "protein_name": "Taste receptor type 2 member 10",
+    "genes": [
+     "TAS2R10"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYW0-F1",
+    "mean_plddt": 87.19,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYW0-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.02
+   }
+  },
+  {
+   "gene": "TAS2R13",
+   "name": "Taste receptor type 2 member 13 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "denatonium benzoate"
+   ],
+   "uniprot": {
+    "accession": "Q9NYV9",
+    "length": 303,
+    "protein_name": "Taste receptor type 2 member 13",
+    "genes": [
+     "TAS2R13"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NYV9-F1",
+    "mean_plddt": 88.12,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYV9-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R14",
+   "name": "Taste receptor type 2 member 14 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "flufenamic acid"
+   ],
+   "uniprot": {
+    "accession": "Q9NYV8",
+    "length": 317,
+    "protein_name": "Taste receptor type 2 member 14",
+    "genes": [
+     "TAS2R14"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8VY7",
+     "title": "CryoEM structure of Gi-coupled TAS2R14 with cholesterol and an intracellular tastant",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.68,
+     "bound_components": [],
+     "released": "2024-04-03"
+    },
+    {
+     "id": "9IJ9",
+     "title": "A Cryo-EM structure of Bitter taste receptor TAS2R14 with Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [],
+     "released": "2024-07-24"
+    },
+    {
+     "id": "8XQO",
+     "title": "Structure of human class T GPCR TAS2R14-Gi complex with Aristolochic acid A.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.77,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8VY9",
+     "title": "CryoEM structure of Ggust-coupled TAS2R14 with cholesterol and an intracellular tastant",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.88,
+     "bound_components": [],
+     "released": "2024-04-03"
+    },
+    {
+     "id": "9IIX",
+     "title": "A Cryo-EM structure of Bitter taste receptor TAS2R14 with Ggust",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.89,
+     "bound_components": [],
+     "released": "2024-07-24"
+    },
+    {
+     "id": "8XQT",
+     "title": "Structure of human class T GPCR TAS2R14-Gi complex.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.94,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8YKY",
+     "title": "Structure of human class T GPCR TAS2R14-Ggustducin complex with agonist 28.1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.99,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8XQL",
+     "title": "Structure of human class T GPCR TAS2R14-miniGs/gust complex with Aristolochic acid A.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.99,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8RQL",
+     "title": "TAS2R14 receptor bound to flufenamic acid and gustducin",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.03,
+     "bound_components": [],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "9IJA",
+     "title": "A local Cryo-EM structure of Bitter taste receptor TAS2R14 with Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.05,
+     "bound_components": [],
+     "released": "2024-07-24"
+    },
+    {
+     "id": "8XQN",
+     "title": "Structure of human class T GPCR TAS2R14-DNGi complex with Aristolochic acid A.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.05,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "9IIW",
+     "title": "A local Cryo-EM structure of Bitter taste receptor TAS2R14",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.15,
+     "bound_components": [],
+     "released": "2024-07-24"
+    },
+    {
+     "id": "9W0Q",
+     "title": "Cryo-EM structure of T2R14 in complex with tangeretin and heterotrimeric G protein",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "8XQR",
+     "title": "Structure 2 of human class T GPCR TAS2R14-miniGs/gust complex with Flufenamic acid.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8XQP",
+     "title": "Structure of human class T GPCR TAS2R14-Gustducin complex with Aristolochic acid A.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.29,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "8XQS",
+     "title": "Structure of human class T GPCR TAS2R14-DNGi complex with Flufenamic acid.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "9W0P",
+     "title": "CryoEM structure of T2R14 in complex with chlorhexidine and heterotrimeric G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [],
+     "released": "2026-04-22"
+    }
+   ],
+   "n_experimental": 17,
+   "alphafold": {
+    "id": "AF-Q9NYV8-F1",
+    "mean_plddt": 81.75,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYV8-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.05
+   }
+  },
+  {
+   "gene": "TAS2R16",
+   "name": "Taste receptor type 2 member 16 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "salicin"
+   ],
+   "uniprot": {
+    "accession": "Q9NYV7",
+    "length": 291,
+    "protein_name": "Taste receptor type 2 member 16",
+    "genes": [
+     "TAS2R16"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9K6L",
+     "title": "Cryo-EM structure of GPCR16-Gi2 complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.77,
+     "bound_components": [],
+     "released": "2025-04-02"
+    },
+    {
+     "id": "9KPD",
+     "title": "Cryo-EM structure of GPCR16-miniGs complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.84,
+     "bound_components": [],
+     "released": "2025-04-02"
+    },
+    {
+     "id": "9KPF",
+     "title": "Cryo-EM structure of GPCR16-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.15,
+     "bound_components": [],
+     "released": "2025-04-02"
+    },
+    {
+     "id": "9KPE",
+     "title": "Cryo-EM structure of GPCR16-GiH5 complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.35,
+     "bound_components": [],
+     "released": "2025-04-02"
+    }
+   ],
+   "n_experimental": 4,
+   "alphafold": {
+    "id": "AF-Q9NYV7-F1",
+    "mean_plddt": 82.5,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NYV7-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R19",
+   "name": "Taste receptor type 2 member 19 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "quinine"
+   ],
+   "uniprot": {
+    "accession": "P59542",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 19",
+    "genes": [
+     "TAS2R19"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59542-F1",
+    "mean_plddt": 84.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59542-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.007
+   }
+  },
+  {
+   "gene": "TAS2R20",
+   "name": "Taste receptor type 2 member 20 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59543",
+    "length": 309,
+    "protein_name": "Taste receptor type 2 member 20",
+    "genes": [
+     "TAS2R20"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59543-F1",
+    "mean_plddt": 87.12,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59543-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R30",
+   "name": "Taste receptor type 2 member 30 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59541",
+    "length": 319,
+    "protein_name": "Taste receptor type 2 member 30",
+    "genes": [
+     "TAS2R30"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59541-F1",
+    "mean_plddt": 85.38,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59541-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.006
+   }
+  },
+  {
+   "gene": "TAS2R31",
+   "name": "Taste receptor type 2 member 31 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "saccharin"
+   ],
+   "uniprot": {
+    "accession": "P59538",
+    "length": 309,
+    "protein_name": "Taste receptor type 2 member 31",
+    "genes": [
+     "TAS2R31"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59538-F1",
+    "mean_plddt": 87.62,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59538-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.006
+   }
+  },
+  {
+   "gene": "TAS2R38",
+   "name": "Taste receptor type 2 member 38 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "phenylthiocarbamide",
+    "propylthiouracil"
+   ],
+   "uniprot": {
+    "accession": "P59533",
+    "length": 333,
+    "protein_name": "Taste receptor type 2 member 38",
+    "genes": [
+     "TAS2R38"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59533-F1",
+    "mean_plddt": 82.25,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59533-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.054
+   }
+  },
+  {
+   "gene": "TAS2R39",
+   "name": "Taste receptor type 2 member 39 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "epicatechin"
+   ],
+   "uniprot": {
+    "accession": "P59534",
+    "length": 338,
+    "protein_name": "Taste receptor type 2 member 39",
+    "genes": [
+     "TAS2R39"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59534-F1",
+    "mean_plddt": 81.25,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59534-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.086
+   }
+  },
+  {
+   "gene": "TAS2R40",
+   "name": "Taste receptor type 2 member 40 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "sodium benzoate"
+   ],
+   "uniprot": {
+    "accession": "P59535",
+    "length": 323,
+    "protein_name": "Taste receptor type 2 member 40",
+    "genes": [
+     "TAS2R40"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59535-F1",
+    "mean_plddt": 81.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59535-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.059
+   }
+  },
+  {
+   "gene": "TAS2R41",
+   "name": "Taste receptor type 2 member 41 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59536",
+    "length": 307,
+    "protein_name": "Taste receptor type 2 member 41",
+    "genes": [
+     "TAS2R41"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59536-F1",
+    "mean_plddt": 85.25,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59536-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.013
+   }
+  },
+  {
+   "gene": "TAS2R42",
+   "name": "Taste receptor type 2 member 42 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q7RTR8",
+    "length": 314,
+    "protein_name": "Taste receptor type 2 member 42",
+    "genes": [
+     "TAS2R42"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q7RTR8-F1",
+    "mean_plddt": 80.56,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7RTR8-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.016
+   }
+  },
+  {
+   "gene": "TAS2R43",
+   "name": "Taste receptor type 2 member 43 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "aristolochic acid"
+   ],
+   "uniprot": {
+    "accession": "P59537",
+    "length": 309,
+    "protein_name": "Taste receptor type 2 member 43",
+    "genes": [
+     "TAS2R43"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9OXA",
+     "title": "CryoEM structure of Gi-coupled TAS2R43 with aristolochic acid I",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "9OXB",
+     "title": "CryoEM structure of Ggust-coupled TAS2R43 with aristolochic acid I",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2026-04-22"
+    }
+   ],
+   "n_experimental": 2,
+   "alphafold": {
+    "id": "AF-P59537-F1",
+    "mean_plddt": 86.75,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59537-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.006
+   }
+  },
+  {
+   "gene": "TAS2R45",
+   "name": "Taste receptor type 2 member 45 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59539",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 45",
+    "genes": [
+     "TAS2R45"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59539-F1",
+    "mean_plddt": 86.5,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59539-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R46",
+   "name": "Taste receptor type 2 member 46 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "strychnine"
+   ],
+   "uniprot": {
+    "accession": "P59540",
+    "length": 309,
+    "protein_name": "Taste receptor type 2 member 46",
+    "genes": [
+     "TAS2R46"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9W0R",
+     "title": "Cryo-EM structure of apo-T2R46 in complex with heterotrimeric G protein",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "9W0U",
+     "title": "CryoEM structure of the T2R46 in complex with tangeretin and heterotrimeric G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "7XP4",
+     "title": "Cryo-EM structure of a class T GPCR in apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.01,
+     "bound_components": [],
+     "released": "2022-10-12"
+    },
+    {
+     "id": "7XP6",
+     "title": "Cryo-EM structure of a class T GPCR in active state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.01,
+     "bound_components": [],
+     "released": "2022-10-12"
+    },
+    {
+     "id": "7XP5",
+     "title": "Cryo-EM structure of a class T GPCR in ligand-free state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.08,
+     "bound_components": [],
+     "released": "2022-10-12"
+    },
+    {
+     "id": "9W0W",
+     "title": "CryoEM structure of the T2R46 in complex with strychnine and heterotrimeric G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "9W0S",
+     "title": "CryoEM structure of T2R46 in complex with Arteminisin and heterotrimeric G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "9W0T",
+     "title": "CryoEM structure of the T2R46 in complex with Denatonium benozate and heterotrimeric G protein complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2026-04-22"
+    }
+   ],
+   "n_experimental": 8,
+   "alphafold": {
+    "id": "AF-P59540-F1",
+    "mean_plddt": 86.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59540-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R50",
+   "name": "Taste receptor type 2 member 50 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59544",
+    "length": 299,
+    "protein_name": "Taste receptor type 2 member 50",
+    "genes": [
+     "TAS2R50"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59544-F1",
+    "mean_plddt": 85.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59544-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.003
+   }
+  },
+  {
+   "gene": "TAS2R60",
+   "name": "Taste receptor type 2 member 60 (bitter)",
+   "modality": "bitter",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P59551",
+    "length": 318,
+    "protein_name": "Taste receptor type 2 member 60",
+    "genes": [
+     "TAS2R60"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-P59551-F1",
+    "mean_plddt": 77.88,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P59551-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.063
+   }
+  },
+  {
+   "gene": "SCNN1A",
+   "name": "Epithelial sodium channel alpha (salty, amiloride-sensitive)",
+   "modality": "salty",
+   "mechanism": "channel_ion",
+   "note": "ENaC is a heterotrimer or heterotetramer; Na+ passes the pore, amiloride blocks it",
+   "controls": [
+    "amiloride"
+   ],
+   "uniprot": {
+    "accession": "P37088",
+    "length": 669,
+    "protein_name": "Epithelial sodium channel subunit alpha",
+    "genes": [
+     "SCNN1A"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "6WTH",
+     "title": "Full-length human ENaC ECD",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [
+      "NA",
+      "NAG"
+     ],
+     "released": "2020-08-12"
+    },
+    {
+     "id": "6BQN",
+     "title": "Cryo-EM structure of ENaC",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.9,
+     "bound_components": [],
+     "released": "2018-10-10"
+    },
+    {
+     "id": "2M3O",
+     "title": "Structure and dynamics of a human Nedd4 WW domain-ENaC complex",
+     "method": "SOLUTION NMR",
+     "resolution": null,
+     "bound_components": [],
+     "released": "2013-08-28"
+    }
+   ],
+   "n_experimental": 3,
+   "alphafold": {
+    "id": "AF-P37088-F1",
+    "mean_plddt": 74.56,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P37088-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.239
+   }
+  },
+  {
+   "gene": "SCNN1B",
+   "name": "Epithelial sodium channel beta",
+   "modality": "salty",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P51168",
+    "length": 640,
+    "protein_name": "Epithelial sodium channel subunit beta",
+    "genes": [
+     "SCNN1B"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "6WTH",
+     "title": "Full-length human ENaC ECD",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [
+      "NA",
+      "NAG"
+     ],
+     "released": "2020-08-12"
+    },
+    {
+     "id": "9BTG",
+     "title": "Human SCNN1B-SCNN1B-SCNN1G ENaC trimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.12,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "9BLR",
+     "title": "Human SCNN1D-SCNN1B-SCNN1G ENaC trimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.38,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "9BTU",
+     "title": "Human SCNN1B-SCNN1G ENaC dimers",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.68,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "6BQN",
+     "title": "Cryo-EM structure of ENaC",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.9,
+     "bound_components": [],
+     "released": "2018-10-10"
+    }
+   ],
+   "n_experimental": 5,
+   "alphafold": {
+    "id": "AF-P51168-F1",
+    "mean_plddt": 82.44,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P51168-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.084
+   }
+  },
+  {
+   "gene": "SCNN1G",
+   "name": "Epithelial sodium channel gamma",
+   "modality": "salty",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P51170",
+    "length": 649,
+    "protein_name": "Epithelial sodium channel subunit gamma",
+    "genes": [
+     "SCNN1G"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "6WTH",
+     "title": "Full-length human ENaC ECD",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [
+      "NA",
+      "NAG"
+     ],
+     "released": "2020-08-12"
+    },
+    {
+     "id": "9BTG",
+     "title": "Human SCNN1B-SCNN1B-SCNN1G ENaC trimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.12,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "9BLR",
+     "title": "Human SCNN1D-SCNN1B-SCNN1G ENaC trimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.38,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "9BTU",
+     "title": "Human SCNN1B-SCNN1G ENaC dimers",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.68,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "6BQN",
+     "title": "Cryo-EM structure of ENaC",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.9,
+     "bound_components": [],
+     "released": "2018-10-10"
+    }
+   ],
+   "n_experimental": 5,
+   "alphafold": {
+    "id": "AF-P51170-F1",
+    "mean_plddt": 80.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P51170-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.148
+   }
+  },
+  {
+   "gene": "SCNN1D",
+   "name": "Epithelial sodium channel delta",
+   "modality": "salty",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P51172",
+    "length": 802,
+    "protein_name": "Epithelial sodium channel subunit delta",
+    "genes": [
+     "SCNN1D"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9BLR",
+     "title": "Human SCNN1D-SCNN1B-SCNN1G ENaC trimer",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.38,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2024-11-27"
+    }
+   ],
+   "n_experimental": 1,
+   "alphafold": {
+    "id": "AF-P51172-F1",
+    "mean_plddt": 66.12,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P51172-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.362
+   }
+  },
+  {
+   "gene": "OTOP1",
+   "name": "Proton channel otopetrin-1 (sour)",
+   "modality": "sour",
+   "mechanism": "channel_ion",
+   "note": "proton-selective channel in sour taste cells",
+   "controls": [
+    "zinc"
+   ],
+   "uniprot": {
+    "accession": "Q7RTM1",
+    "length": 612,
+    "protein_name": "Proton channel OTOP1",
+    "genes": [
+     "OTOP1"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q7RTM1-F1",
+    "mean_plddt": 75.69,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7RTM1-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.23
+   }
+  },
+  {
+   "gene": "PKD2L1",
+   "name": "Polycystic kidney disease 2-like 1 protein (sour candidate)",
+   "modality": "sour",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q9P0L9",
+    "length": 805,
+    "protein_name": "Polycystin-2-like protein 1",
+    "genes": [
+     "PKD2L1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "3TE3",
+     "title": "Coiled-coil oligomerization domain of the polycystin transient receptor potential channel PKD2L1",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.694,
+     "bound_components": [],
+     "released": "2012-01-18"
+    },
+    {
+     "id": "4GIF",
+     "title": "C-terminal coiled-coil domain of transient receptor potential channel TRPP3 (PKD2L1, Polycystin-L)",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2012-12-05"
+    },
+    {
+     "id": "6DU8",
+     "title": "Human Polycsytin 2-l1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.11,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2018-07-25"
+    }
+   ],
+   "n_experimental": 3,
+   "alphafold": {
+    "id": "AF-Q9P0L9-F1",
+    "mean_plddt": 75.38,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9P0L9-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.195
+   }
+  },
+  {
+   "gene": "PKD1L3",
+   "name": "Polycystic kidney disease protein 1-like 3 (sour candidate)",
+   "modality": "sour",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q7Z443",
+    "length": 1732,
+    "protein_name": "Polycystin-1-like protein 3",
+    "genes": [
+     "PKD1L3"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q7Z443-F1",
+    "mean_plddt": 64.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7Z443-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.271
+   }
+  },
+  {
+   "gene": "ACCN2",
+   "name": "Acid-sensing ion channel 1 (sour candidate)",
+   "modality": "sour",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "P78348",
+    "length": 528,
+    "protein_name": "Acid-sensing ion channel 1",
+    "genes": [
+     "ASIC1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "9E4I",
+     "title": "Human ASIC1a at pH 7.5 in complex with MitTx",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.33,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4H",
+     "title": "Human ASIC1a at pH 5.7 with rotated, domain-swapped transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.61,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4F",
+     "title": "Human ASIC1a at pH 5.7 with domain-swapped transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.69,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4A",
+     "title": "Human ASIC1a at pH 8.5 with domain-swapped transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.74,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4K",
+     "title": "Human ASIC1a at pH 8.5, T26V mutation",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.77,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4G",
+     "title": "Human ASIC1a at pH 5.7 with linear transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "7RNN",
+     "title": "Human ASIC1a-Nb.C1 complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.86,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2021-08-11"
+    },
+    {
+     "id": "6L6N",
+     "title": "hASIC1a co-crystallized with Nafamostat",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.86,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2021-01-13"
+    },
+    {
+     "id": "9E4J",
+     "title": "Human ASIC1a at pH 6.5 in complex with MitTx",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.87,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4B",
+     "title": "Human ASIC1a at pH 7.5 with domain-swapped transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.09,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4E",
+     "title": "Human ASIC1a at pH 6.5 with linear transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.16,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "9E4D",
+     "title": "Human ASIC1a at pH 7.5 with linear transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.19,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "6L6I",
+     "title": "hASIC1a co-crystallized with Mamb-1",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 3.24,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2020-11-04"
+    },
+    {
+     "id": "9E4C",
+     "title": "Human ASIC1a at pH 7.5 with partial transmembrane domain",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.41,
+     "bound_components": [],
+     "released": "2026-01-21"
+    },
+    {
+     "id": "7CFS",
+     "title": "Cryo-EM strucutre of human acid-sensing ion channel 1a at pH 8.0",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.56,
+     "bound_components": [
+      "NA",
+      "NAG"
+     ],
+     "released": "2020-10-21"
+    },
+    {
+     "id": "7CFT",
+     "title": "Cryo-EM strucutre of human acid-sensing ion channel 1a in complex with snake toxin Mambalgin1 at pH 8.0",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.9,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2020-10-21"
+    }
+   ],
+   "n_experimental": 16,
+   "alphafold": {
+    "id": "AF-P78348-F1",
+    "mean_plddt": 83.75,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P78348-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.134
+   }
+  },
+  {
+   "gene": "ACCN3",
+   "name": "Acid-sensing ion channel 3 (sour candidate)",
+   "modality": "sour",
+   "mechanism": "channel_ion",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q9UHC3",
+    "length": 531,
+    "protein_name": "Acid-sensing ion channel 3",
+    "genes": [
+     "ASIC3"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9UHC3-F1",
+    "mean_plddt": 82.81,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UHC3-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.132
+   }
+  },
+  {
+   "gene": "CD36",
+   "name": "Platelet glycoprotein 4 / fatty acid translocase (fat)",
+   "modality": "fat",
+   "mechanism": "scavenger",
+   "note": "",
+   "controls": [
+    "oleic acid"
+   ],
+   "uniprot": {
+    "accession": "P16671",
+    "length": 472,
+    "protein_name": "Platelet glycoprotein 4",
+    "genes": [
+     "CD36"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "5LGD",
+     "title": "The CIDRa domain from MCvar1 PfEMP1 bound to CD36",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.07,
+     "bound_components": [
+      "NAG"
+     ],
+     "released": "2016-08-31"
+    }
+   ],
+   "n_experimental": 1,
+   "alphafold": {
+    "id": "AF-P16671-F1",
+    "mean_plddt": 93.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P16671-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.004
+   }
+  },
+  {
+   "gene": "FFAR4",
+   "name": "Free fatty acid receptor 4 / GPR120 (fat)",
+   "modality": "fat",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "TUG-891",
+    "alpha-linolenic acid"
+   ],
+   "uniprot": {
+    "accession": "Q5NUL3",
+    "length": 361,
+    "protein_name": "Free fatty acid receptor 4",
+    "genes": [
+     "FFAR4"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8G59",
+     "title": "Cryo-EM structure of the TUG891 bound GPR120-Giq complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.64,
+     "bound_components": [],
+     "released": "2023-03-08"
+    },
+    {
+     "id": "24XB",
+     "title": "Cryo-EM Structure of the Apo FFAR4-Gq Complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.65,
+     "bound_components": [],
+     "released": "2026-07-08"
+    },
+    {
+     "id": "24QH",
+     "title": "Cryo-EM Structure of the FFAR4-Gi complex with unknown density",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.74,
+     "bound_components": [],
+     "released": "2026-07-08"
+    },
+    {
+     "id": "8ID6",
+     "title": "Cryo-EM structure of the oleic acid bound GPR120-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2023-03-15"
+    },
+    {
+     "id": "8IYS",
+     "title": "TUG891-bound FFAR4 in complex with Gq",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.95,
+     "bound_components": [],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "9XFI",
+     "title": "Cryo-EM structure of the Bavachalcone bound FFAR4-Giq complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.99,
+     "bound_components": [],
+     "released": "2026-09-16"
+    },
+    {
+     "id": "8ID8",
+     "title": "Cryo-EM structure of the TUG891 bound GPR120-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2023-03-15"
+    },
+    {
+     "id": "8ID9",
+     "title": "Cryo-EM structure of the eicosapentaenoic acid bound GPR120-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2023-03-15"
+    },
+    {
+     "id": "8T3O",
+     "title": "Cryo-EM structure of the TUG-891 bound FFA4-Gq complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [],
+     "released": "2024-01-17"
+    },
+    {
+     "id": "8H4I",
+     "title": "DHA-bound FFAR4 in complex with Gs",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8H4L",
+     "title": "DHA-bound FFAR4 in complex with Gq",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.07,
+     "bound_components": [],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8H4K",
+     "title": "GW9508-bound FFAR4 in complex with Gq",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [],
+     "released": "2023-06-21"
+    },
+    {
+     "id": "8ID3",
+     "title": "Cryo-EM structure of the 9-hydroxystearic acid bound GPR120-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [],
+     "released": "2023-03-15"
+    },
+    {
+     "id": "8ID4",
+     "title": "Cryo-EM structure of the linoleic acid bound GPR120-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [],
+     "released": "2023-03-15"
+    },
+    {
+     "id": "8T3Q",
+     "title": "Cryo-EM structure of the DHA bound FFA4-Gq complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.14,
+     "bound_components": [],
+     "released": "2024-01-24"
+    },
+    {
+     "id": "9XFJ",
+     "title": "Cryo-EM structure of the Bavachalcone bound GPR120-Giq complex (local refinement)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.25,
+     "bound_components": [],
+     "released": "2026-09-16"
+    }
+   ],
+   "n_experimental": 16,
+   "alphafold": {
+    "id": "AF-Q5NUL3-F1",
+    "mean_plddt": 79.31,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5NUL3-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.163
+   }
+  },
+  {
+   "gene": "FFAR1",
+   "name": "Free fatty acid receptor 1 / GPR40 (fat)",
+   "modality": "fat",
+   "mechanism": "gpcr_orthosteric",
+   "note": "",
+   "controls": [
+    "TAK-875",
+    "linoleic acid"
+   ],
+   "uniprot": {
+    "accession": "O14842",
+    "length": 300,
+    "protein_name": "Free fatty acid receptor 1",
+    "genes": [
+     "FFAR1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "5TZR",
+     "title": "GPR40 in complex with partial agonist MK-8666",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.2,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2017-06-07"
+    },
+    {
+     "id": "4PHU",
+     "title": "Crystal structure of Human GPR40 bound to allosteric agonist TAK-875",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.332,
+     "bound_components": [],
+     "released": "2014-07-16"
+    },
+    {
+     "id": "5KW2",
+     "title": "The extra-helical binding site of GPR40 and the structural basis for allosteric agonism and incretin stimulation",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.76,
+     "bound_components": [],
+     "released": "2018-05-02"
+    },
+    {
+     "id": "8EIT",
+     "title": "Structure of FFAR1-Gq complex bound to DHA",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2023-05-24"
+    },
+    {
+     "id": "8EJC",
+     "title": "Structure of FFAR1-Gq complex bound to TAK-875",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2023-05-24"
+    },
+    {
+     "id": "9K1C",
+     "title": "Cryo-EM structure of the DHA bound FFA1-Gi complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [],
+     "released": "2024-12-11"
+    },
+    {
+     "id": "5TZY",
+     "title": "GPR40 in complex with AgoPAM AP8 and partial agonist MK-8666",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 3.22,
+     "bound_components": [],
+     "released": "2017-06-07"
+    },
+    {
+     "id": "8T3V",
+     "title": "Cryo-EM structure of the DHA bound FFA1-Gq complex",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.39,
+     "bound_components": [],
+     "released": "2024-01-24"
+    },
+    {
+     "id": "8EJK",
+     "title": "Structure of FFAR1-Gq complex bound to TAK-875 in a lipid nanodisc",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [],
+     "released": "2023-05-24"
+    }
+   ],
+   "n_experimental": 9,
+   "alphafold": {
+    "id": "AF-O14842-F1",
+    "mean_plddt": 89.75,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O14842-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.057
+   }
+  },
+  {
+   "gene": "TRPV1",
+   "name": "Transient receptor potential cation channel V1 (pungent, heat)",
+   "modality": "pungent",
+   "mechanism": "channel_ligand",
+   "note": "",
+   "controls": [
+    "capsaicin"
+   ],
+   "uniprot": {
+    "accession": "Q8NER1",
+    "length": 839,
+    "protein_name": "Transient receptor potential cation channel subfamily V member 1",
+    "genes": [
+     "TRPV1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "11CL",
+     "title": "Structure of human TRPV1 in complex with Asivatrep",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.1,
+     "bound_components": [],
+     "released": "2026-06-03"
+    },
+    {
+     "id": "8GFA",
+     "title": "Cryo-EM structure of human TRPV1 in complex with the analgesic drug SB-366791",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.29,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2023-05-10"
+    },
+    {
+     "id": "11CN",
+     "title": "Structure of human TRPV1 in complex with Mavatrep",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.37,
+     "bound_components": [],
+     "released": "2026-06-03"
+    },
+    {
+     "id": "11CO",
+     "title": "Structure of human TRPV1 in Complex with JNJ-17203212",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.49,
+     "bound_components": [],
+     "released": "2026-06-03"
+    },
+    {
+     "id": "11CJ",
+     "title": "Structure of human TRPV1 in Apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.52,
+     "bound_components": [],
+     "released": "2026-06-03"
+    },
+    {
+     "id": "8X94",
+     "title": "Structure of human TRPV1 in complex with antagonist --protein purified without CHS",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.55,
+     "bound_components": [],
+     "released": "2024-08-14"
+    },
+    {
+     "id": "8GF9",
+     "title": "Cryo-EM structure of human TRPV1 in cNW11 nanodisc and POPC:POPE:POPG lipids",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.58,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2023-05-10"
+    },
+    {
+     "id": "9PEA",
+     "title": "Cryo-EM structure of full-length human TRPV1 in complex with analgesic MSP20",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.6,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2026-07-22"
+    },
+    {
+     "id": "9VU0",
+     "title": "Structure of hTRPV1 in apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.63,
+     "bound_components": [],
+     "released": "2026-07-15"
+    },
+    {
+     "id": "9P6B",
+     "title": "Cryo-EM structure of full-length human TRPV1 in the presence of alpha-humulene",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.74,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2025-07-23"
+    },
+    {
+     "id": "8JQR",
+     "title": "Structure of human TRPV1 in complex with antagonist",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.75,
+     "bound_components": [],
+     "released": "2024-08-14"
+    },
+    {
+     "id": "8YCP",
+     "title": "structure of human trpv1 in complex with BC5",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.87,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2025-01-29"
+    },
+    {
+     "id": "8GF8",
+     "title": "Cryo-EM structure of human TRPV1 in cNW11 nanodisc and soybean lipids",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [
+      "NA"
+     ],
+     "released": "2023-05-10"
+    },
+    {
+     "id": "11CK",
+     "title": "Structure of human TRPV1 in complex with 6-Iodo-CAP (CAY10448)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.9,
+     "bound_components": [],
+     "released": "2026-06-03"
+    },
+    {
+     "id": "9VTZ",
+     "title": "Structure of hTRPV1 complexed with LIQ",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.26,
+     "bound_components": [],
+     "released": "2026-07-15"
+    },
+    {
+     "id": "6L93",
+     "title": "X-ray structure of the ligand-free human TRPV1 ankyrin repeat domain",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 4.47,
+     "bound_components": [],
+     "released": "2020-03-18"
+    }
+   ],
+   "n_experimental": 16,
+   "alphafold": {
+    "id": "AF-Q8NER1-F1",
+    "mean_plddt": 71.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q8NER1-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.253
+   }
+  },
+  {
+   "gene": "TRPA1",
+   "name": "Transient receptor potential cation channel A1 (pungent)",
+   "modality": "pungent",
+   "mechanism": "channel_ligand",
+   "note": "",
+   "controls": [
+    "allyl isothiocyanate"
+   ],
+   "uniprot": {
+    "accession": "O75762",
+    "length": 1119,
+    "protein_name": "Transient receptor potential cation channel subfamily A member 1",
+    "genes": [
+     "TRPA1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "6HC8",
+     "title": "Factor Inhibiting HIF (FIH) in complex with zinc, NOG and TRPA1 (313-339)",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 1.9,
+     "bound_components": [
+      "OGA",
+      "ZN"
+     ],
+     "released": "2019-08-28"
+    },
+    {
+     "id": "9VU1",
+     "title": "Structure of hTRPA1 complexed with LIQA",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.59,
+     "bound_components": [],
+     "released": "2026-07-15"
+    },
+    {
+     "id": "6V9V",
+     "title": "Structure of TRPA1 modified by Bodipy-iodoacetamide with bound calcium, LMNG",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.6,
+     "bound_components": [
+      "CA",
+      "QT4"
+     ],
+     "released": "2020-05-06"
+    },
+    {
+     "id": "7OR1",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in complex with the antagonist 3-60, conformation 1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.64,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2022-06-22"
+    },
+    {
+     "id": "7OR0",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in complex with the antagonist 3-60, conformation 2",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.64,
+     "bound_components": [
+      "CA",
+      "NAG"
+     ],
+     "released": "2022-06-22"
+    },
+    {
+     "id": "9MOE",
+     "title": "Preclinical and clinical evaluation of a novel TRPA1 antagonist LY3526318",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [],
+     "released": "2025-05-21"
+    },
+    {
+     "id": "6PQQ",
+     "title": "Cryo-EM structure of human TRPA1 C621S mutant in the apo state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.81,
+     "bound_components": [],
+     "released": "2020-01-08"
+    },
+    {
+     "id": "6PQO",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in complex with the covalent agonist JT010",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.88,
+     "bound_components": [
+      "JT0"
+     ],
+     "released": "2020-01-08"
+    },
+    {
+     "id": "6X2J",
+     "title": "Structure of human TRPA1 in complex with agonist GNE551",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2020-11-18"
+    },
+    {
+     "id": "7JUP",
+     "title": "Structure of human TRPA1 in complex with antagonist compound 21",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.05,
+     "bound_components": [],
+     "released": "2021-03-31"
+    },
+    {
+     "id": "6PQP",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in complex with the covalent agonist BITC",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.06,
+     "bound_components": [
+      "9BE"
+     ],
+     "released": "2020-01-08"
+    },
+    {
+     "id": "9M8S",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in ligand-free state.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [],
+     "released": "2025-10-29"
+    },
+    {
+     "id": "6V9W",
+     "title": "Structure of TRPA1 (ligand-free) with bound calcium, LMNG",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.1,
+     "bound_components": [
+      "CA"
+     ],
+     "released": "2020-05-06"
+    },
+    {
+     "id": "6V9X",
+     "title": "Structure of TRPA1 modified by iodoacetamide, PMAL-C8",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2020-05-06"
+    },
+    {
+     "id": "6WJ5",
+     "title": "Structure of human TRPA1 in complex with inhibitor GDC-0334",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [],
+     "released": "2021-02-17"
+    },
+    {
+     "id": "6V9Y",
+     "title": "Structure of TRPA1 bound with A-967079, PMAL-C8",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [],
+     "released": "2020-05-06"
+    },
+    {
+     "id": "9M8N",
+     "title": "Cryo-EM structure of the human TRPA1 ion channel in complex with crotalphine.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.81,
+     "bound_components": [],
+     "released": "2025-10-29"
+    },
+    {
+     "id": "3J9P",
+     "title": "Structure of the TRPA1 ion channel determined by electron cryo-microscopy",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.24,
+     "bound_components": [],
+     "released": "2015-04-08"
+    }
+   ],
+   "n_experimental": 18,
+   "alphafold": {
+    "id": "AF-O75762-F1",
+    "mean_plddt": 81.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O75762-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.088
+   }
+  },
+  {
+   "gene": "TRPM8",
+   "name": "Transient receptor potential cation channel M8 (cooling)",
+   "modality": "cooling",
+   "mechanism": "channel_ligand",
+   "note": "",
+   "controls": [
+    "menthol"
+   ],
+   "uniprot": {
+    "accession": "Q7Z2W7",
+    "length": 1104,
+    "protein_name": "Transient receptor potential cation channel subfamily M member 8",
+    "genes": [
+     "TRPM8"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8BDC",
+     "title": "Human apo TRPM8 in a closed state (composite map)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.65,
+     "bound_components": [],
+     "released": "2023-11-01"
+    },
+    {
+     "id": "9ZCU",
+     "title": "Human TRPM8 V915Y fully-swapped, closed, ligand-free structure resolved in GDN",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.86,
+     "bound_components": [],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "9P8Y",
+     "title": "Human TRPM8 closed, ligand-free structure resolved in GDN using cryo-EM",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "9PB5",
+     "title": "Human TRPM8 menthol bound structure at 4 degrees Celsius resolved in cell vesicles using cryo-EM",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "9ZCV",
+     "title": "Human TRPM8 fully-swapped, desensitized, ligand-free structure at 4 degrees Celsius resolved in cell vesicles",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.65,
+     "bound_components": [],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "9ZF0",
+     "title": "Human TRPM8 fully-swapped, ligand-free structure in the absence of calcium at 4 degrees Celsius resolved in cell vesicles",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.71,
+     "bound_components": [],
+     "released": "2026-03-25"
+    }
+   ],
+   "n_experimental": 6,
+   "alphafold": {
+    "id": "AF-Q7Z2W7-F1",
+    "mean_plddt": 80.31,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7Z2W7-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.074
+   }
+  },
+  {
+   "gene": "TRPM5",
+   "name": "Transient receptor potential cation channel M5 (taste signalling)",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q9NZQ8",
+    "length": 1165,
+    "protein_name": "Transient receptor potential cation channel subfamily M member 5",
+    "genes": [
+     "TRPM5"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q9NZQ8-F1",
+    "mean_plddt": 77.06,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NZQ8-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.124
+   }
+  },
+  {
+   "gene": "GNAT3",
+   "name": "Guanine nucleotide-binding protein G(t) subunit alpha-3 / gustducin",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "A8MTJ3",
+    "length": 354,
+    "protein_name": "Guanine nucleotide-binding protein G(t) subunit alpha-3",
+    "genes": [
+     "GNAT3"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8VY9",
+     "title": "CryoEM structure of Ggust-coupled TAS2R14 with cholesterol and an intracellular tastant",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.88,
+     "bound_components": [],
+     "released": "2024-04-03"
+    },
+    {
+     "id": "8YKY",
+     "title": "Structure of human class T GPCR TAS2R14-Ggustducin complex with agonist 28.1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.99,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "25ST",
+     "title": "cryo-EM structure of human TAS2R4 with amino acids",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2026-06-24"
+    },
+    {
+     "id": "9OXB",
+     "title": "CryoEM structure of Ggust-coupled TAS2R43 with aristolochic acid I",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.0,
+     "bound_components": [],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "8RQL",
+     "title": "TAS2R14 receptor bound to flufenamic acid and gustducin",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.03,
+     "bound_components": [],
+     "released": "2024-11-27"
+    },
+    {
+     "id": "8XQP",
+     "title": "Structure of human class T GPCR TAS2R14-Gustducin complex with Aristolochic acid A.",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.29,
+     "bound_components": [],
+     "released": "2024-07-10"
+    },
+    {
+     "id": "25SU",
+     "title": "cryo-EM structure of human TAS2R4",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [],
+     "released": "2026-07-15"
+    }
+   ],
+   "n_experimental": 7,
+   "alphafold": {
+    "id": "AF-A8MTJ3-F1",
+    "mean_plddt": 93.88,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-A8MTJ3-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.008
+   }
+  },
+  {
+   "gene": "PLCB2",
+   "name": "1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase beta-2",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q00722",
+    "length": 1185,
+    "protein_name": "1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase beta-2",
+    "genes": [
+     "PLCB2"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "2ZKM",
+     "title": "Crystal Structure of Phospholipase C Beta 2",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 1.62,
+     "bound_components": [
+      "CA"
+     ],
+     "released": "2008-08-12"
+    },
+    {
+     "id": "2FJU",
+     "title": "Activated Rac1 bound to its effector phospholipase C beta 2",
+     "method": "X-RAY DIFFRACTION",
+     "resolution": 2.2,
+     "bound_components": [
+      "CA",
+      "GSP",
+      "MG"
+     ],
+     "released": "2006-11-21"
+    }
+   ],
+   "n_experimental": 2,
+   "alphafold": {
+    "id": "AF-Q00722-F1",
+    "mean_plddt": 83.69,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q00722-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.143
+   }
+  },
+  {
+   "gene": "ITPR3",
+   "name": "Inositol 1,4,5-trisphosphate receptor type 3",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q14573",
+    "length": 2671,
+    "protein_name": "Inositol 1,4,5-trisphosphate-gated calcium channel ITPR3",
+    "genes": [
+     "ITPR3"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8TKG",
+     "title": "Human Type 3 IP3 Receptor - Resting State (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.5,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TK8",
+     "title": "Human Type 3 IP3 Receptor - Resting State (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.7,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TLA",
+     "title": "Human Type 3 IP3 Receptor - Higher-Order Inhibited State - Symmetry Mate 1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TKF",
+     "title": "Human Type 3 IP3 Receptor - Activated State (+IP3/ATP/JD Ca2+)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "7T3P",
+     "title": "IP3 and ATP bound type 3 IP3 receptor in the pre-active A state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.2,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2022-03-23"
+    },
+    {
+     "id": "8TL9",
+     "title": "Human Type 3 IP3 Receptor - Resting State (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "7T3Q",
+     "title": "IP3 and ATP bound type 3 IP3 receptor in the pre-active B state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.3,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2022-03-23"
+    },
+    {
+     "id": "6DQN",
+     "title": "Class 1 IP3-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.33,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "7T3R",
+     "title": "IP3 and ATP bound type 3 IP3 receptor in the pre-active C state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.4,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2022-03-23"
+    },
+    {
+     "id": "6DQJ",
+     "title": "Human type 3 1,4,5-inositol trisphosphate receptor in a ligand-free state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.49,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "8TKH",
+     "title": "Human Type 3 IP3 Receptor - Labile Resting State 1 (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.5,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TKI",
+     "title": "Human Type 3 IP3 Receptor - Labile Resting State 2 (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TKE",
+     "title": "Human Type 3 IP3 Receptor - Preactivated+Ca2+ State (+IP3/ATP/JD Ca2+)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.6,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "8TKD",
+     "title": "Human Type 3 IP3 Receptor - Preactivated State (+IP3/ATP)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.7,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2023-11-08"
+    },
+    {
+     "id": "7T3U",
+     "title": "IP3, ATP, and Ca2+ bound type 3 IP3 receptor in the inactive state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.7,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2022-03-23"
+    },
+    {
+     "id": "6UQK",
+     "title": "Cryo-EM structure of type 3 IP3 receptor revealing presence of a self-binding peptide",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.77,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2020-01-15"
+    },
+    {
+     "id": "7T3T",
+     "title": "IP3, ATP, and Ca2+ bound type 3 IP3 receptor in the active state",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.8,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2022-03-23"
+    },
+    {
+     "id": "6DQV",
+     "title": "Class 2 IP3-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.82,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "6DRC",
+     "title": "High IP3 Ca2+ human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.92,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "6DRA",
+     "title": "Low IP3 Ca2+ human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.96,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "6DQS",
+     "title": "Class 3 IP3-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.12,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "6DR2",
+     "title": "Ca2+-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.33,
+     "bound_components": [
+      "CA",
+      "ZN"
+     ],
+     "released": "2018-07-18"
+    },
+    {
+     "id": "6DR0",
+     "title": "Class 5 IP3-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.47,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    },
+    {
+     "id": "6DQZ",
+     "title": "Class 4 IP3-bound human type 3 1,4,5-inositol trisphosphate receptor",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 6.01,
+     "bound_components": [
+      "ZN"
+     ],
+     "released": "2018-08-01"
+    }
+   ],
+   "n_experimental": 24,
+   "alphafold": {
+    "id": "AF-Q14573-F1",
+    "mean_plddt": 73.44,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q14573-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.13
+   }
+  },
+  {
+   "gene": "CALHM1",
+   "name": "Calcium homeostasis modulator 1 (ATP release)",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q8IU99",
+    "length": 346,
+    "protein_name": "Calcium homeostasis modulator protein 1",
+    "genes": [
+     "CALHM1"
+    ]
+   },
+   "experimental": [
+    {
+     "id": "8GMP",
+     "title": "Cryo-EM structure of octameric human CALHM1 with a I109W point mutation",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 2.8,
+     "bound_components": [],
+     "released": "2023-07-26"
+    },
+    {
+     "id": "8GMR",
+     "title": "Cryo-EM structure of octameric human CALHM1",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.76,
+     "bound_components": [],
+     "released": "2023-07-26"
+    },
+    {
+     "id": "8S8Z",
+     "title": "Cryo-EM structure of octameric human CALHM1 (I109W) in complex with ruthenium red",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 3.91,
+     "bound_components": [],
+     "released": "2023-07-26"
+    },
+    {
+     "id": "8S90",
+     "title": "Cryo-EM structure of octameric human CALHM1 (I109W) in complex with ruthenium red (C1)",
+     "method": "ELECTRON MICROSCOPY",
+     "resolution": 4.73,
+     "bound_components": [],
+     "released": "2023-07-26"
+    }
+   ],
+   "n_experimental": 4,
+   "alphafold": {
+    "id": "AF-Q8IU99-F1",
+    "mean_plddt": 74.94,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q8IU99-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.162
+   }
+  },
+  {
+   "gene": "CALHM3",
+   "name": "Calcium homeostasis modulator 3 (ATP release)",
+   "modality": "signalling",
+   "mechanism": "signalling",
+   "note": "",
+   "controls": [],
+   "uniprot": {
+    "accession": "Q86XJ0",
+    "length": 344,
+    "protein_name": "Calcium homeostasis modulator protein 3",
+    "genes": [
+     "CALHM3"
+    ]
+   },
+   "experimental": [],
+   "n_experimental": 0,
+   "alphafold": {
+    "id": "AF-Q86XJ0-F1",
+    "mean_plddt": 79.25,
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q86XJ0-F1-model_v6.pdb",
+    "version": 6,
+    "fraction_plddt_very_low": 0.14
+   }
+  }
+ ]
+}

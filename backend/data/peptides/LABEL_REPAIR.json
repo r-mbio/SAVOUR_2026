@@ -1,0 +1,31 @@
+{
+  "method": "rewritten from taste_master.csv (per-source label parsing, conflicts dropped)",
+  "positives": {
+    "sweet": 162,
+    "umami": 729,
+    "bitter": 546,
+    "kokumi": 223
+  },
+  "verified_negatives": {
+    "bitter": 507,
+    "umami": 349
+  },
+  "files": {
+    "known_umami_peptides.csv": {
+      "rows_before": 1404,
+      "rows_after": 729
+    },
+    "known_bitter_peptides.csv": {
+      "rows_before": 1039,
+      "rows_after": 546
+    },
+    "peptides/combined_multilabel.csv": {
+      "rows_before": 2003,
+      "rows_after": 1368
+    },
+    "peptides/analysis/combined_multilabel_dedup.csv": {
+      "rows_before": 2026,
+      "rows_after": 1344
+    }
+  }
+}

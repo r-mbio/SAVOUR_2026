@@ -1,0 +1,105 @@
+{
+ "n_worlds": 3000,
+ "rna_prior_g_per_100g_dm": [
+  8.0,
+  11.5,
+  15.0
+ ],
+ "plans": {
+  "autolysis only, no added enzyme (50 C, pH 5.3, 24 h)": {
+   "gmp": {
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0
+   },
+   "total_5nmp": {
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0
+   },
+   "flavour_gmp_plus_imp": {
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0
+   },
+   "rna_in": {
+    "p10": 9.566732172111653,
+    "p50": 11.500440066652468,
+    "p90": 13.434630197381546
+   }
+  },
+  "phosphodiesterase-like (nuclease P1 0.3 g, 60 C, pH 5.3, 8 h, after autolysis disruption)": {
+   "gmp": {
+    "p10": 0.002333088594464551,
+    "p50": 0.03835556842770081,
+    "p90": 0.24355378492000304
+   },
+   "total_5nmp": {
+    "p10": 0.008726115681870114,
+    "p50": 0.1433088395541787,
+    "p90": 0.92083092228087
+   },
+   "flavour_gmp_plus_imp": {
+    "p10": 0.002333088594464551,
+    "p50": 0.03835556842770081,
+    "p90": 0.24355378492000304
+   },
+   "rna_in": {
+    "p10": 9.566732172111653,
+    "p50": 11.500440066652468,
+    "p90": 13.434630197381546
+   }
+  },
+  "model's best plan (heat step, P1 70 C 6 h, AMP deaminase)": {
+   "gmp": {
+    "p10": 1.4894801865896452,
+    "p50": 1.8876393477496092,
+    "p90": 2.3474530540808445
+   },
+   "total_5nmp": {
+    "p10": 5.65757529884088,
+    "p50": 7.091689480244792,
+    "p90": 8.699618911733545
+   },
+   "flavour_gmp_plus_imp": {
+    "p10": 2.8747210573600923,
+    "p50": 3.637816684349813,
+    "p90": 4.487249861965472
+   },
+   "rna_in": {
+    "p10": 9.566732172111653,
+    "p50": 11.500440066652468,
+    "p90": 13.434630197381546
+   }
+  }
+ },
+ "comparison": {
+  "autolysis_only": {
+   "model_gmp_p50": 0.0,
+   "published_g_per_100g": [
+    0.082,
+    0.907
+   ],
+   "verdict": "MODEL GAP: the nucleotide model has no endogenous yeast nuclease or phosphodiesterase, so autolysis without added enzyme yields nothing, whereas published autolysis gives 0.08-0.9 g/100 g GMP"
+  },
+  "pde_like": {
+   "model_gmp": {
+    "p10": 0.002333088594464551,
+    "p50": 0.03835556842770081,
+    "p90": 0.24355378492000304
+   },
+   "published_best_g_per_100g": 0.93,
+   "share_of_worlds_below_published_best": 0.999
+  },
+  "best_plan_total_nmp": {
+   "model": {
+    "p10": 5.65757529884088,
+    "p50": 7.091689480244792,
+    "p90": 8.699618911733545
+   },
+   "published_extract_g_per_100g_yeast_dm_approx": 2.0,
+   "ratio_model_to_published": 3.545844740122396
+  }
+ },
+ "reading": "The model predicts about 7.1 g total 5'-nucleotides per 100 g dry yeast for its best plan, about 3.5 times the roughly 2.0 g implied by the published enzymatic extract, and GMP for a phosphodiesterase-like plan of 0.04 g/100 g against a published best of 0.93. The model is therefore optimistic relative to published yields, most plausibly because its assumed RNA content (8-15 g/100 g DM) and RNA accessibility/conversion are higher than in the published processes. Treat absolute yields and the RNA acceptance threshold as upper bounds until a real spent-yeast batch is measured."
+}

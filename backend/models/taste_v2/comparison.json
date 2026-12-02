@@ -1,0 +1,104 @@
+{
+  "v1_esm35m": {
+    "backend": "esm2_separate+rules",
+    "tasks": {
+      "kokumi": {
+        "auc_vs_background": 0.8199,
+        "ap_vs_background": 0.3997,
+        "recall_at_5pct_bg_fpr": 0.4474,
+        "recall_at_1pct_bg_fpr": 0.2368,
+        "auc_all": 0.8398,
+        "f1_at_thr": 0.203,
+        "n_pos": 38,
+        "n_bg": 510,
+        "n": 930
+      },
+      "umami": {
+        "auc_vs_background": 0.6638,
+        "ap_vs_background": 0.3385,
+        "recall_at_5pct_bg_fpr": 0.1583,
+        "recall_at_1pct_bg_fpr": 0.0216,
+        "auc_all": 0.6423,
+        "f1_at_thr": 0.3266,
+        "n_pos": 139,
+        "n_bg": 510,
+        "n": 930,
+        "auc_vs_experimental_negatives": 0.5014
+      },
+      "bitter": {
+        "auc_vs_background": 0.8407,
+        "ap_vs_background": 0.7093,
+        "recall_at_5pct_bg_fpr": 0.555,
+        "recall_at_1pct_bg_fpr": 0.115,
+        "auc_all": 0.8195,
+        "f1_at_thr": 0.5115,
+        "n_pos": 200,
+        "n_bg": 510,
+        "n": 930,
+        "auc_vs_experimental_negatives": 0.6506
+      },
+      "sweet": {
+        "auc_vs_background": 0.8249,
+        "ap_vs_background": 0.1359,
+        "recall_at_5pct_bg_fpr": 0.0,
+        "recall_at_1pct_bg_fpr": 0.0,
+        "auc_all": 0.8337,
+        "f1_at_thr": 0.08,
+        "n_pos": 30,
+        "n_bg": 510,
+        "n": 930
+      }
+    }
+  },
+  "v2_current": {
+    "backend": "taste_v2_esm2+rules",
+    "tasks": {
+      "kokumi": {
+        "auc_vs_background": 0.8424,
+        "ap_vs_background": 0.4923,
+        "recall_at_5pct_bg_fpr": 0.5,
+        "recall_at_1pct_bg_fpr": 0.2895,
+        "auc_all": 0.8302,
+        "f1_at_thr": 0.1508,
+        "n_pos": 38,
+        "n_bg": 510,
+        "n": 930
+      },
+      "umami": {
+        "auc_vs_background": 0.7944,
+        "ap_vs_background": 0.5094,
+        "recall_at_5pct_bg_fpr": 0.259,
+        "recall_at_1pct_bg_fpr": 0.0791,
+        "auc_all": 0.7932,
+        "f1_at_thr": 0.3282,
+        "n_pos": 139,
+        "n_bg": 510,
+        "n": 930,
+        "auc_vs_experimental_negatives": 0.801
+      },
+      "bitter": {
+        "auc_vs_background": 0.9358,
+        "ap_vs_background": 0.8842,
+        "recall_at_5pct_bg_fpr": 0.755,
+        "recall_at_1pct_bg_fpr": 0.415,
+        "auc_all": 0.9011,
+        "f1_at_thr": 0.6946,
+        "n_pos": 200,
+        "n_bg": 510,
+        "n": 930,
+        "auc_vs_experimental_negatives": 0.7983
+      },
+      "sweet": {
+        "auc_vs_background": 0.8249,
+        "ap_vs_background": 0.1359,
+        "recall_at_5pct_bg_fpr": 0.0,
+        "recall_at_1pct_bg_fpr": 0.0,
+        "auc_all": 0.8337,
+        "f1_at_thr": 0.08,
+        "n_pos": 30,
+        "n_bg": 510,
+        "n": 930
+      }
+    }
+  }
+}

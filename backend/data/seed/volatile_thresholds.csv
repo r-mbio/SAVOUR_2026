@@ -1,0 +1,19 @@
+compound,category,odour_descriptor,threshold_ppb,precursor,reference
+hexanal,beany,green/grassy/beany,4.5,linoleic acid LOX,Belitz2009
+pentanal,beany,green/rancid,12.0,linoleic acid LOX,Belitz2009
+nonanal,rancid,fatty/rancid,1.0,oleic acid oxidation,Belitz2009
+1-octen-3-ol,beany,mushroom/beany,1.0,linoleic acid LOX,Belitz2009
+2-pentylfuran,beany,beany/green,6.0,linoleic acid LOX,Belitz2009
+2-methoxy-3-isobutylpyrazine,beany,earthy/beany,0.002,methoxypyrazine,Belitz2009
+methional,brothy,brothy/potato,0.2,Met Strecker,Mottram1998
+2-methylpropanal,malty,malty/chocolate,1.0,Val Strecker,Mottram1998
+3-methylbutanal,malty,malty/chocolate,0.2,Leu Strecker,Mottram1998
+2-methylbutanal,malty,malty/chocolate,0.3,Ile Strecker,Mottram1998
+phenylacetaldehyde,floral,honey/floral,1.0,Phe Strecker,Mottram1998
+2-acetylpyrazine,roasted,roasted/nutty,62.0,Maillard,Mottram1998
+2-acetyl-1-pyrroline,roasted,popcorn/roasted,0.1,Maillard,Mottram1998
+furfural,burnt,caramel/burnt,3000.0,sugar degradation,Belitz2009
+2-furfurylthiol,brothy,coffee/brothy,0.01,Maillard/Cys,Mottram1998
+dimethyl sulfide,sulfur,sulfur/cabbage,10.0,Met,Belitz2009
+dimethyl disulfide,sulfur,sulfur/onion,7.6,Cys/Met,Belitz2009
+acetaldehyde,caramel,caramel/fruity,25.0,Ala Strecker,Mottram1998

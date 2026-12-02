@@ -1,0 +1,325 @@
+{
+ "protocol_sha256": "109e7058261348c71252eacde7dc4216705fce6b0a2eecab846517451eae40d6",
+ "rows": [
+  {
+   "peptide": "gEG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)NCC(=O)O",
+   "uM": 1000,
+   "heavy": 14,
+   "affinity": -6.79294,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEM",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CCSC)C(=O)O",
+   "uM": 500,
+   "heavy": 18,
+   "affinity": -7.21031,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gES",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CO)C(=O)O",
+   "uM": 300,
+   "heavy": 16,
+   "affinity": -7.03027,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEL",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CC(C)C)C(=O)O",
+   "uM": 100,
+   "heavy": 18,
+   "affinity": -7.19381,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEI",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H]([C@@H](C)CC)C(=O)O",
+   "uM": 100,
+   "heavy": 18,
+   "affinity": -7.80862,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEA",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C)C(=O)O",
+   "uM": 50,
+   "heavy": 15,
+   "affinity": -7.47741,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gET",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H]([C@@H](C)O)C(=O)O",
+   "uM": 50,
+   "heavy": 17,
+   "affinity": -7.30257,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEV",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)O",
+   "uM": 10,
+   "heavy": 17,
+   "affinity": -7.5847,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEC",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CS)C(=O)O",
+   "uM": 3,
+   "heavy": 16,
+   "affinity": -6.9961,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVV",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](C(C)C)C(=O)O",
+   "uM": 1000,
+   "heavy": 24,
+   "affinity": -8.59476,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVE",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+   "uM": 1000,
+   "heavy": 26,
+   "affinity": -9.01524,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVK",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCCCN)C(=O)O",
+   "uM": 1000,
+   "heavy": 26,
+   "affinity": -8.42622,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVR",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCCNC(N)=N)C(=O)O",
+   "uM": 1000,
+   "heavy": 28,
+   "affinity": -8.86373,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVD",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)O",
+   "uM": 1000,
+   "heavy": 25,
+   "affinity": -8.49812,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVM",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCSC)C(=O)O",
+   "uM": 1000,
+   "heavy": 25,
+   "affinity": -7.79101,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVT",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H]([C@@H](C)O)C(=O)O",
+   "uM": 1000,
+   "heavy": 24,
+   "affinity": -8.48608,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gELG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)O",
+   "uM": 300,
+   "heavy": 22,
+   "affinity": -8.17004,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gETG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H]([C@@H](C)O)C(=O)NCC(=O)O",
+   "uM": 300,
+   "heavy": 21,
+   "affinity": -7.96543,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEPG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N1CCC[C@H]1C(=O)NCC(=O)O",
+   "uM": 300,
+   "heavy": 21,
+   "affinity": -8.02552,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVA",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](C)C(=O)O",
+   "uM": 300,
+   "heavy": 22,
+   "affinity": -8.67786,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEIG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H]([C@@H](C)CC)C(=O)NCC(=O)O",
+   "uM": 100,
+   "heavy": 22,
+   "affinity": -7.66551,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVH",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)O",
+   "uM": 100,
+   "heavy": 27,
+   "affinity": -8.87864,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVF",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+   "uM": 30,
+   "heavy": 28,
+   "affinity": -9.11486,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVS",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CO)C(=O)O",
+   "uM": 30,
+   "heavy": 23,
+   "affinity": -8.08744,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVP",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N1CCC[C@H]1C(=O)O",
+   "uM": 30,
+   "heavy": 24,
+   "affinity": -8.24401,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVN",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)O",
+   "uM": 30,
+   "heavy": 25,
+   "affinity": -8.31113,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gECG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CS)C(=O)NCC(=O)O",
+   "uM": 3,
+   "heavy": 20,
+   "affinity": -7.35985,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEAG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C)C(=O)NCC(=O)O",
+   "uM": 10,
+   "heavy": 19,
+   "affinity": -7.68322,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gESG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](CO)C(=O)NCC(=O)O",
+   "uM": 10,
+   "heavy": 20,
+   "affinity": -7.85184,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVQ",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)O",
+   "uM": 10,
+   "heavy": 26,
+   "affinity": -8.84513,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVC",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CS)C(=O)O",
+   "uM": 10,
+   "heavy": 23,
+   "affinity": -8.13615,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  },
+  {
+   "peptide": "gEVG",
+   "smiles": "N[C@@H](C(=O)O)CCC(=O)N[C@@H](C(C)C)C(=O)NCC(=O)O",
+   "uM": 0.1,
+   "heavy": 21,
+   "affinity": -7.88311,
+   "ok": true,
+   "fail": "",
+   "poses_in_pocket": 5
+  }
+ ]
+}

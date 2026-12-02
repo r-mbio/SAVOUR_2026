@@ -1,0 +1,3610 @@
+{
+ "split": {
+  "train": 3404,
+  "val": 766,
+  "test": 930
+ },
+ "protocol": "ESM ablations for the taste-peptide classifiers: model size, layer, pooling and classifier head.\n\nSame rows, same similarity-grouped split (seed 13), same random-fragment negatives and the same labels as scripts/benchmark_baselines.py, so every number is directly comparable with\nTable S1 of the peptide paper. Nothing is chosen on the test split: the regularisation of each head is chosen on validation average precision, and every configuration is reported, not only\nthe best. The test split is scored once per configuration.\n\n  A. size x layer    : ESM-2 8M, 35M, 650M and 3B, five layers each, mean pooling + the 15 literature features, logistic regression (the production recipe)\n  B. pooling         : at the production size and layer: mean, max, mean + max, BOS token, and mean + the 15 features (production)\n  C. classifier head : at the production size, layer and pooling: logistic regression, RBF SVM, MLP, random forest, k-nearest neighbours\n  D. features        : embedding alone vs + the 15 literature features (production size and layer)",
+ "tasks": {
+  "kokumi": {
+   "layer_production": 33,
+   "n_test_pos": 38,
+   "n_test_bg": 510,
+   "configs": [
+    {
+     "group": "reference",
+     "label": "ESM-2 650M, production layer, mean, +15 features, LR",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7414828431372549,
+      "ap_bg": 0.3613493730830779
+     },
+     "test": {
+      "auc_bg": 0.834158926728586,
+      "ap_bg": 0.4518648693715665,
+      "auc_bg_ci": [
+       0.744456788340493,
+       0.9073828889835753
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 2",
+     "size": "8M",
+     "layer": 2,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7443014705882353,
+      "ap_bg": 0.3690703296817741
+     },
+     "test": {
+      "auc_bg": 0.8388544891640867,
+      "ap_bg": 0.4185725593738775,
+      "auc_bg_ci": [
+       0.7617757116358911,
+       0.904644012944984
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.004185603840425527,
+      "ci": [
+       -0.02807146542827666,
+       0.02128126898686102
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 3",
+     "size": "8M",
+     "layer": 3,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.728063725490196,
+      "ap_bg": 0.3911912587870928
+     },
+     "test": {
+      "auc_bg": 0.8070175438596491,
+      "ap_bg": 0.38126123595174477,
+      "auc_bg_ci": [
+       0.7150949731486346,
+       0.8842697220393723
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.027632371187035713,
+      "ci": [
+       -0.004750369204735991,
+       0.060570297563219896
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 4",
+     "size": "8M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7681985294117647,
+      "ap_bg": 0.37774466329191925
+     },
+     "test": {
+      "auc_bg": 0.8314241486068111,
+      "ap_bg": 0.3819674816084955,
+      "auc_bg_ci": [
+       0.7502658675179513,
+       0.9023717055106906
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.003244931955328046,
+      "ci": [
+       -0.030717929615169635,
+       0.038946263877194805
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 5",
+     "size": "8M",
+     "layer": 5,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.7690563725490196,
+      "ap_bg": 0.3881081074901095
+     },
+     "test": {
+      "auc_bg": 0.8196594427244582,
+      "ap_bg": 0.4267561876786492,
+      "auc_bg_ci": [
+       0.7268179367770663,
+       0.8997064183669642
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.015560558086990976,
+      "ci": [
+       -0.018769717933510115,
+       0.05218481586777657
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 6",
+     "size": "8M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.7488970588235294,
+      "ap_bg": 0.3691901465397039
+     },
+     "test": {
+      "auc_bg": 0.8239938080495355,
+      "ap_bg": 0.4386910257414728,
+      "auc_bg_ci": [
+       0.7439515970368266,
+       0.904844955832781
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.010859821980783295,
+      "ci": [
+       -0.027614004118858494,
+       0.05364452996723709
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 4",
+     "size": "35M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7746936274509805,
+      "ap_bg": 0.4220066490629369
+     },
+     "test": {
+      "auc_bg": 0.8286893704850362,
+      "ap_bg": 0.4278422814440756,
+      "auc_bg_ci": [
+       0.743920477193007,
+       0.9022178314760981
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.005752222944753611,
+      "ci": [
+       -0.025257710078864938,
+       0.03468571428571416
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 6",
+     "size": "35M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7756127450980392,
+      "ap_bg": 0.3869768228546628
+     },
+     "test": {
+      "auc_bg": 0.8399896800825593,
+      "ap_bg": 0.43021482490907365,
+      "auc_bg_ci": [
+       0.760198772263218,
+       0.9063107608911677
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.005893983778742465,
+      "ci": [
+       -0.043876431141776244,
+       0.028322255921961872
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 8",
+     "size": "35M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.7745098039215685,
+      "ap_bg": 0.4181786004268295
+     },
+     "test": {
+      "auc_bg": 0.8169762641898866,
+      "ap_bg": 0.3827945823947884,
+      "auc_bg_ci": [
+       0.7249784928257731,
+       0.8918347232108703
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.017329347031964894,
+      "ci": [
+       -0.012641137534200006,
+       0.05225407710802749
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 10",
+     "size": "35M",
+     "layer": 10,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7640931372549019,
+      "ap_bg": 0.40305459618325895
+     },
+     "test": {
+      "auc_bg": 0.8331269349845202,
+      "ap_bg": 0.3984817546723865,
+      "auc_bg_ci": [
+       0.7519285411209047,
+       0.9046389474884987
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0009205363149244969,
+      "ci": [
+       -0.04077612039538945,
+       0.03780775652495062
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 12",
+     "size": "35M",
+     "layer": 12,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.7466299019607843,
+      "ap_bg": 0.3926755157911488
+     },
+     "test": {
+      "auc_bg": 0.8131062951496387,
+      "ap_bg": 0.38450155788775775,
+      "auc_bg_ci": [
+       0.732494292619333,
+       0.8821475112854423
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.02132526295019805,
+      "ci": [
+       -0.0017423871341344403,
+       0.046238924857071165
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 8",
+     "size": "650M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7041053921568627,
+      "ap_bg": 0.3061969532751212
+     },
+     "test": {
+      "auc_bg": 0.8459236326109392,
+      "ap_bg": 0.44052981647162676,
+      "auc_bg_ci": [
+       0.7632409581265417,
+       0.9125092564524512
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.011600012990136278,
+      "ci": [
+       -0.0312033249009804,
+       0.0050623213760351265
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 16",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7501838235294117,
+      "ap_bg": 0.32629664708289174
+     },
+     "test": {
+      "auc_bg": 0.856656346749226,
+      "ap_bg": 0.4254247965335313,
+      "auc_bg_ci": [
+       0.7778403248622778,
+       0.9217444063562003
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.02233505840162039,
+      "ci": [
+       -0.055099427348896814,
+       0.002116483827058127
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 22",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7618872549019609,
+      "ap_bg": 0.33478637660299276
+     },
+     "test": {
+      "auc_bg": 0.8550051599587203,
+      "ap_bg": 0.4490207315656327,
+      "auc_bg_ci": [
+       0.7750712248656572,
+       0.9219084736556218
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.02105112493048661,
+      "ci": [
+       -0.054018382272976125,
+       0.007225578517007937
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 28",
+     "size": "650M",
+     "layer": 28,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7303308823529412,
+      "ap_bg": 0.37129814156236024
+     },
+     "test": {
+      "auc_bg": 0.8536635706914344,
+      "ap_bg": 0.4429196614569582,
+      "auc_bg_ci": [
+       0.7685901884188018,
+       0.9212581226450646
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.019423349763676677,
+      "ci": [
+       -0.04283480140305531,
+       0.0020656719007327295
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 33",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7414828431372549,
+      "ap_bg": 0.3613493730830779
+     },
+     "test": {
+      "auc_bg": 0.834158926728586,
+      "ap_bg": 0.4518648693715665,
+      "auc_bg_ci": [
+       0.744456788340493,
+       0.9073828889835753
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 9",
+     "size": "3B",
+     "layer": 9,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7515318627450981,
+      "ap_bg": 0.3218556770002668
+     },
+     "test": {
+      "auc_bg": 0.7896284829721363,
+      "ap_bg": 0.4775897023382078,
+      "auc_bg_ci": [
+       0.6886874442305266,
+       0.8829455156350937
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.044574546301464055,
+      "ci": [
+       -0.010974491603772533,
+       0.10932006743753912
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 18",
+     "size": "3B",
+     "layer": 18,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.746139705882353,
+      "ap_bg": 0.3254096780051008
+     },
+     "test": {
+      "auc_bg": 0.8184210526315789,
+      "ap_bg": 0.4389011474692462,
+      "auc_bg_ci": [
+       0.7338882099269773,
+       0.8910041797446833
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.01568353711279363,
+      "ci": [
+       -0.030544968559506062,
+       0.06562633325394077
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 24",
+     "size": "3B",
+     "layer": 24,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.738970588235294,
+      "ap_bg": 0.34301147652407293
+     },
+     "test": {
+      "auc_bg": 0.8137254901960784,
+      "ap_bg": 0.43121513848675275,
+      "auc_bg_ci": [
+       0.7358356009111087,
+       0.8821582647219537
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.02103190821990099,
+      "ci": [
+       -0.02981132011611505,
+       0.0724091481903982
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 30",
+     "size": "3B",
+     "layer": 30,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7416053921568627,
+      "ap_bg": 0.3560755560975477
+     },
+     "test": {
+      "auc_bg": 0.8215170278637771,
+      "ap_bg": 0.4407668256957064,
+      "auc_bg_ci": [
+       0.7460551360636408,
+       0.8871046992989583
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.01288093336511315,
+      "ci": [
+       -0.039179732796050804,
+       0.06798140386835158
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 36",
+     "size": "3B",
+     "layer": 36,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7468750000000001,
+      "ap_bg": 0.3241603663830041
+     },
+     "test": {
+      "auc_bg": 0.8374613003095975,
+      "ap_bg": 0.4329815922436705,
+      "auc_bg_ci": [
+       0.7539738683797619,
+       0.9012865945178296
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.002559589865278149,
+      "ci": [
+       -0.04150942107821474,
+       0.047172810979193854
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7414828431372549,
+      "ap_bg": 0.3613493730830779
+     },
+     "test": {
+      "auc_bg": 0.834158926728586,
+      "ap_bg": 0.4518648693715665,
+      "auc_bg_ci": [
+       0.744456788340493,
+       0.9073828889835753
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: max",
+     "size": "650M",
+     "layer": 33,
+     "pool": "max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7331495098039216,
+      "ap_bg": 0.3234060200287753
+     },
+     "test": {
+      "auc_bg": 0.8302889576883385,
+      "ap_bg": 0.4333496003854685,
+      "auc_bg_ci": [
+       0.7516894128033627,
+       0.8981205662393162
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0037127939483883117,
+      "ci": [
+       -0.01915238490592066,
+       0.027903318831125373
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean+max",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean+max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7424019607843138,
+      "ap_bg": 0.35635293939807894
+     },
+     "test": {
+      "auc_bg": 0.8380804953560372,
+      "ap_bg": 0.4639179191291257,
+      "auc_bg_ci": [
+       0.7560847693161258,
+       0.907399932327538
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.004079374256460891,
+      "ci": [
+       -0.01840838671735897,
+       0.010029610462965556
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: bos",
+     "size": "650M",
+     "layer": 33,
+     "pool": "bos",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.756924019607843,
+      "ap_bg": 0.38571882315608436
+     },
+     "test": {
+      "auc_bg": 0.8102683178534571,
+      "ap_bg": 0.42191996133676346,
+      "auc_bg_ci": [
+       0.7205488572015555,
+       0.8876811563686431
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.024116725121067547,
+      "ci": [
+       -0.013240375157342171,
+       0.06212214559812183
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean, no literature features",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": false,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7419117647058824,
+      "ap_bg": 0.36178285435763247
+     },
+     "test": {
+      "auc_bg": 0.8335397316821466,
+      "ap_bg": 0.45020346066031863,
+      "auc_bg_ci": [
+       0.7438440858076885,
+       0.9072715853130985
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0005754983964631734,
+      "ci": [
+       -0.0010833777297414332,
+       0.0023622047244095112
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: svm_rbf",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "svm_rbf",
+     "note": "C=0.3",
+     "val": {
+      "auc_bg": 0.784436274509804,
+      "ap_bg": 0.2717115217301133
+     },
+     "test": {
+      "auc_bg": 0.8417440660474717,
+      "ap_bg": 0.41855992204059406,
+      "auc_bg_ci": [
+       0.7603344377968226,
+       0.9129464889886811
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.006610131831255394,
+      "ci": [
+       -0.04189573876770495,
+       0.02829589321989282
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: mlp",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "mlp",
+     "note": "alpha=0.1",
+     "val": {
+      "auc_bg": 0.6778186274509804,
+      "ap_bg": 0.2646628131813662
+     },
+     "test": {
+      "auc_bg": 0.7804953560371517,
+      "ap_bg": 0.3521146970815986,
+      "auc_bg_ci": [
+       0.6834962293719725,
+       0.8595504316566521
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.05508933147759327,
+      "ci": [
+       0.003655964005112161,
+       0.10912013992065343
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: random_forest",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "random_forest",
+     "note": "",
+     "val": {
+      "auc_bg": 0.8009497549019609,
+      "ap_bg": 0.3139536888169575
+     },
+     "test": {
+      "auc_bg": 0.8084623323013416,
+      "ap_bg": 0.37426991654074016,
+      "auc_bg_ci": [
+       0.7228784866900428,
+       0.8868127857919128
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.026401597470263476,
+      "ci": [
+       -0.02277059027077287,
+       0.07860104968838977
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: knn",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "knn",
+     "note": "",
+     "val": {
+      "auc_bg": 0.5803308823529412,
+      "ap_bg": 0.14983216160803875
+     },
+     "test": {
+      "auc_bg": 0.766124871001032,
+      "ap_bg": 0.4071612279795979,
+      "auc_bg_ci": [
+       0.6653428210067919,
+       0.8511924316964736
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.06872857757595403,
+      "ci": [
+       0.006952781206563233,
+       0.13727066154531334
+      ]
+     }
+    }
+   ]
+  },
+  "umami": {
+   "layer_production": 16,
+   "n_test_pos": 139,
+   "n_test_bg": 510,
+   "configs": [
+    {
+     "group": "reference",
+     "label": "ESM-2 650M, production layer, mean, +15 features, LR",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7627929220468675,
+      "ap_bg": 0.4710132815678152,
+      "auc_exneg": 0.7663074305161657
+     },
+     "test": {
+      "auc_bg": 0.7709832134292567,
+      "ap_bg": 0.46242743406985043,
+      "auc_exneg": 0.7515971223021582,
+      "auc_bg_ci": [
+       0.7263324437741772,
+       0.8115506058397167
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 2",
+     "size": "8M",
+     "layer": 2,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.03",
+     "val": {
+      "auc_bg": 0.7723577235772358,
+      "ap_bg": 0.48115059418217515,
+      "auc_exneg": 0.7664965021743241
+     },
+     "test": {
+      "auc_bg": 0.764409648751587,
+      "ap_bg": 0.47196969765734736,
+      "auc_exneg": 0.7560287769784173,
+      "auc_bg_ci": [
+       0.7185706389464992,
+       0.8087564291011176
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0064985454932835855,
+      "ci": [
+       -0.023226846503181325,
+       0.03382326066387806
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 3",
+     "size": "8M",
+     "layer": 3,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.03",
+     "val": {
+      "auc_bg": 0.7965726127849514,
+      "ap_bg": 0.46510985885301737,
+      "auc_exneg": 0.7494800529400643
+     },
+     "test": {
+      "auc_bg": 0.7526308365072648,
+      "ap_bg": 0.47431866687156177,
+      "auc_exneg": 0.738705035971223,
+      "auc_bg_ci": [
+       0.706106768160863,
+       0.7949719121387461
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.018273471958890064,
+      "ci": [
+       -0.012777802765754562,
+       0.04735179517540577
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 4",
+     "size": "8M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.03",
+     "val": {
+      "auc_bg": 0.7540411286465807,
+      "ap_bg": 0.46764920659977094,
+      "auc_exneg": 0.6823596142938174
+     },
+     "test": {
+      "auc_bg": 0.7694456199746085,
+      "ap_bg": 0.4748937999991195,
+      "auc_exneg": 0.7331223021582733,
+      "auc_bg_ci": [
+       0.7205136715321611,
+       0.8111525412688845
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.00156958861654129,
+      "ci": [
+       -0.023451181795728256,
+       0.02878838997512288
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 5",
+     "size": "8M",
+     "layer": 5,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.7501355013550135,
+      "ap_bg": 0.43736386879679706,
+      "auc_exneg": 0.7054263565891472
+     },
+     "test": {
+      "auc_bg": 0.7549301735082522,
+      "ap_bg": 0.4656781662081456,
+      "auc_exneg": 0.7521151079136691,
+      "auc_bg_ci": [
+       0.7084163626157731,
+       0.7988970494837893
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.015827423856785525,
+      "ci": [
+       -0.011198838646614981,
+       0.04413119843585049
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 6",
+     "size": "8M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.7568946277698072,
+      "ap_bg": 0.43963812529534807,
+      "auc_exneg": 0.7591227075061449
+     },
+     "test": {
+      "auc_bg": 0.7533079418817887,
+      "ap_bg": 0.45214441425957486,
+      "auc_exneg": 0.777726618705036,
+      "auc_bg_ci": [
+       0.7083608397355904,
+       0.7980043738418837
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.017552312118908453,
+      "ci": [
+       -0.009049426716943889,
+       0.042695019148986955
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 4",
+     "size": "35M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7548860194484298,
+      "ap_bg": 0.44370959491176537,
+      "auc_exneg": 0.7844583096993761
+     },
+     "test": {
+      "auc_bg": 0.7744392721117224,
+      "ap_bg": 0.4743387513141854,
+      "auc_exneg": 0.7662158273381297,
+      "auc_bg_ci": [
+       0.7276676274759571,
+       0.816419907671203
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0036277720411546487,
+      "ci": [
+       -0.024317652901658323,
+       0.016592572759580308
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 6",
+     "size": "35M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7681173282321059,
+      "ap_bg": 0.43680394505897063,
+      "auc_exneg": 0.8326715825297788
+     },
+     "test": {
+      "auc_bg": 0.7574834250246861,
+      "ap_bg": 0.4383122993872455,
+      "auc_exneg": 0.7823309352517985,
+      "auc_bg_ci": [
+       0.7133452584220938,
+       0.8009426106952836
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.012798628114626514,
+      "ci": [
+       -0.011469208252050764,
+       0.03484354657172489
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 8",
+     "size": "35M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7781444285031085,
+      "ap_bg": 0.4572916400301051,
+      "auc_exneg": 0.8211382113821137
+     },
+     "test": {
+      "auc_bg": 0.760093101988997,
+      "ap_bg": 0.4644641275056951,
+      "auc_exneg": 0.781294964028777,
+      "auc_bg_ci": [
+       0.7134825702192015,
+       0.8038839482009643
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.010554672120144836,
+      "ci": [
+       -0.013852074694419531,
+       0.033319333137655026
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 10",
+     "size": "35M",
+     "layer": 10,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7618683245655986,
+      "ap_bg": 0.4463514734690145,
+      "auc_exneg": 0.7750047267914539
+     },
+     "test": {
+      "auc_bg": 0.7405416842996191,
+      "ap_bg": 0.45093948205065115,
+      "auc_exneg": 0.7686906474820143,
+      "auc_bg_ci": [
+       0.6921372904885207,
+       0.7850079680641299
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.030346323371300717,
+      "ci": [
+       0.009377171287437843,
+       0.05302534761284477
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 12",
+     "size": "35M",
+     "layer": 12,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7653754184600671,
+      "ap_bg": 0.43989298533686744,
+      "auc_exneg": 0.7920211760257138
+     },
+     "test": {
+      "auc_bg": 0.7472986316828889,
+      "ap_bg": 0.4400309521436527,
+      "auc_exneg": 0.7802014388489209,
+      "auc_bg_ci": [
+       0.6992831203336218,
+       0.7932669360257811
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.02359416208124213,
+      "ci": [
+       -0.0012180255720640853,
+       0.04652693548069315
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 8",
+     "size": "650M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.759620596205962,
+      "ap_bg": 0.4686446484934188,
+      "auc_exneg": 0.7903195311022879
+     },
+     "test": {
+      "auc_bg": 0.7761743546339398,
+      "ap_bg": 0.46211344910029634,
+      "auc_exneg": 0.7769784172661871,
+      "auc_bg_ci": [
+       0.7312882484441693,
+       0.818153500368331
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.00503219542526798,
+      "ci": [
+       -0.023552226338466896,
+       0.01342225856041577
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 16",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7627929220468675,
+      "ap_bg": 0.4710132815678152,
+      "auc_exneg": 0.7663074305161657
+     },
+     "test": {
+      "auc_bg": 0.7709832134292567,
+      "ap_bg": 0.46242743406985043,
+      "auc_exneg": 0.7515971223021582,
+      "auc_bg_ci": [
+       0.7263324437741772,
+       0.8115506058397167
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 22",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7585206440299698,
+      "ap_bg": 0.45492820410353996,
+      "auc_exneg": 0.7598789941387787
+     },
+     "test": {
+      "auc_bg": 0.7627168853152774,
+      "ap_bg": 0.46856477403030417,
+      "auc_exneg": 0.7267913669064748,
+      "auc_bg_ci": [
+       0.7153927375399647,
+       0.8041556863881023
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.00819614698231165,
+      "ci": [
+       -0.0031279143208319065,
+       0.02031674743603043
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 28",
+     "size": "650M",
+     "layer": 28,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7635421648334131,
+      "ap_bg": 0.4520911942020567,
+      "auc_exneg": 0.7659292871998489
+     },
+     "test": {
+      "auc_bg": 0.7704612780363944,
+      "ap_bg": 0.4684110970381274,
+      "auc_exneg": 0.7628776978417268,
+      "auc_bg_ci": [
+       0.7242612675187607,
+       0.812215175755287
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0005032792545888482,
+      "ci": [
+       -0.011467048137145516,
+       0.012258702113178746
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 33",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7673521441096764,
+      "ap_bg": 0.4652594680871733,
+      "auc_exneg": 0.7823785214596333
+     },
+     "test": {
+      "auc_bg": 0.7729016786570744,
+      "ap_bg": 0.4902980109196051,
+      "auc_exneg": 0.7841726618705036,
+      "auc_bg_ci": [
+       0.7264117785050037,
+       0.8144212601967371
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0017840185444690745,
+      "ci": [
+       -0.01746210669130278,
+       0.013683214625684705
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 9",
+     "size": "3B",
+     "layer": 9,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.777427068388331,
+      "ap_bg": 0.47652248316083645,
+      "auc_exneg": 0.774626583475137
+     },
+     "test": {
+      "auc_bg": 0.7788263506841586,
+      "ap_bg": 0.4648374903723179,
+      "auc_exneg": 0.7665035971223022,
+      "auc_bg_ci": [
+       0.7340923885896207,
+       0.8172798231358411
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.008026464958363528,
+      "ci": [
+       -0.037963463630078846,
+       0.020441973113329962
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 18",
+     "size": "3B",
+     "layer": 18,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7553483181890643,
+      "ap_bg": 0.45296110966240644,
+      "auc_exneg": 0.7615806390622045
+     },
+     "test": {
+      "auc_bg": 0.7779799689660037,
+      "ap_bg": 0.49494214959435834,
+      "auc_exneg": 0.7251798561151079,
+      "auc_bg_ci": [
+       0.731804044486137,
+       0.8186731402884571
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.007225476531751165,
+      "ci": [
+       -0.03136570781716851,
+       0.014522330527951013
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 24",
+     "size": "3B",
+     "layer": 24,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.765694245177746,
+      "ap_bg": 0.4503464187620645,
+      "auc_exneg": 0.7742484401588202
+     },
+     "test": {
+      "auc_bg": 0.7819438566793624,
+      "ap_bg": 0.48716559297783635,
+      "auc_exneg": 0.7453812949640287,
+      "auc_bg_ci": [
+       0.7362812943650296,
+       0.821362160566706
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.011346337693535371,
+      "ci": [
+       -0.033303756989278815,
+       0.009662133580196434
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 30",
+     "size": "3B",
+     "layer": 30,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7770444763271163,
+      "ap_bg": 0.44550294560677073,
+      "auc_exneg": 0.7481565513329552
+     },
+     "test": {
+      "auc_bg": 0.7752997601918465,
+      "ap_bg": 0.4749831924537672,
+      "auc_exneg": 0.7617841726618705,
+      "auc_bg_ci": [
+       0.7303719166442624,
+       0.8166180164721344
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.004536490039511076,
+      "ci": [
+       -0.025447757543878267,
+       0.01491441808007517
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 36",
+     "size": "3B",
+     "layer": 36,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7741272118603539,
+      "ap_bg": 0.44396052262374996,
+      "auc_exneg": 0.7759500850822462
+     },
+     "test": {
+      "auc_bg": 0.7867682324728453,
+      "ap_bg": 0.5008716043220477,
+      "auc_exneg": 0.7907913669064748,
+      "auc_bg_ci": [
+       0.7420922895875594,
+       0.8252445149204161
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.01594236658956677,
+      "ci": [
+       -0.03758674136141294,
+       0.002867233756794936
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7627929220468675,
+      "ap_bg": 0.4710132815678152,
+      "auc_exneg": 0.7663074305161657
+     },
+     "test": {
+      "auc_bg": 0.7709832134292567,
+      "ap_bg": 0.46242743406985043,
+      "auc_exneg": 0.7515971223021582,
+      "auc_bg_ci": [
+       0.7263324437741772,
+       0.8115506058397167
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: max",
+     "size": "650M",
+     "layer": 16,
+     "pool": "max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7617886178861788,
+      "ap_bg": 0.44345022781585314,
+      "auc_exneg": 0.7494800529400643
+     },
+     "test": {
+      "auc_bg": 0.7729298913810129,
+      "ap_bg": 0.47041410458879374,
+      "auc_exneg": 0.7773812949640287,
+      "auc_bg_ci": [
+       0.7265826132933058,
+       0.812789646603847
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0018564933059241153,
+      "ci": [
+       -0.013085863012998203,
+       0.009128408606216476
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean+max",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean+max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7657261278495137,
+      "ap_bg": 0.456814476539558,
+      "auc_exneg": 0.7443751181697864
+     },
+     "test": {
+      "auc_bg": 0.7733812949640289,
+      "ap_bg": 0.47214228305203276,
+      "auc_exneg": 0.7627050359712231,
+      "auc_bg_ci": [
+       0.7279463358437986,
+       0.8137825001187625
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.002242354000838631,
+      "ci": [
+       -0.011949695678663497,
+       0.007166301749170439
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: bos",
+     "size": "650M",
+     "layer": 16,
+     "pool": "bos",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.7121313566076838,
+      "ap_bg": 0.4655094814738888,
+      "auc_exneg": 0.6749858196256382
+     },
+     "test": {
+      "auc_bg": 0.7479757370574129,
+      "ap_bg": 0.4612258030626115,
+      "auc_exneg": 0.726273381294964,
+      "auc_bg_ci": [
+       0.7026502561874673,
+       0.7905257329196524
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.022858225365653816,
+      "ci": [
+       -0.007034646413502943,
+       0.053667489385947384
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean, no literature features",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": false,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7625538020086085,
+      "ap_bg": 0.47221292529413167,
+      "auc_exneg": 0.7657402155416904
+     },
+     "test": {
+      "auc_bg": 0.7706446607419946,
+      "ap_bg": 0.4597726054319334,
+      "auc_exneg": 0.7482589928057553,
+      "auc_bg_ci": [
+       0.7259746304176048,
+       0.811558042370827
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0003326731795086512,
+      "ci": [
+       -0.0009882623111433537,
+       0.0017401066516979924
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: svm_rbf",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "svm_rbf",
+     "note": "C=0.3",
+     "val": {
+      "auc_bg": 0.7513789255539615,
+      "ap_bg": 0.45889446943860424,
+      "auc_exneg": 0.7576101342408773
+     },
+     "test": {
+      "auc_bg": 0.7905346311186345,
+      "ap_bg": 0.49864558141136617,
+      "auc_exneg": 0.7572949640287769,
+      "auc_bg_ci": [
+       0.7478612179167082,
+       0.8299061927974305
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.019649760867483178,
+      "ci": [
+       -0.032706257117310664,
+       -0.006490702613475428
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: mlp",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "mlp",
+     "note": "alpha=1.0",
+     "val": {
+      "auc_bg": 0.7615016738402678,
+      "ap_bg": 0.47271362487965796,
+      "auc_exneg": 0.7203630175836642
+     },
+     "test": {
+      "auc_bg": 0.7540837917900972,
+      "ap_bg": 0.4296365307652552,
+      "auc_exneg": 0.7407194244604317,
+      "auc_bg_ci": [
+       0.7080501997171668,
+       0.7978140002703858
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.016397853833006962,
+      "ci": [
+       -0.017333457119822027,
+       0.05055359287894931
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: random_forest",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "random_forest",
+     "note": "",
+     "val": {
+      "auc_bg": 0.7565120357085924,
+      "ap_bg": 0.48186878612467,
+      "auc_exneg": 0.7768954433730384
+     },
+     "test": {
+      "auc_bg": 0.7737621667371984,
+      "ap_bg": 0.46834384465246365,
+      "auc_exneg": 0.7900431654676259,
+      "auc_bg_ci": [
+       0.729730679177724,
+       0.8161389178957891
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0028547761204157666,
+      "ci": [
+       -0.02188464398759613,
+       0.014865117751619463
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: knn",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "knn",
+     "note": "",
+     "val": {
+      "auc_bg": 0.7112306711302407,
+      "ap_bg": 0.4243683711752243,
+      "auc_exneg": 0.7191340518056344
+     },
+     "test": {
+      "auc_bg": 0.7230145295528284,
+      "ap_bg": 0.4443988346216391,
+      "auc_exneg": 0.6865035971223021,
+      "auc_bg_ci": [
+       0.6737562282407386,
+       0.7705670771920927
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.04698483623183916,
+      "ci": [
+       0.004575657329003292,
+       0.08787128770298676
+      ]
+     }
+    }
+   ]
+  },
+  "bitter": {
+   "layer_production": 22,
+   "n_test_pos": 200,
+   "n_test_bg": 510,
+   "configs": [
+    {
+     "group": "reference",
+     "label": "ESM-2 650M, production layer, mean, +15 features, LR",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.902277970011534,
+      "ap_bg": 0.7468300863780692,
+      "auc_exneg": 0.8093030690537083
+     },
+     "test": {
+      "auc_bg": 0.9054705882352941,
+      "ap_bg": 0.8299772923781582,
+      "auc_exneg": 0.7457476635514019,
+      "auc_bg_ci": [
+       0.877919234858992,
+       0.9288582389989657
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 2",
+     "size": "8M",
+     "layer": 2,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.9046136101499423,
+      "ap_bg": 0.7124556593329906,
+      "auc_exneg": 0.7810102301790282
+     },
+     "test": {
+      "auc_bg": 0.912343137254902,
+      "ap_bg": 0.8293318991854596,
+      "auc_exneg": 0.7482710280373832,
+      "auc_bg_ci": [
+       0.8894684999879026,
+       0.9342112783848717
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.006617247712203044,
+      "ci": [
+       -0.025898689271537063,
+       0.01091226144249253
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 3",
+     "size": "8M",
+     "layer": 3,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.8714244521337947,
+      "ap_bg": 0.667454600434329,
+      "auc_exneg": 0.7730179028132992
+     },
+     "test": {
+      "auc_bg": 0.9064705882352941,
+      "ap_bg": 0.8099550986635565,
+      "auc_exneg": 0.7514953271028036,
+      "auc_bg_ci": [
+       0.8794714968993487,
+       0.9310271376221647
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.000727658775981808,
+      "ci": [
+       -0.018974757228416073,
+       0.018205318322589824
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 4",
+     "size": "8M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.8900230680507497,
+      "ap_bg": 0.7034054965691439,
+      "auc_exneg": 0.8102621483375959
+     },
+     "test": {
+      "auc_bg": 0.9136960784313726,
+      "ap_bg": 0.8120079212427034,
+      "auc_exneg": 0.7614953271028038,
+      "auc_bg_ci": [
+       0.8900709126807874,
+       0.933535648559246
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.007746906693458819,
+      "ci": [
+       -0.02637069752426764,
+       0.008463345007952315
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 5",
+     "size": "8M",
+     "layer": 5,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.9031718569780853,
+      "ap_bg": 0.6429480468721972,
+      "auc_exneg": 0.8180946291560103
+     },
+     "test": {
+      "auc_bg": 0.9125294117647058,
+      "ap_bg": 0.8069737465300129,
+      "auc_exneg": 0.7814953271028037,
+      "auc_bg_ci": [
+       0.8884741505619905,
+       0.9338765644240216
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.006607561292569813,
+      "ci": [
+       -0.025003270759528448,
+       0.010157895750038667
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 6",
+     "size": "8M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.8906286043829297,
+      "ap_bg": 0.6544914021055961,
+      "auc_exneg": 0.7888427109974424
+     },
+     "test": {
+      "auc_bg": 0.913607843137255,
+      "ap_bg": 0.8135783325360336,
+      "auc_exneg": 0.7684112149532709,
+      "auc_bg_ci": [
+       0.8892123336545487,
+       0.9352296744415591
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.007885864651507625,
+      "ci": [
+       -0.02756657693115244,
+       0.011676744799392605
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 4",
+     "size": "35M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.8996828143021914,
+      "ap_bg": 0.7040245874400242,
+      "auc_exneg": 0.7837276214833759
+     },
+     "test": {
+      "auc_bg": 0.9263137254901961,
+      "ap_bg": 0.8669215366641252,
+      "auc_exneg": 0.755841121495327,
+      "auc_bg_ci": [
+       0.9045998796093988,
+       0.9457667179170179
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.020791310011838954,
+      "ci": [
+       -0.039059493266690684,
+       -0.004559616737271767
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 6",
+     "size": "35M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.8821222606689735,
+      "ap_bg": 0.6175767810710162,
+      "auc_exneg": 0.80306905370844
+     },
+     "test": {
+      "auc_bg": 0.9152745098039217,
+      "ap_bg": 0.8023892525704799,
+      "auc_exneg": 0.7490186915887851,
+      "auc_bg_ci": [
+       0.8930969042004198,
+       0.9353362879567524
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.009879047536839875,
+      "ci": [
+       -0.032311536218981696,
+       0.00777233706936208
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 8",
+     "size": "35M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.8926470588235293,
+      "ap_bg": 0.6582546186523446,
+      "auc_exneg": 0.7914002557544757
+     },
+     "test": {
+      "auc_bg": 0.9147941176470589,
+      "ap_bg": 0.8136172576481957,
+      "auc_exneg": 0.7631308411214954,
+      "auc_bg_ci": [
+       0.8913688737910382,
+       0.9359424220849676
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.009530739081650764,
+      "ci": [
+       -0.030707092223193733,
+       0.008619771158354782
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 10",
+     "size": "35M",
+     "layer": 10,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8887543252595156,
+      "ap_bg": 0.6017850463372377,
+      "auc_exneg": 0.7937979539641944
+     },
+     "test": {
+      "auc_bg": 0.9280980392156863,
+      "ap_bg": 0.829616535303501,
+      "auc_exneg": 0.7826168224299066,
+      "auc_bg_ci": [
+       0.9061390109268309,
+       0.9478397367142953
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.02242407044929717,
+      "ci": [
+       -0.045990442311507986,
+       -0.002963936039147133
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 12",
+     "size": "35M",
+     "layer": 12,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.01",
+     "val": {
+      "auc_bg": 0.8865051903114187,
+      "ap_bg": 0.6798733089739921,
+      "auc_exneg": 0.8046675191815856
+     },
+     "test": {
+      "auc_bg": 0.9232745098039215,
+      "ap_bg": 0.8564666083090597,
+      "auc_exneg": 0.7872897196261681,
+      "auc_bg_ci": [
+       0.900935631310004,
+       0.943919070344192
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.017579031799992883,
+      "ci": [
+       -0.038836391091828924,
+       0.0025068677762365883
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 8",
+     "size": "650M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8971453287197232,
+      "ap_bg": 0.684517480375418,
+      "auc_exneg": 0.8123401534526854
+     },
+     "test": {
+      "auc_bg": 0.9099411764705884,
+      "ap_bg": 0.8323291198510594,
+      "auc_exneg": 0.7696728971962616,
+      "auc_bg_ci": [
+       0.8868405955172256,
+       0.9318021462329195
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0045409619595118255,
+      "ci": [
+       -0.02420793392206745,
+       0.014332208636018777
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 16",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.8876297577854672,
+      "ap_bg": 0.7141110826001378,
+      "auc_exneg": 0.798113810741688
+     },
+     "test": {
+      "auc_bg": 0.8967156862745098,
+      "ap_bg": 0.8069845805845219,
+      "auc_exneg": 0.7320093457943925,
+      "auc_bg_ci": [
+       0.8700648018317433,
+       0.9197162437924483
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.008774209834582073,
+      "ci": [
+       -0.0028481289480039996,
+       0.021920482281867642
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 22",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.902277970011534,
+      "ap_bg": 0.7468300863780692,
+      "auc_exneg": 0.8093030690537083
+     },
+     "test": {
+      "auc_bg": 0.9054705882352941,
+      "ap_bg": 0.8299772923781582,
+      "auc_exneg": 0.7457476635514019,
+      "auc_bg_ci": [
+       0.877919234858992,
+       0.9288582389989657
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 28",
+     "size": "650M",
+     "layer": 28,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.9038062283737024,
+      "ap_bg": 0.7315429296765142,
+      "auc_exneg": 0.8166560102301791
+     },
+     "test": {
+      "auc_bg": 0.9229705882352942,
+      "ap_bg": 0.8501216159759944,
+      "auc_exneg": 0.7606074766355141,
+      "auc_bg_ci": [
+       0.9005500493602713,
+       0.9436799812642955
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.017414276769437652,
+      "ci": [
+       -0.029098756114282427,
+       -0.007150087513203416
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 33",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.9081891580161476,
+      "ap_bg": 0.6986610108906304,
+      "auc_exneg": 0.8109015345268542
+     },
+     "test": {
+      "auc_bg": 0.9267156862745098,
+      "ap_bg": 0.8518782241271601,
+      "auc_exneg": 0.7600934579439251,
+      "auc_bg_ci": [
+       0.9046895037512905,
+       0.9469114431180166
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.021229007549530114,
+      "ci": [
+       -0.03691795984083192,
+       -0.007111775535026107
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 9",
+     "size": "3B",
+     "layer": 9,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.9005478662053057,
+      "ap_bg": 0.7092798460860525,
+      "auc_exneg": 0.8008312020460359
+     },
+     "test": {
+      "auc_bg": 0.9148039215686274,
+      "ap_bg": 0.8417931247532134,
+      "auc_exneg": 0.7824299065420561,
+      "auc_bg_ci": [
+       0.8908569582001763,
+       0.9359071842834721
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.008950489080690257,
+      "ci": [
+       -0.02926714612201359,
+       0.008759147684592957
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 18",
+     "size": "3B",
+     "layer": 18,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.9102364475201845,
+      "ap_bg": 0.6966865508376304,
+      "auc_exneg": 0.8417519181585678
+     },
+     "test": {
+      "auc_bg": 0.907813725490196,
+      "ap_bg": 0.8337176015769048,
+      "auc_exneg": 0.7921028037383178,
+      "auc_bg_ci": [
+       0.8804400891511964,
+       0.9327600229955247
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.002351715205698648,
+      "ci": [
+       -0.022277004522310014,
+       0.018443475589711773
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 24",
+     "size": "3B",
+     "layer": 24,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.9139273356401384,
+      "ap_bg": 0.7098263834293265,
+      "auc_exneg": 0.8388746803069054
+     },
+     "test": {
+      "auc_bg": 0.9233725490196079,
+      "ap_bg": 0.8526868445449776,
+      "auc_exneg": 0.7908878504672897,
+      "auc_bg_ci": [
+       0.8989124465136894,
+       0.9467332149655808
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.01765593149821148,
+      "ci": [
+       -0.03519177307007878,
+       0.0002975345127991677
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 30",
+     "size": "3B",
+     "layer": 30,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.9097462514417533,
+      "ap_bg": 0.7291166377402266,
+      "auc_exneg": 0.8302429667519181
+     },
+     "test": {
+      "auc_bg": 0.9243235294117647,
+      "ap_bg": 0.848381408356627,
+      "auc_exneg": 0.7792523364485981,
+      "auc_bg_ci": [
+       0.9021606892252625,
+       0.9440090778877163
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.018538563349749047,
+      "ci": [
+       -0.036491200024337,
+       -0.0035656518637177392
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 36",
+     "size": "3B",
+     "layer": 36,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8931660899653978,
+      "ap_bg": 0.6652821634200549,
+      "auc_exneg": 0.7885230179028133
+     },
+     "test": {
+      "auc_bg": 0.9331666666666667,
+      "ap_bg": 0.864317672460106,
+      "auc_exneg": 0.7559813084112149,
+      "auc_bg_ci": [
+       0.9115859047821138,
+       0.9516179317668723
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0276232721879623,
+      "ci": [
+       -0.04870027321362728,
+       -0.010012788317318923
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.902277970011534,
+      "ap_bg": 0.7468300863780692,
+      "auc_exneg": 0.8093030690537083
+     },
+     "test": {
+      "auc_bg": 0.9054705882352941,
+      "ap_bg": 0.8299772923781582,
+      "auc_exneg": 0.7457476635514019,
+      "auc_bg_ci": [
+       0.877919234858992,
+       0.9288582389989657
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: max",
+     "size": "650M",
+     "layer": 22,
+     "pool": "max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8835640138408305,
+      "ap_bg": 0.6811702931684012,
+      "auc_exneg": 0.7933184143222507
+     },
+     "test": {
+      "auc_bg": 0.8983333333333332,
+      "ap_bg": 0.8087014598972184,
+      "auc_exneg": 0.7291121495327102,
+      "auc_bg_ci": [
+       0.873967074896057,
+       0.9207289889710211
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.007034714822520982,
+      "ci": [
+       -0.00915774455271412,
+       0.022166556333969648
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean+max",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean+max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8903402537485583,
+      "ap_bg": 0.7115333912810995,
+      "auc_exneg": 0.7973145780051151
+     },
+     "test": {
+      "auc_bg": 0.899656862745098,
+      "ap_bg": 0.8172310244340711,
+      "auc_exneg": 0.7351869158878505,
+      "auc_bg_ci": [
+       0.8745908816948079,
+       0.9222414687309307
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.00578421325689026,
+      "ci": [
+       -0.003444393990451949,
+       0.015931230071969664
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: bos",
+     "size": "650M",
+     "layer": 22,
+     "pool": "bos",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.8865051903114187,
+      "ap_bg": 0.7255646588273665,
+      "auc_exneg": 0.7874040920716112
+     },
+     "test": {
+      "auc_bg": 0.8743823529411764,
+      "ap_bg": 0.7778599878077674,
+      "auc_exneg": 0.6658878504672896,
+      "auc_bg_ci": [
+       0.8440476654087801,
+       0.9026790206778842
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.030976550583298956,
+      "ci": [
+       0.013093901027855001,
+       0.049346038132764114
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean, no literature features",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": false,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.9010380622837371,
+      "ap_bg": 0.7455974802139815,
+      "auc_exneg": 0.809462915601023
+     },
+     "test": {
+      "auc_bg": 0.904656862745098,
+      "ap_bg": 0.828364629043855,
+      "auc_exneg": 0.747943925233645,
+      "auc_bg_ci": [
+       0.8769726348328667,
+       0.928567094740783
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0008360957859444564,
+      "ci": [
+       -0.0003927854383712792,
+       0.002101061271192234
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: svm_rbf",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "svm_rbf",
+     "note": "C=0.3",
+     "val": {
+      "auc_bg": 0.8930795847750865,
+      "ap_bg": 0.6591295744951311,
+      "auc_exneg": 0.7776534526854219
+     },
+     "test": {
+      "auc_bg": 0.9093921568627451,
+      "ap_bg": 0.8220246984912658,
+      "auc_exneg": 0.6929906542056076,
+      "auc_bg_ci": [
+       0.8881648867326242,
+       0.929322012842323
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0038693335918833353,
+      "ci": [
+       -0.021004891906086863,
+       0.011724756777204975
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: mlp",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "mlp",
+     "note": "alpha=0.1",
+     "val": {
+      "auc_bg": 0.8784890426758938,
+      "ap_bg": 0.6616131774955087,
+      "auc_exneg": 0.7872442455242966
+     },
+     "test": {
+      "auc_bg": 0.8729019607843137,
+      "ap_bg": 0.8118138755046093,
+      "auc_exneg": 0.7460747663551401,
+      "auc_bg_ci": [
+       0.8401579377934292,
+       0.9025155809929595
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.03257732953858056,
+      "ci": [
+       0.013724192780245692,
+       0.0525625515346843
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: random_forest",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "random_forest",
+     "note": "",
+     "val": {
+      "auc_bg": 0.8931949250288351,
+      "ap_bg": 0.657006515568597,
+      "auc_exneg": 0.7893222506393862
+     },
+     "test": {
+      "auc_bg": 0.8962450980392156,
+      "ap_bg": 0.8065751115588453,
+      "auc_exneg": 0.724392523364486,
+      "auc_bg_ci": [
+       0.8712160234015276,
+       0.9211691893997854
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.00947234494501634,
+      "ci": [
+       -0.010983381191015364,
+       0.028760791463078174
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: knn",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "knn",
+     "note": "",
+     "val": {
+      "auc_bg": 0.8277393310265282,
+      "ap_bg": 0.6101335149387254,
+      "auc_exneg": 0.7571131713554988
+     },
+     "test": {
+      "auc_bg": 0.797705882352941,
+      "ap_bg": 0.697044520661578,
+      "auc_exneg": 0.6141822429906542,
+      "auc_bg_ci": [
+       0.7577476852927252,
+       0.8359832873118195
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.10796408606984619,
+      "ci": [
+       0.07655422614739744,
+       0.14273035023566177
+      ]
+     }
+    }
+   ]
+  },
+  "sweet": {
+   "layer_production": 22,
+   "n_test_pos": 30,
+   "n_test_bg": 510,
+   "configs": [
+    {
+     "group": "reference",
+     "label": "ESM-2 650M, production layer, mean, +15 features, LR",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7650623885918004,
+      "ap_bg": 0.2165470140095346
+     },
+     "test": {
+      "auc_bg": 0.7766666666666667,
+      "ap_bg": 0.2327228992450212,
+      "auc_bg_ci": [
+       0.6881573549095868,
+       0.855790380136729
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 2",
+     "size": "8M",
+     "layer": 2,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8235294117647058,
+      "ap_bg": 0.22530833665640043
+     },
+     "test": {
+      "auc_bg": 0.7847058823529411,
+      "ap_bg": 0.31048104521916886,
+      "auc_bg_ci": [
+       0.6865456807899115,
+       0.8674694828503424
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.008146699275548449,
+      "ci": [
+       -0.03865555881234552,
+       0.021810516115131944
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 3",
+     "size": "8M",
+     "layer": 3,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.8012477718360071,
+      "ap_bg": 0.2209556340381504
+     },
+     "test": {
+      "auc_bg": 0.7800653594771242,
+      "ap_bg": 0.32160435891915073,
+      "auc_bg_ci": [
+       0.6777842119986776,
+       0.8659662331159085
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.003302468696118373,
+      "ci": [
+       -0.049044231756195364,
+       0.043996940141518406
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 4",
+     "size": "8M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8087344028520499,
+      "ap_bg": 0.22059400146852107
+     },
+     "test": {
+      "auc_bg": 0.7393464052287582,
+      "ap_bg": 0.28919763350005323,
+      "auc_bg_ci": [
+       0.6305653820924244,
+       0.8352575508286355
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.036419237680513424,
+      "ci": [
+       -0.00959973593706919,
+       0.08550523987207535
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 5",
+     "size": "8M",
+     "layer": 5,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7836007130124777,
+      "ap_bg": 0.18536784650226218
+     },
+     "test": {
+      "auc_bg": 0.7429411764705882,
+      "ap_bg": 0.22756215457196166,
+      "auc_bg_ci": [
+       0.6337863835494828,
+       0.8389895964076297
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.033728447427686346,
+      "ci": [
+       -0.012448559670781898,
+       0.07968640268515281
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 8M, layer 6",
+     "size": "8M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.001",
+     "val": {
+      "auc_bg": 0.7385026737967915,
+      "ap_bg": 0.18782248665446924
+     },
+     "test": {
+      "auc_bg": 0.759281045751634,
+      "ap_bg": 0.22605785707413217,
+      "auc_bg_ci": [
+       0.6535421716444417,
+       0.8528919635810737
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.018220220700352688,
+      "ci": [
+       -0.036753662776576296,
+       0.0681619196419998
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 4",
+     "size": "35M",
+     "layer": 4,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8111408199643495,
+      "ap_bg": 0.21327815036124137
+     },
+     "test": {
+      "auc_bg": 0.7739869281045753,
+      "ap_bg": 0.31241311961511997,
+      "auc_bg_ci": [
+       0.6780698292805073,
+       0.8608407594315731
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0018806313539342617,
+      "ci": [
+       -0.032828286875596635,
+       0.0375932119488745
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 6",
+     "size": "35M",
+     "layer": 6,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8072192513368985,
+      "ap_bg": 0.2636506223530346
+     },
+     "test": {
+      "auc_bg": 0.7338562091503268,
+      "ap_bg": 0.2604480568622044,
+      "auc_bg_ci": [
+       0.6305108118778412,
+       0.834066334847585
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.04124845582972364,
+      "ci": [
+       -0.008778427928390519,
+       0.09287414044289026
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 8",
+     "size": "35M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7973262032085562,
+      "ap_bg": 0.20653317465983767
+     },
+     "test": {
+      "auc_bg": 0.7345098039215686,
+      "ap_bg": 0.2519177580200782,
+      "auc_bg_ci": [
+       0.6232730298740111,
+       0.8321068408608283
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.04146974502332818,
+      "ci": [
+       -0.010391826923076969,
+       0.09394803728578038
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 10",
+     "size": "35M",
+     "layer": 10,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7957219251336899,
+      "ap_bg": 0.1825675486792341
+     },
+     "test": {
+      "auc_bg": 0.7441830065359477,
+      "ap_bg": 0.25584619926875446,
+      "auc_bg_ci": [
+       0.6375777645996951,
+       0.8369677441122882
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.032115260701719814,
+      "ci": [
+       -0.014293086485141271,
+       0.08020116412450408
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 35M, layer 12",
+     "size": "35M",
+     "layer": 12,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7838680926916222,
+      "ap_bg": 0.20978793707197446
+     },
+     "test": {
+      "auc_bg": 0.7500653594771242,
+      "ap_bg": 0.2769248288801349,
+      "auc_bg_ci": [
+       0.6434268542891517,
+       0.8445292703619909
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.026959350206653427,
+      "ci": [
+       -0.022965471579121547,
+       0.07499975936107518
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 8",
+     "size": "650M",
+     "layer": 8,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.1",
+     "val": {
+      "auc_bg": 0.6755793226381462,
+      "ap_bg": 0.150195205302206
+     },
+     "test": {
+      "auc_bg": 0.7267320261437908,
+      "ap_bg": 0.2606309439368945,
+      "auc_bg_ci": [
+       0.6337814759277147,
+       0.8192149383555634
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.050501073441497374,
+      "ci": [
+       -0.03434173286770457,
+       0.14199659040046775
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 16",
+     "size": "650M",
+     "layer": 16,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7796791443850268,
+      "ap_bg": 0.18471424947670512
+     },
+     "test": {
+      "auc_bg": 0.7683006535947713,
+      "ap_bg": 0.2661662467981471,
+      "auc_bg_ci": [
+       0.6725379359202889,
+       0.8519578629943312
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.009431353562115252,
+      "ci": [
+       -0.018339199570908467,
+       0.03989124070209023
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 22",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7650623885918004,
+      "ap_bg": 0.2165470140095346
+     },
+     "test": {
+      "auc_bg": 0.7766666666666667,
+      "ap_bg": 0.2327228992450212,
+      "auc_bg_ci": [
+       0.6881573549095868,
+       0.855790380136729
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 28",
+     "size": "650M",
+     "layer": 28,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7626559714795009,
+      "ap_bg": 0.1795034910362412
+     },
+     "test": {
+      "auc_bg": 0.7569934640522876,
+      "ap_bg": 0.26231922557314835,
+      "auc_bg_ci": [
+       0.6602493437887574,
+       0.8469994969950632
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.020195409360264188,
+      "ci": [
+       -0.009144683068539949,
+       0.0527373085534731
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 650M, layer 33",
+     "size": "650M",
+     "layer": 33,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7412655971479502,
+      "ap_bg": 0.1568629299459542
+     },
+     "test": {
+      "auc_bg": 0.7633333333333333,
+      "ap_bg": 0.28332652810706815,
+      "auc_bg_ci": [
+       0.6638204508273466,
+       0.8519647780987396
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.01379562739342732,
+      "ci": [
+       -0.0298318366256767,
+       0.06068056765225972
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 9",
+     "size": "3B",
+     "layer": 9,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8336007130124777,
+      "ap_bg": 0.20366595944710544
+     },
+     "test": {
+      "auc_bg": 0.7722222222222223,
+      "ap_bg": 0.22364083759886122,
+      "auc_bg_ci": [
+       0.6810115524124314,
+       0.8587226534056432
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.002387052983941067,
+      "ci": [
+       -0.06289809632590897,
+       0.065482010133668
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 18",
+     "size": "3B",
+     "layer": 18,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7992869875222817,
+      "ap_bg": 0.2253913010752712
+     },
+     "test": {
+      "auc_bg": 0.7262091503267973,
+      "ap_bg": 0.2818174860932031,
+      "auc_bg_ci": [
+       0.6158929798951447,
+       0.8328546387452773
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.05049823959044914,
+      "ci": [
+       -0.03579009616638204,
+       0.1381991934136184
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 24",
+     "size": "3B",
+     "layer": 24,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8056149732620321,
+      "ap_bg": 0.19709998482257873
+     },
+     "test": {
+      "auc_bg": 0.7292156862745098,
+      "ap_bg": 0.3502433674306774,
+      "auc_bg_ci": [
+       0.6134908686083147,
+       0.8345902794294267
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.04718690172781899,
+      "ci": [
+       -0.0308539379172864,
+       0.12801240263892122
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 30",
+     "size": "3B",
+     "layer": 30,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.003",
+     "val": {
+      "auc_bg": 0.7628342245989305,
+      "ap_bg": 0.21281529526885662
+     },
+     "test": {
+      "auc_bg": 0.6993464052287581,
+      "ap_bg": 0.2508427928624619,
+      "auc_bg_ci": [
+       0.5864329237524379,
+       0.8017783461138996
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.07703410736429496,
+      "ci": [
+       -0.005060124489722222,
+       0.16049686893203882
+      ]
+     }
+    },
+    {
+     "group": "A size x layer",
+     "label": "ESM-2 3B, layer 36",
+     "size": "3B",
+     "layer": 36,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.8035650623885918,
+      "ap_bg": 0.2055821038677776
+     },
+     "test": {
+      "auc_bg": 0.7604575163398694,
+      "ap_bg": 0.33794026338749705,
+      "auc_bg_ci": [
+       0.6524407173173385,
+       0.8554559803717048
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0168388783773846,
+      "ci": [
+       -0.04780613283237458,
+       0.08040160737031037
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7650623885918004,
+      "ap_bg": 0.2165470140095346
+     },
+     "test": {
+      "auc_bg": 0.7766666666666667,
+      "ap_bg": 0.2327228992450212,
+      "auc_bg_ci": [
+       0.6881573549095868,
+       0.855790380136729
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: max",
+     "size": "650M",
+     "layer": 22,
+     "pool": "max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7999108734402852,
+      "ap_bg": 0.20402245080754827
+     },
+     "test": {
+      "auc_bg": 0.7776470588235295,
+      "ap_bg": 0.2601733821501835,
+      "auc_bg_ci": [
+       0.6855202950293422,
+       0.8595883164716266
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.0008509235461505503,
+      "ci": [
+       -0.03977490744301633,
+       0.03697311445610301
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean+max",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean+max",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.7819073083778967,
+      "ap_bg": 0.19392496434807774
+     },
+     "test": {
+      "auc_bg": 0.786797385620915,
+      "ap_bg": 0.2626384624248593,
+      "auc_bg_ci": [
+       0.7040168027532222,
+       0.8657171761313911
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": -0.010043924359929398,
+      "ci": [
+       -0.03612000373171769,
+       0.015198846497674374
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: bos",
+     "size": "650M",
+     "layer": 22,
+     "pool": "bos",
+     "features": true,
+     "head": "logreg",
+     "note": "C=0.1",
+     "val": {
+      "auc_bg": 0.7575757575757576,
+      "ap_bg": 0.267345851171133
+     },
+     "test": {
+      "auc_bg": 0.6674509803921569,
+      "ap_bg": 0.17700232236086308,
+      "auc_bg_ci": [
+       0.5653418989297773,
+       0.7656260563660187
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.11023379058255693,
+      "ci": [
+       0.010901430438313594,
+       0.20528933874316507
+      ]
+     }
+    },
+    {
+     "group": "B pooling",
+     "label": "pooling: mean, no literature features",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": false,
+     "head": "logreg",
+     "note": "C=0.0003",
+     "val": {
+      "auc_bg": 0.764795008912656,
+      "ap_bg": 0.2165960655337749
+     },
+     "test": {
+      "auc_bg": 0.7754901960784314,
+      "ap_bg": 0.23077390003574078,
+      "auc_bg_ci": [
+       0.6870370158603243,
+       0.8546073349896879
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.001081584288465149,
+      "ci": [
+       -0.0006213592233008658,
+       0.0030721065755763104
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: svm_rbf",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "svm_rbf",
+     "note": "C=0.3",
+     "val": {
+      "auc_bg": 0.7348484848484849,
+      "ap_bg": 0.20414664135845945
+     },
+     "test": {
+      "auc_bg": 0.7652941176470588,
+      "ap_bg": 0.24530876888791903,
+      "auc_bg_ci": [
+       0.6794956629396657,
+       0.8349860053606586
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.012584243857636785,
+      "ci": [
+       -0.0330398103196219,
+       0.06155503165718087
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: mlp",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "mlp",
+     "note": "alpha=0.01",
+     "val": {
+      "auc_bg": 0.6660427807486631,
+      "ap_bg": 0.2017749867174818
+     },
+     "test": {
+      "auc_bg": 0.7501307189542483,
+      "ap_bg": 0.21772611939408879,
+      "auc_bg_ci": [
+       0.659429764870302,
+       0.8285490143303973
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.027580494304487595,
+      "ci": [
+       -0.04001206470844867,
+       0.09081185944429851
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: random_forest",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "random_forest",
+     "note": "",
+     "val": {
+      "auc_bg": 0.759536541889483,
+      "ap_bg": 0.14598684745774881
+     },
+     "test": {
+      "auc_bg": 0.6999673202614379,
+      "ap_bg": 0.18116848685310435,
+      "auc_bg_ci": [
+       0.6098390793864408,
+       0.7840569525804271
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.07633666578634014,
+      "ci": [
+       0.018327169977663153,
+       0.13622539092851585
+      ]
+     }
+    },
+    {
+     "group": "C head",
+     "label": "head: knn",
+     "size": "650M",
+     "layer": 22,
+     "pool": "mean",
+     "features": true,
+     "head": "knn",
+     "note": "",
+     "val": {
+      "auc_bg": 0.7207664884135472,
+      "ap_bg": 0.10771939531741173
+     },
+     "test": {
+      "auc_bg": 0.6140196078431372,
+      "ap_bg": 0.1015171781584375,
+      "auc_bg_ci": [
+       0.5179383970366099,
+       0.7165843319489152
+      ]
+     },
+     "diff_ref_minus_this": {
+      "mean": 0.16258956592875426,
+      "ci": [
+       0.06930771952705611,
+       0.2572242927175667
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

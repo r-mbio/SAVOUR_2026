@@ -1,0 +1,4 @@
+Task,Model,How it was run,Test peptides sharing a 5-mer with own training,AUC all [95 % CI],AUC no shared 5-mer [95 % CI],MCC all,ACC all
+bitter,xBitterT5-640 (published weights),"published weights, authors' inference code",34%,"0.968 [0.934, 0.995]","0.961 [0.920, 0.994] (n=84)",0.906,0.953
+bitter,"iBitter-GRE (authors' stacking code, their features)",retrained from authors' code and feature files,34%,"0.975 [0.948, 0.996]","0.978 [0.943, 0.998] (n=84)",0.844,0.922
+umami,ESM-Umami (ESM-2 8M + stacking; re-implementation),re-implemented from the authors' training script on their table,27%,"0.891 [0.793, 0.963]","0.857 [0.746, 0.945] (n=65)",0.665,0.854

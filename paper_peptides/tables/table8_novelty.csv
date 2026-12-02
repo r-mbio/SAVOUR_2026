@@ -1,0 +1,6 @@
+Class,Peptides,Share
+known (exact literature match),36,10.1 %
+sub/superstring of a known peptide,92,25.8 %
+novel (similarity within chance),182,51.0 %
+scramble of a known peptide,41,11.5 %
+close to a known peptide (beyond chance),6,1.7 %

@@ -1,0 +1,695 @@
+[
+ {
+  "kind": "figure",
+  "stem": "fig1_pipeline",
+  "title": "Figure 1. SAVOUR, an AI pipeline from food protein to ranked taste peptides, with the tests behind each stage.",
+  "caption": "Figure 1. SAVOUR, an AI pipeline from food protein to ranked taste peptides, with the tests behind each stage. Architecture of the pipeline: (1) food protein sequences; (2) virtual enzymatic hydrolysis with a release model (protease cleavage rules and structure-based accessibility from AlphaFold models), checked against one published digest; (3) taste scoring, in which ESM-2 embeddings, 15 physicochemical features and a chemistry model from SMILES feed one logistic regression per taste (umami, kokumi, bitter), reported as a percentile against random food-protein fragments, beside a rule-based layer (meaty and brothy axes, enzyme and process ranking) that is not a trained model; (4) filters for toxicity, allergen, bitterness, solubility and applicability domain; (5) a ranked shortlist with an enzyme or process hint. Blue marks trained AI models, orange rule-based components, green the tests in this paper and grey data or supporting evidence. The four green boxes list the tests and the stages each one tests. Receptor modelling (pocket-fit screen, docking, Boltz-2 co-folding) and one published digest check are supplementary evidence. All results are computational; no wet-lab, receptor-assay or sensory data are included.",
+  "files": [
+   "paper_peptides/figures/fig1_pipeline.png",
+   "paper_peptides/figures/fig1_pipeline.pdf"
+  ],
+  "in_place": true,
+  "sources": {}
+ },
+ {
+  "kind": "figure",
+  "stem": "fig2_internal_benchmark",
+  "title": "Figure 2. On a similarity-grouped split the SAVOUR model is not distinguishable from the best simple baseline, and removing the random-fragment negatives lowers its AUC.",
+  "caption": "Figure 2. On a similarity-grouped split the SAVOUR model is not distinguishable from the best simple baseline, and removing the random-fragment negatives lowers its AUC. AUC against random protein fragments for the SAVOUR model, retrained baselines and two ablations, for kokumi (a), umami (b), bitter (c) and sweet (d). Black diamond, SAVOUR model; blue circles, baselines; red open squares, ablations; bars, 95 % bootstrap intervals. The shaded band and dotted line mark the SAVOUR model's own interval and value, so a method inside the band is not distinguishable from it. n+ is the number of test positives.",
+  "files": [
+   "paper_peptides/figures/fig2_internal_benchmark.png",
+   "paper_peptides/figures/fig2_internal_benchmark.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "fig3_official_splits",
+  "title": "Figure 3. On the official benchmark files the SAVOUR fused model scores above the published figures, with overlapping intervals.",
+  "caption": "Figure 3. On the official benchmark files the SAVOUR fused model scores above the published figures, with overlapping intervals. MCC of the SAVOUR sequence model (black diamond) and of retrained baselines (blue), with 95 % intervals, on the official independent test sets for umami (a) and bitter (b). The green diamond is the fused recipe (no interval computed); the dashed red line is the published predictor's MCC. Train and test class counts are above each panel.",
+  "files": [
+   "paper_peptides/figures/fig3_official_splits.png",
+   "paper_peptides/figures/fig3_official_splits.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official.json": "398e0ffb2b36",
+   "backend/results/benchmark/official_fusion.json": "430b3e09bcd1"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "fig4_leakage",
+  "title": "Figure 4. Near-duplicate leakage in the official test sets inflates AUC.",
+  "caption": "Figure 4. Near-duplicate leakage in the official test sets inflates AUC. (a) Share of the test peptides that share a 5-mer with a training peptide, with 95 % Wilson intervals. (b, c) AUC of three models for umami (b) and bitter (c) on peptides that share no 5-mer with the training set (green triangle, as a grouped split would leave), on all test peptides (blue circle) and on those that share a 5-mer (ochre square); the grey bar joins the points of one model. Subset sizes are in the panel titles. The axes do not start at zero. The umami subset that shares a 5-mer is not shown (fewer than 10 peptides or one class only).",
+  "files": [
+   "paper_peptides/figures/fig4_leakage.png",
+   "paper_peptides/figures/fig4_leakage.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official_leakage.json": "59f5f7aa035a"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "fig5_calibration_applicability",
+  "title": "Figure 5. Scores should be read as rankings: calibration is imperfect, prediction-set coverage is near the nominal level, and shortlisted peptides score high for kokumi and umami and low for bitter.",
+  "caption": "Figure 5. Scores should be read as rankings: calibration is imperfect, prediction-set coverage is near the nominal level, and shortlisted peptides score high for kokumi and umami and low for bitter. (a, b) Reliability curves (mean predicted score against the fraction positive) against random fragments (a) and against benchmark negatives (b), with the expected calibration error (ECE); the dashed line is perfect calibration and the grey area below it is over-confidence. (c) Split-conformal coverage of the prediction sets for test positives (blue circles) and test negatives (ochre squares); the dashed line is the nominal 0.90. The scores are rankings, not probabilities. Panel c does not start at zero. (d) Distribution of the taste scores of the shortlisted peptides (violin, box showing median and quartiles, and individual peptides); the scores are rankings.",
+  "files": [
+   "paper_peptides/figures/fig5_calibration_applicability.png",
+   "paper_peptides/figures/fig5_calibration_applicability.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26",
+   "backend/results/analysis/applicability_summary.json": "30dba5e4e4ef",
+   "backend/results/analysis/applicability_domain.csv": "b9fa4387cbcf"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "fig6_novelty",
+  "title": "Figure 6. About half of the shortlisted peptides are novel within chance; the rest are exact matches, variants or scrambles of known peptides.",
+  "caption": "Figure 6. About half of the shortlisted peptides are novel within chance; the rest are exact matches, variants or scrambles of known peptides. (a) Number and share of the shortlisted peptides in each class from a comparison with a curated table of known taste peptides. (b, c) Share of shortlisted peptides that are sub- or superstrings (b) or scrambles (c) of a known peptide, by peptide length (solid blue), against the rate expected for random protein fragments (dashed grey); blue shading marks lengths where the observed share exceeds chance, grey where it is below. (d) Similarity of each shortlisted peptide to its nearest known taste peptide, by peptide length (violin where there are at least five peptides, box showing median and quartiles, individual peptides); grey squares are the median similarity of random protein fragments of the same length.",
+  "files": [
+   "paper_peptides/figures/fig6_novelty.png",
+   "paper_peptides/figures/fig6_novelty.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/novelty_summary.json": "b7e51dd23cd2",
+   "backend/results/analysis/novelty_per_peptide.csv": "166f2786b035"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "fig7_seed_application",
+  "title": "Figure 7. Applied to soy, pea, wheat and rice protein sets, SAVOUR returns a short list of low-bitterness, high-umami and high-kokumi peptides and ranks enzyme sets for releasing them.",
+  "caption": "Figure 7. Applied to soy, pea, wheat and rice protein sets, SAVOUR returns a short list of peptides with high predicted umami and kokumi and low predicted bitterness, and ranks enzyme sets for releasing them. Each protein set (29, 27, 65 and 38 reviewed storage and seed-core proteins) was digested in silico and scored for an umami and kokumi target. (a) Number of peptides passing the filters, with and without storage-protein weighting (the weights are assumptions). (b) Predicted umami, kokumi and bitterness scores of every peptide that passed, side by side within each protein set, as violin, box and individual points. (c) Predicted umami against predicted bitterness of each passing peptide; the wanted corner is high umami and low bitterness. (d) The ten best-ranked soy and pea peptides with their three predicted scores. (e) The enzyme set ranked first by the process search for each protein set (no storage-protein weighting) and the number of passing peptides it releases; these are model outputs, and no yield was measured. Scores are rankings, not measured tastes.",
+  "files": [
+   "paper_peptides/figures/fig7_seed_application.png",
+   "paper_peptides/figures/fig7_seed_application.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/seed_core/summary.csv": "7a8eba02c260",
+   "backend/results/validation_trio_seed.csv": "d33440eea623",
+   "backend/results/seed_core/soy__flat__umami_kokumi/discovery_report_peptides.csv": "f1e47b1a35d6",
+   "backend/results/seed_core/pea__flat__umami_kokumi/discovery_report_peptides.csv": "7fa807f99e79",
+   "backend/results/seed_core/wheat__flat__umami_kokumi/discovery_report_peptides.csv": "337baaa5d7ee",
+   "backend/results/seed_core/rice__flat__umami_kokumi/discovery_report_peptides.csv": "9e378572e2db"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "figS2_receptor_evidence",
+  "title": "Figure S2. Receptor modelling places some known ligands correctly, but docking affinity showed no discrimination of taste-active peptides or of CaSR potency.",
+  "caption": "Figure S2. Receptor modelling places some known ligands correctly, but docking affinity showed no discrimination of taste-active peptides or of CaSR potency. (a) AUC of each scoring component for separating actives from inactives on four receptor sets (GNINA affinity, structural score, pharmacophore, final score and a peptide-length control); points are AUC, bars 95 % intervals, dashed line is chance, and the axis does not start at zero. (b) Redocking of each reference ligand into its own pocket: RMSD of the top-ranked pose (ochre squares) and the closest pose (blue circles) to the crystal pose; the green zone is within 2 \u00c5 (success). (c) Error of the predicted pocket centre from the real ligand centroid, by receptor family; the green zone is within 4 \u00c5 and each point is one structure. (d) GNINA binding energy of the actives (blue) and the inactives (grey) in each of the four sets (violin, box showing median and quartiles, individual peptides); more negative is a better score, and the groups overlap. (e) GNINA binding energy of 32 gamma-glutamyl peptides against their published human CaSR potency class (potent, 10 uM or less; intermediate, 30 to 100 uM; weak, 300 uM or more), with the Spearman correlation and its 95 % interval; Table S17.",
+  "files": [
+   "paper_peptides/figures/figS2_receptor_evidence.png",
+   "paper_peptides/figures/figS2_receptor_evidence.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/docking_enrichment.json": "114bd38bc15e",
+   "backend/results/validation/receptor_redocking/result.json": "f7e12c95acfe",
+   "backend/results/validation/pocket_transfer/result.json": "a090484c6881",
+   "backend/results/analysis/docking_enrichment.csv": "ab831e8ca4d0",
+   "backend/results/validation/casr_published/comparison.json": "61c93af5ab02",
+   "backend/results/validation/casr_published/docking.json": "8eb0ec962851"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "figS3_digest_and_odorants",
+  "title": "Figure S3. The release model reproduces a real digest only when structure is ignored, and structure predicts meat-like odour for small molecules.",
+  "caption": "Figure S3. The release model reproduces a real digest only when structure is ignored, and structure predicts meat-like odour for small molecules. (a) AUC of the peptide-release model (blue) and of two trivial rules (grey) for separating observed tryptic peptides of beta-lactoglobulin from the candidate peptides; the lines start at zero and the dashed line is chance. (b) AUC for meat-like odour of a fingerprint random forest (blue) and a 'contains sulfur' rule (grey) on internal cross-validation and on two external subsets of odorant molecules (not peptides); bars are 95 % intervals and the axis does not start at zero.",
+  "files": [
+   "paper_peptides/figures/figS3_digest_and_odorants.png",
+   "paper_peptides/figures/figS3_digest_and_odorants.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/validation/release_blg/result.json": "43f6f471402a",
+   "backend/results/aroma_meaty_validation.json": "4123cb2a825e"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table1_data_and_split",
+  "title": "Table 1. Held-out test split",
+  "caption": "Table 1. Held-out test split",
+  "files": [
+   "paper_peptides/tables/table1_data_and_split.csv",
+   "paper_peptides/tables/table1_data_and_split.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table2_internal_benchmark",
+  "title": "Table 2. Internal benchmark: AUC against random fragments",
+  "caption": "Table 2. Internal benchmark: AUC against random fragments",
+  "files": [
+   "paper_peptides/tables/table2_internal_benchmark.csv",
+   "paper_peptides/tables/table2_internal_benchmark.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table3_official_splits",
+  "title": "Table 3. Official benchmark splits",
+  "caption": "Table 3. Official benchmark splits",
+  "files": [
+   "paper_peptides/tables/table3_official_splits.csv",
+   "paper_peptides/tables/table3_official_splits.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official.json": "398e0ffb2b36",
+   "backend/results/benchmark/official_fusion.json": "430b3e09bcd1"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table4_leakage",
+  "title": "Table 4. Near-duplicate leakage",
+  "caption": "Table 4. Near-duplicate leakage",
+  "files": [
+   "paper_peptides/tables/table4_leakage.csv",
+   "paper_peptides/tables/table4_leakage.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official_leakage.json": "59f5f7aa035a"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table5_chemistry_representation",
+  "title": "Table 5. Chemical representation",
+  "caption": "Table 5. Chemical representation",
+  "files": [
+   "paper_peptides/tables/table5_chemistry_representation.csv",
+   "paper_peptides/tables/table5_chemistry_representation.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/smiles_experiment.json": "33e9022345a5"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table6_toxicity",
+  "title": "Table 6. Toxicity against the ToxinPred 3.0 method",
+  "caption": "Table 6. Toxicity against the ToxinPred 3.0 method",
+  "files": [
+   "paper_peptides/tables/table6_toxicity.csv",
+   "paper_peptides/tables/table6_toxicity.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/toxicity_reference.json": "f8a10a93fa9f"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS18_docking_enrichment",
+  "title": "Table S18. Docking enrichment",
+  "caption": "Table S18. Docking enrichment",
+  "files": [
+   "paper_peptides/tables/tableS18_docking_enrichment.csv",
+   "paper_peptides/tables/tableS18_docking_enrichment.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/docking_enrichment.json": "114bd38bc15e"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS19_structure_validation",
+  "title": "Table S19. Structure and release checks",
+  "caption": "Table S19. Structure and release checks",
+  "files": [
+   "paper_peptides/tables/tableS19_structure_validation.csv",
+   "paper_peptides/tables/tableS19_structure_validation.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/validation/receptor_redocking/result.json": "f7e12c95acfe",
+   "backend/results/validation/pocket_transfer/result.json": "a090484c6881",
+   "backend/results/validation/release_blg/result.json": "43f6f471402a"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS20_odorant_validation",
+  "title": "Table S20. Odorant validation",
+  "caption": "Table S20. Odorant validation",
+  "files": [
+   "paper_peptides/tables/tableS20_odorant_validation.csv",
+   "paper_peptides/tables/tableS20_odorant_validation.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/aroma_meaty_validation.json": "4123cb2a825e"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table7_applicability",
+  "title": "Table 7. Applicability domain and conformal coverage",
+  "caption": "Table 7. Applicability domain and conformal coverage",
+  "files": [
+   "paper_peptides/tables/table7_applicability.csv",
+   "paper_peptides/tables/table7_applicability.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/applicability_summary.json": "30dba5e4e4ef"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table8_novelty",
+  "title": "Table 8. Novelty against chance",
+  "caption": "Table 8. Novelty against chance",
+  "files": [
+   "paper_peptides/tables/table8_novelty.csv",
+   "paper_peptides/tables/table8_novelty.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/novelty_summary.json": "b7e51dd23cd2"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "table9_seed_core",
+  "title": "Table 9. Whole-seed simulation",
+  "caption": "Table 9. Whole-seed simulation",
+  "files": [
+   "paper_peptides/tables/table9_seed_core.csv",
+   "paper_peptides/tables/table9_seed_core.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/seed_core/summary.csv": "7a8eba02c260"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS21_picks",
+  "title": "Table S21. High-ranked and low-ranked example peptides",
+  "caption": "Table S21. High-ranked and low-ranked example peptides",
+  "files": [
+   "paper_peptides/tables/tableS21_picks.csv",
+   "paper_peptides/tables/tableS21_picks.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/validation_trio_seed.csv": "d33440eea623"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS1_internal_benchmark_full",
+  "title": "Table S1. Internal benchmark in full",
+  "caption": "Table S1. Internal benchmark in full",
+  "files": [
+   "paper_peptides/tables/tableS1_internal_benchmark_full.csv",
+   "paper_peptides/tables/tableS1_internal_benchmark_full.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS2_fusion_official",
+  "title": "Table S2. Sequence and chemistry fusion on the official files",
+  "caption": "Table S2. Sequence and chemistry fusion on the official files",
+  "files": [
+   "paper_peptides/tables/tableS2_fusion_official.csv",
+   "paper_peptides/tables/tableS2_fusion_official.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official_fusion.json": "430b3e09bcd1"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS3_language_model_ensemble",
+  "title": "Table S3. Language-model ensemble, internal split",
+  "caption": "Table S3. Language-model ensemble, internal split",
+  "files": [
+   "paper_peptides/tables/tableS3_language_model_ensemble.csv",
+   "paper_peptides/tables/tableS3_language_model_ensemble.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/v3_experiment.json": "8f21b5b3586d"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS3b_language_model_ensemble_official",
+  "title": "Table S3b. Language-model ensemble, official files",
+  "caption": "Table S3b. Language-model ensemble, official files",
+  "files": [
+   "paper_peptides/tables/tableS3b_language_model_ensemble_official.csv",
+   "paper_peptides/tables/tableS3b_language_model_ensemble_official.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/v3_experiment.json": "8f21b5b3586d"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS4_key_odorants",
+  "title": "Table S4. Key odorants",
+  "caption": "Table S4. Key odorants",
+  "files": [
+   "paper_peptides/tables/tableS4_key_odorants.csv",
+   "paper_peptides/tables/tableS4_key_odorants.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/aroma_meaty_validation.json": "4123cb2a825e"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS5_kokumipd",
+  "title": "Table S5. KokumiPD graph network on our kokumi split",
+  "caption": "Table S5. KokumiPD graph network on our kokumi split",
+  "files": [
+   "paper_peptides/tables/tableS5_kokumipd.csv",
+   "paper_peptides/tables/tableS5_kokumipd.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/kokumipd_gnn_scores.csv": "d54f95cccf69"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS6_esm_ablation",
+  "title": "Table S6. ESM ablations: size, layer, pooling, head, features",
+  "caption": "Table S6. ESM ablations: size, layer, pooling, head, features",
+  "files": [
+   "paper_peptides/tables/tableS6_esm_ablation.csv",
+   "paper_peptides/tables/tableS6_esm_ablation.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/esm_ablation.json": "788974c9e226"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS7_neural_baselines",
+  "title": "Table S7. Neural networks trained from scratch",
+  "caption": "Table S7. Neural networks trained from scratch",
+  "files": [
+   "paper_peptides/tables/tableS7_neural_baselines.csv",
+   "paper_peptides/tables/tableS7_neural_baselines.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/neural_baselines.json": "d4af41f64449"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS8_published_predictors",
+  "title": "Table S8. Newer published predictors on the official files",
+  "caption": "Table S8. Newer published predictors on the official files",
+  "files": [
+   "paper_peptides/tables/tableS8_published_predictors.csv",
+   "paper_peptides/tables/tableS8_published_predictors.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/published_predictors.json": "5405f75a0399"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS9_matched_threshold",
+  "title": "Table S9. BTP640: matched threshold and tuned models",
+  "caption": "Table S9. BTP640: matched threshold and tuned models",
+  "files": [
+   "paper_peptides/tables/tableS9_matched_threshold.csv",
+   "paper_peptides/tables/tableS9_matched_threshold.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/official_matched.json": "11fb51a8853b"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS10_btp720_replication",
+  "title": "Table S10. Replication on BTP720",
+  "caption": "Table S10. Replication on BTP720",
+  "files": [
+   "paper_peptides/tables/tableS10_btp720_replication.csv",
+   "paper_peptides/tables/tableS10_btp720_replication.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/btp720_replication.json": "8a64d3e2ca6b"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS11_bitter_grouped_cv",
+  "title": "Table S11. Bitter grouped cross-validation",
+  "caption": "Table S11. Bitter grouped cross-validation",
+  "files": [
+   "paper_peptides/tables/tableS11_bitter_grouped_cv.csv",
+   "paper_peptides/tables/tableS11_bitter_grouped_cv.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/bitter_cv.json": "aa822dba4fa3"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS12_similarity_to_training",
+  "title": "Table S12. AUC against similarity to training",
+  "caption": "Table S12. AUC against similarity to training",
+  "files": [
+   "paper_peptides/tables/tableS12_similarity_to_training.csv",
+   "paper_peptides/tables/tableS12_similarity_to_training.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/similarity_analysis.json": "4793ce841ba0"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS13_bitter_cv_vs_xbittert5",
+  "title": "Table S13. Bitter grouped CV: ours and xBitterT5 retrained",
+  "caption": "Table S13. Bitter grouped CV: ours and xBitterT5 retrained",
+  "files": [
+   "paper_peptides/tables/tableS13_bitter_cv_vs_xbittert5.csv",
+   "paper_peptides/tables/tableS13_bitter_cv_vs_xbittert5.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/bitter_cv_xbit.json": "77be0e1507e0"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS14_docking_scoring_functions",
+  "title": "Table S14. Docking enrichment under four scoring functions",
+  "caption": "Table S14. Docking enrichment under four scoring functions",
+  "files": [
+   "paper_peptides/tables/tableS14_docking_scoring_functions.csv",
+   "paper_peptides/tables/tableS14_docking_scoring_functions.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/docking_scoring_sensitivity.json": "0c42d5af35c8"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS15_docking_human_sweet_structure",
+  "title": "Table S15. Docking into the experimental human sweet receptor structure",
+  "caption": "Table S15. Docking into the experimental human sweet receptor structure",
+  "files": [
+   "paper_peptides/tables/tableS15_docking_human_sweet_structure.csv",
+   "paper_peptides/tables/tableS15_docking_human_sweet_structure.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/docking_human_sweet.json": "67511eda511a"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS16_boltz_cofolding",
+  "title": "Table S16. Boltz-2 co-folding enrichment",
+  "caption": "Table S16. Boltz-2 co-folding enrichment",
+  "files": [
+   "paper_peptides/tables/tableS16_boltz_cofolding.csv",
+   "paper_peptides/tables/tableS16_boltz_cofolding.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/boltz_enrichment.json": "696466081857"
+  }
+ },
+ {
+  "kind": "table",
+  "stem": "tableS17_casr_published_activity",
+  "title": "Table S17. Docking against published human CaSR activity",
+  "caption": "Table S17. Docking against published human CaSR activity",
+  "files": [
+   "paper_peptides/tables/tableS17_casr_published_activity.csv",
+   "paper_peptides/tables/tableS17_casr_published_activity.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/validation/casr_published/comparison.json": "61c93af5ab02",
+   "backend/results/validation/casr_published/docking.json": "8eb0ec962851"
+  }
+ },
+ {
+  "kind": "figure",
+  "stem": "figS1_esm_ablation",
+  "title": "Figure S1. ESM ablations",
+  "caption": "Figure S1. ESM ablations on the similarity-grouped split. a-d, test AUC against random protein fragments for ESM-2 at four model sizes (rows) and five layers (columns, from early to last), mean pooling plus the 15 literature features and logistic regression; the red frame marks the reference (650M at the layer chosen on validation for the SAVOUR model). e-h, difference in AUC to the reference for other pooling schemes, no literature features and four other classifier heads (circles: pooling and features; squares: heads); bars are 95 % paired bootstrap intervals; filled red or green marks an interval that excludes zero (worse or better than the reference), open blue marks one that includes zero. Nothing was chosen on the test split.",
+  "files": [
+   "paper_peptides/figures/figS1_esm_ablation.png",
+   "paper_peptides/figures/figS1_esm_ablation.pdf"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/benchmark/esm_ablation.json": "788974c9e226"
+  }
+ },
+ {
+  "kind": "manuscript",
+  "stem": "manuscript",
+  "title": "Manuscript text (numbers resolved from the result files)",
+  "caption": "Manuscript text (numbers resolved from the result files)",
+  "files": [
+   "paper_peptides/manuscript.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/applicability_domain.csv": "b9fa4387cbcf",
+   "backend/results/analysis/applicability_summary.json": "30dba5e4e4ef",
+   "backend/results/analysis/boltz_enrichment.json": "696466081857",
+   "backend/results/analysis/docking_enrichment.csv": "ab831e8ca4d0",
+   "backend/results/analysis/docking_enrichment.json": "114bd38bc15e",
+   "backend/results/analysis/docking_human_sweet.json": "67511eda511a",
+   "backend/results/analysis/docking_scoring_sensitivity.json": "0c42d5af35c8",
+   "backend/results/analysis/novelty_per_peptide.csv": "166f2786b035",
+   "backend/results/analysis/novelty_summary.json": "b7e51dd23cd2",
+   "backend/results/aroma_meaty_validation.json": "4123cb2a825e",
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26",
+   "backend/results/benchmark/bitter_cv.json": "aa822dba4fa3",
+   "backend/results/benchmark/bitter_cv_xbit.json": "77be0e1507e0",
+   "backend/results/benchmark/btp720_replication.json": "8a64d3e2ca6b",
+   "backend/results/benchmark/esm_ablation.json": "788974c9e226",
+   "backend/results/benchmark/kokumipd_gnn_scores.csv": "d54f95cccf69",
+   "backend/results/benchmark/neural_baselines.json": "d4af41f64449",
+   "backend/results/benchmark/official.json": "398e0ffb2b36",
+   "backend/results/benchmark/official_fusion.json": "430b3e09bcd1",
+   "backend/results/benchmark/official_leakage.json": "59f5f7aa035a",
+   "backend/results/benchmark/official_matched.json": "11fb51a8853b",
+   "backend/results/benchmark/published_predictors.json": "5405f75a0399",
+   "backend/results/benchmark/similarity_analysis.json": "4793ce841ba0",
+   "backend/results/benchmark/smiles_experiment.json": "33e9022345a5",
+   "backend/results/benchmark/toxicity_reference.json": "f8a10a93fa9f",
+   "backend/results/benchmark/v3_experiment.json": "8f21b5b3586d",
+   "backend/results/seed_core/pea__flat__umami_kokumi/discovery_report_peptides.csv": "7fa807f99e79",
+   "backend/results/seed_core/rice__flat__umami_kokumi/discovery_report_peptides.csv": "9e378572e2db",
+   "backend/results/seed_core/soy__flat__umami_kokumi/discovery_report_peptides.csv": "f1e47b1a35d6",
+   "backend/results/seed_core/summary.csv": "7a8eba02c260",
+   "backend/results/seed_core/wheat__flat__umami_kokumi/discovery_report_peptides.csv": "337baaa5d7ee",
+   "backend/results/validation/casr_published/comparison.json": "61c93af5ab02",
+   "backend/results/validation/casr_published/docking.json": "8eb0ec962851",
+   "backend/results/validation/pocket_transfer/result.json": "a090484c6881",
+   "backend/results/validation/receptor_redocking/result.json": "f7e12c95acfe",
+   "backend/results/validation/release_blg/result.json": "43f6f471402a",
+   "backend/results/validation_trio_seed.csv": "d33440eea623",
+   "backend/modules/safety/learned_safety.py": "585fe66da038",
+   "backend/data/background/background_windows.npz": "2484ea6bc09a"
+  }
+ },
+ {
+  "kind": "manuscript",
+  "stem": "supplement",
+  "title": "Supplementary methods and results (numbers resolved from the result files)",
+  "caption": "Supplementary methods and results (numbers resolved from the result files)",
+  "files": [
+   "paper_peptides/supplement.md"
+  ],
+  "in_place": true,
+  "sources": {
+   "backend/results/analysis/applicability_domain.csv": "b9fa4387cbcf",
+   "backend/results/analysis/applicability_summary.json": "30dba5e4e4ef",
+   "backend/results/analysis/boltz_enrichment.json": "696466081857",
+   "backend/results/analysis/docking_enrichment.csv": "ab831e8ca4d0",
+   "backend/results/analysis/docking_enrichment.json": "114bd38bc15e",
+   "backend/results/analysis/docking_human_sweet.json": "67511eda511a",
+   "backend/results/analysis/docking_scoring_sensitivity.json": "0c42d5af35c8",
+   "backend/results/analysis/novelty_per_peptide.csv": "166f2786b035",
+   "backend/results/analysis/novelty_summary.json": "b7e51dd23cd2",
+   "backend/results/aroma_meaty_validation.json": "4123cb2a825e",
+   "backend/results/benchmark/benchmark.json": "9c4a19dbeb26",
+   "backend/results/benchmark/bitter_cv.json": "aa822dba4fa3",
+   "backend/results/benchmark/bitter_cv_xbit.json": "77be0e1507e0",
+   "backend/results/benchmark/btp720_replication.json": "8a64d3e2ca6b",
+   "backend/results/benchmark/esm_ablation.json": "788974c9e226",
+   "backend/results/benchmark/kokumipd_gnn_scores.csv": "d54f95cccf69",
+   "backend/results/benchmark/neural_baselines.json": "d4af41f64449",
+   "backend/results/benchmark/official.json": "398e0ffb2b36",
+   "backend/results/benchmark/official_fusion.json": "430b3e09bcd1",
+   "backend/results/benchmark/official_leakage.json": "59f5f7aa035a",
+   "backend/results/benchmark/official_matched.json": "11fb51a8853b",
+   "backend/results/benchmark/published_predictors.json": "5405f75a0399",
+   "backend/results/benchmark/similarity_analysis.json": "4793ce841ba0",
+   "backend/results/benchmark/smiles_experiment.json": "33e9022345a5",
+   "backend/results/benchmark/toxicity_reference.json": "f8a10a93fa9f",
+   "backend/results/benchmark/v3_experiment.json": "8f21b5b3586d",
+   "backend/results/seed_core/pea__flat__umami_kokumi/discovery_report_peptides.csv": "7fa807f99e79",
+   "backend/results/seed_core/rice__flat__umami_kokumi/discovery_report_peptides.csv": "9e378572e2db",
+   "backend/results/seed_core/soy__flat__umami_kokumi/discovery_report_peptides.csv": "f1e47b1a35d6",
+   "backend/results/seed_core/summary.csv": "7a8eba02c260",
+   "backend/results/seed_core/wheat__flat__umami_kokumi/discovery_report_peptides.csv": "337baaa5d7ee",
+   "backend/results/validation/casr_published/comparison.json": "61c93af5ab02",
+   "backend/results/validation/casr_published/docking.json": "8eb0ec962851",
+   "backend/results/validation/pocket_transfer/result.json": "a090484c6881",
+   "backend/results/validation/receptor_redocking/result.json": "f7e12c95acfe",
+   "backend/results/validation/release_blg/result.json": "43f6f471402a",
+   "backend/results/validation_trio_seed.csv": "d33440eea623",
+   "backend/modules/safety/learned_safety.py": "585fe66da038",
+   "backend/data/background/background_windows.npz": "2484ea6bc09a"
+  }
+ }
+]

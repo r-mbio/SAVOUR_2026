@@ -1,0 +1,818 @@
+{
+ "TAS1R1": {
+  "gene": "TAS1R1",
+  "uniprot": "Q7RTX1",
+  "modality": "umami",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q7RTX1-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS1R2",
+  "note": "AlphaFold model; site transferred from TAS1R2 (9OQ3), pocket identity 40%, pocket C-alpha RMSD 1.4 A"
+ },
+ "TAS1R2": {
+  "gene": "TAS1R2",
+  "uniprot": "Q8TE23",
+  "modality": "sweet",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9OQ3",
+   "resolution": 3.11,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "A1CD7",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TAS1R3": {
+  "gene": "TAS1R3",
+  "uniprot": "Q7RTX0",
+  "modality": "umami",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q7RTX0-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS1R2",
+  "note": "AlphaFold model; site transferred from TAS1R2 (9OQ3), pocket identity 36%, pocket C-alpha RMSD 1.6 A"
+ },
+ "GRM1": {
+  "gene": "GRM1",
+  "uniprot": "Q13255",
+  "modality": "umami",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9WQO",
+   "resolution": 2.9,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "GGL",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "GRM4": {
+  "gene": "GRM4",
+  "uniprot": "Q14833",
+  "modality": "umami",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "8JD4",
+   "resolution": 2.9,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "GLU",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "CASR": {
+  "gene": "CASR",
+  "uniprot": "P41180",
+  "modality": "kokumi",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "5FBK",
+   "resolution": 2.1,
+   "method": "X-RAY DIFFRACTION"
+  },
+  "ligand": "TCR",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "GPRC6A": {
+  "gene": "GPRC6A",
+  "uniprot": "Q5T6X5",
+  "modality": "kokumi",
+  "mechanism": "gpcr_vft",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q5T6X5-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS1R2",
+  "note": "AlphaFold model; site transferred from TAS1R2 (9OQ3), pocket identity 33%, pocket C-alpha RMSD 1.2 A"
+ },
+ "TAS2R1": {
+  "gene": "TAS2R1",
+  "uniprot": "Q9NYW7",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW7-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 37%, pocket C-alpha RMSD 2.3 A"
+ },
+ "TAS2R3": {
+  "gene": "TAS2R3",
+  "uniprot": "Q9NYW6",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW6-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 40%, pocket C-alpha RMSD 1.7 A"
+ },
+ "TAS2R4": {
+  "gene": "TAS2R4",
+  "uniprot": "Q9NYW5",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW5-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 31%, pocket C-alpha RMSD 2.1 A"
+ },
+ "TAS2R5": {
+  "gene": "TAS2R5",
+  "uniprot": "Q9NYW4",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW4-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 34%, pocket C-alpha RMSD 2.0 A"
+ },
+ "TAS2R7": {
+  "gene": "TAS2R7",
+  "uniprot": "Q9NYW3",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW3-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 44%, pocket C-alpha RMSD 2.2 A"
+ },
+ "TAS2R8": {
+  "gene": "TAS2R8",
+  "uniprot": "Q9NYW2",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW2-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 40%, pocket C-alpha RMSD 1.5 A"
+ },
+ "TAS2R9": {
+  "gene": "TAS2R9",
+  "uniprot": "Q9NYW1",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW1-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 42%, pocket C-alpha RMSD 1.7 A"
+ },
+ "TAS2R10": {
+  "gene": "TAS2R10",
+  "uniprot": "Q9NYW0",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYW0-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 45%, pocket C-alpha RMSD 1.7 A"
+ },
+ "TAS2R13": {
+  "gene": "TAS2R13",
+  "uniprot": "Q9NYV9",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NYV9-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 53%, pocket C-alpha RMSD 1.5 A"
+ },
+ "TAS2R14": {
+  "gene": "TAS2R14",
+  "uniprot": "Q9NYV8",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9W0Q",
+   "resolution": 3.2,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "A1EUI",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TAS2R16": {
+  "gene": "TAS2R16",
+  "uniprot": "Q9NYV7",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9K6L",
+   "resolution": 2.77,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "SA0",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TAS2R19": {
+  "gene": "TAS2R19",
+  "uniprot": "P59542",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59542-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 71%, pocket C-alpha RMSD 1.6 A"
+ },
+ "TAS2R20": {
+  "gene": "TAS2R20",
+  "uniprot": "P59543",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59543-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 73%, pocket C-alpha RMSD 1.6 A"
+ },
+ "TAS2R30": {
+  "gene": "TAS2R30",
+  "uniprot": "P59541",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59541-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 88%, pocket C-alpha RMSD 1.6 A"
+ },
+ "TAS2R31": {
+  "gene": "TAS2R31",
+  "uniprot": "P59538",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59538-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R43",
+  "note": "AlphaFold model; site transferred from TAS2R43 (9OXA), pocket identity 90%, pocket C-alpha RMSD 0.8 A"
+ },
+ "TAS2R38": {
+  "gene": "TAS2R38",
+  "uniprot": "P59533",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59533-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 33%, pocket C-alpha RMSD 2.2 A"
+ },
+ "TAS2R39": {
+  "gene": "TAS2R39",
+  "uniprot": "P59534",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59534-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 34%, pocket C-alpha RMSD 1.7 A"
+ },
+ "TAS2R40": {
+  "gene": "TAS2R40",
+  "uniprot": "P59535",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59535-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 33%, pocket C-alpha RMSD 1.9 A"
+ },
+ "TAS2R41": {
+  "gene": "TAS2R41",
+  "uniprot": "P59536",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59536-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R16",
+  "note": "AlphaFold model; site transferred from TAS2R16 (9K6L), pocket identity 38%, pocket C-alpha RMSD 1.5 A"
+ },
+ "TAS2R42": {
+  "gene": "TAS2R42",
+  "uniprot": "Q7RTR8",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q7RTR8-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R14",
+  "note": "AlphaFold model; site transferred from TAS2R14 (9W0Q), pocket identity 42%, pocket C-alpha RMSD 2.0 A"
+ },
+ "TAS2R43": {
+  "gene": "TAS2R43",
+  "uniprot": "P59537",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9OXA",
+   "resolution": 2.9,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "GOQ",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TAS2R45": {
+  "gene": "TAS2R45",
+  "uniprot": "P59539",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59539-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R43",
+  "note": "AlphaFold model; site transferred from TAS2R43 (9OXA), pocket identity 86%, pocket C-alpha RMSD 0.9 A"
+ },
+ "TAS2R46": {
+  "gene": "TAS2R46",
+  "uniprot": "P59540",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9W0U",
+   "resolution": 2.9,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "A1EUI",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TAS2R50": {
+  "gene": "TAS2R50",
+  "uniprot": "P59544",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59544-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R46",
+  "note": "AlphaFold model; site transferred from TAS2R46 (9W0U), pocket identity 71%, pocket C-alpha RMSD 1.7 A"
+ },
+ "TAS2R60": {
+  "gene": "TAS2R60",
+  "uniprot": "P59551",
+  "modality": "bitter",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P59551-F1",
+   "resolution": null
+  },
+  "ligand": "site transferred from TAS2R16",
+  "note": "AlphaFold model; site transferred from TAS2R16 (9K6L), pocket identity 34%, pocket C-alpha RMSD 1.5 A"
+ },
+ "SCNN1A": {
+  "gene": "SCNN1A",
+  "uniprot": "P37088",
+  "modality": "salty",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "6WTH",
+   "resolution": 3.06
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "SCNN1B": {
+  "gene": "SCNN1B",
+  "uniprot": "P51168",
+  "modality": "salty",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "6WTH",
+   "resolution": 3.06
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "SCNN1G": {
+  "gene": "SCNN1G",
+  "uniprot": "P51170",
+  "modality": "salty",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "6WTH",
+   "resolution": 3.06
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "SCNN1D": {
+  "gene": "SCNN1D",
+  "uniprot": "P51172",
+  "modality": "salty",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "9BLR",
+   "resolution": 3.38
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "OTOP1": {
+  "gene": "OTOP1",
+  "uniprot": "Q7RTM1",
+  "modality": "sour",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q7RTM1-F1"
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "PKD2L1": {
+  "gene": "PKD2L1",
+  "uniprot": "Q9P0L9",
+  "modality": "sour",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "3TE3",
+   "resolution": 2.694
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "PKD1L3": {
+  "gene": "PKD1L3",
+  "uniprot": "Q7Z443",
+  "modality": "sour",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q7Z443-F1"
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "ACCN2": {
+  "gene": "ACCN2",
+  "uniprot": "P78348",
+  "modality": "sour",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "9E4I",
+   "resolution": 2.33
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "ACCN3": {
+  "gene": "ACCN3",
+  "uniprot": "Q9UHC3",
+  "modality": "sour",
+  "mechanism": "channel_ion",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9UHC3-F1"
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; the tastant is the ion itself (Na+ or H+): model by concentration, pH and flux"
+ },
+ "CD36": {
+  "gene": "CD36",
+  "uniprot": "P16671",
+  "modality": "fat",
+  "mechanism": "scavenger",
+  "docking": true,
+  "tier": "T3",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-P16671-F1",
+   "resolution": null
+  },
+  "ligand": "geometric candidate site",
+  "note": "AlphaFold model; no ligand-bound homologue, so a geometric candidate site (low confidence; see results/validation/pocket_transfer)"
+ },
+ "FFAR4": {
+  "gene": "FFAR4",
+  "uniprot": "Q5NUL3",
+  "modality": "fat",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "8G59",
+   "resolution": 2.64,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "YN9",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "FFAR1": {
+  "gene": "FFAR1",
+  "uniprot": "O14842",
+  "modality": "fat",
+  "mechanism": "gpcr_orthosteric",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "8EIT",
+   "resolution": 2.8,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "HXA",
+  "note": "pocket from the co-crystal/cryo-EM ligand (extracellular site)",
+  "site": "extracellular"
+ },
+ "TRPV1": {
+  "gene": "TRPV1",
+  "uniprot": "Q8NER1",
+  "modality": "pungent",
+  "mechanism": "channel_ligand",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "11CL",
+   "resolution": 2.1,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "A1C8J",
+  "note": "pocket from the co-crystal/cryo-EM ligand (unknown site)",
+  "site": "unknown"
+ },
+ "TRPA1": {
+  "gene": "TRPA1",
+  "uniprot": "O75762",
+  "modality": "pungent",
+  "mechanism": "channel_ligand",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9VU1",
+   "resolution": 2.59,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "A1ETS",
+  "note": "pocket from the co-crystal/cryo-EM ligand (unknown site)",
+  "site": "unknown"
+ },
+ "TRPM8": {
+  "gene": "TRPM8",
+  "uniprot": "Q7Z2W7",
+  "modality": "cooling",
+  "mechanism": "channel_ligand",
+  "docking": true,
+  "tier": "T1",
+  "structure": {
+   "source": "experimental",
+   "id": "9PB5",
+   "resolution": 3.5,
+   "method": "ELECTRON MICROSCOPY"
+  },
+  "ligand": "XUQ",
+  "note": "pocket from the co-crystal/cryo-EM ligand (unknown site)",
+  "site": "unknown"
+ },
+ "TRPM5": {
+  "gene": "TRPM5",
+  "uniprot": "Q9NZQ8",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q9NZQ8-F1"
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ },
+ "GNAT3": {
+  "gene": "GNAT3",
+  "uniprot": "A8MTJ3",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "8VY9",
+   "resolution": 2.88
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ },
+ "PLCB2": {
+  "gene": "PLCB2",
+  "uniprot": "Q00722",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "2ZKM",
+   "resolution": 1.62
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ },
+ "ITPR3": {
+  "gene": "ITPR3",
+  "uniprot": "Q14573",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "8TKG",
+   "resolution": 2.5
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ },
+ "CALHM1": {
+  "gene": "CALHM1",
+  "uniprot": "Q8IU99",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "experimental",
+   "id": "8GMP",
+   "resolution": 2.8
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ },
+ "CALHM3": {
+  "gene": "CALHM3",
+  "uniprot": "Q86XJ0",
+  "modality": "signalling",
+  "mechanism": "signalling",
+  "docking": false,
+  "tier": "T4",
+  "structure": {
+   "source": "alphafold",
+   "id": "AF-Q86XJ0-F1"
+  },
+  "ligand": null,
+  "note": "no tastant-binding pocket to dock into; downstream signalling protein"
+ }
+}

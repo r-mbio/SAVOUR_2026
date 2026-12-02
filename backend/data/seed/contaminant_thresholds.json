@@ -1,0 +1,28 @@
+{
+  "acrylamide_ug_kg": {
+    "benchmark": 200,
+    "high_risk": 500,
+    "note": "EU 2017/2158 benchmark levels"
+  },
+  "hmf_mg_kg": {
+    "benchmark": 100,
+    "high_risk": 300,
+    "note": "Indicative; honey limit 40 mg/kg"
+  },
+  "furfural_mg_kg": {
+    "benchmark": 50,
+    "high_risk": 150,
+    "note": "Indicative screening threshold"
+  },
+  "cml_mg_kg": {
+    "benchmark": 200,
+    "high_risk": 500,
+    "note": "No regulatory limit; nutritional marker"
+  },
+  "mcpd_ug_kg": {
+    "benchmark": 20,
+    "high_risk": 50,
+    "note": "EU 1881/2006 for acid-HVP"
+  },
+  "label": "Screening thresholds only. Not regulatory compliance."
+}

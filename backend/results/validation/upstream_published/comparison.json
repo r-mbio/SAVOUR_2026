@@ -1,0 +1,97 @@
+{
+ "summary": {
+  "n_counted": 2,
+  "n_inside": 0,
+  "n_direction_right": 2,
+  "model_code_unchanged": true
+ },
+ "rows": [
+  {
+   "id": "pea_slurry_heat_90C",
+   "pred": {
+    "profile": "pea",
+    "control": {
+     "pH": 8.5,
+     "capture": "isoelectric"
+    },
+    "treated": {
+     "pH": 8.5,
+     "capture": "isoelectric",
+     "pre": "blanch"
+    },
+    "mapping_note": "Heating the defatted pea slurry to 90 C during alkaline extraction is mapped to the model's heat inactivation of lipoxygenase before extraction ('blanch'). The model has no dedicated slurry-heating step.",
+    "pred_ratio_p5": 0.2267,
+    "pred_ratio_median": 0.4047,
+    "pred_ratio_p95": 0.6977
+   },
+   "observed": {
+    "observed_ratio": 0.0235,
+    "basis": "hexanal -97.65 % with heating of defatted pea slurry at 90 C for 30 min during alkaline extraction (ratio = 1 - 0.9765)",
+    "source": "Effects of heating defatted pea (Pisum sativum) slurry during alkaline extraction on flavor and functional properties of pea protein isolate, ScienceDirect PII S266683352600242X (2026)",
+    "circular": false
+   },
+   "inside": false,
+   "direction_right": true,
+   "log10_error": 1.2360653421198304,
+   "counted": true
+  },
+  {
+   "id": "soy_moist_heat_90C",
+   "pred": {
+    "profile": "soy",
+    "control": {
+     "pH": 8.5,
+     "capture": "isoelectric"
+    },
+    "treated": {
+     "pH": 8.5,
+     "capture": "isoelectric",
+     "pre": "blanch"
+    },
+    "mapping_note": "Moist-heat enzyme deactivation of soy at 90 C is mapped to 'blanch' (heat inactivation before extraction). Baseline temperature of the control arm was not available.",
+    "pred_ratio_p5": 0.3319,
+    "pred_ratio_median": 0.6189,
+    "pred_ratio_p95": 1.0869
+   },
+   "observed": {
+    "observed_ratio": 0.0173,
+    "basis": "hexanal peak area (x10^7) 589.00 -> 10.20 as the enzyme-deactivation temperature rose to 90 C (ratio = 10.20/589.00)",
+    "source": "Preparation of Soy Protein Isolate with Reduced Residual Volatile Compounds by Combined Moist-Heat Treatment and Ethanol Washing, Molecules 2026;31(22):4159, https://www.mdpi.com/1420-3049/31/22/4159",
+    "circular": false
+   },
+   "inside": false,
+   "direction_right": true,
+   "log10_error": 1.5535743795640184,
+   "counted": true
+  },
+  {
+   "id": "soy_ethanol_wash_x1",
+   "pred": {
+    "profile": "soy",
+    "control": {
+     "pH": 8.5,
+     "capture": "isoelectric"
+    },
+    "treated": {
+     "pH": 8.5,
+     "capture": "isoelectric",
+     "wash": "ethanol"
+    },
+    "mapping_note": "One ethanol wash of the isolate. The model has a single ethanol wash, so washes 2 and 3 cannot be represented. The eth_vol prior was set from a soy alcohol-wash study, so this comparison is circular.",
+    "pred_ratio_p5": 0.0667,
+    "pred_ratio_median": 0.1199,
+    "pred_ratio_p95": 0.1867
+   },
+   "observed": {
+    "observed_ratio": 0.185,
+    "basis": "hexanal peak area (x10^7) 589.00 unwashed -> 109.00 after one ethanol wash (ratio = 109.00/589.00); 50.00 after two and 2.85 after three washes are not representable",
+    "source": "same Molecules 2026;31(22):4159",
+    "circular": true
+   },
+   "inside": true,
+   "direction_right": true,
+   "log10_error": -0.18835254530416512,
+   "counted": false
+  }
+ ]
+}

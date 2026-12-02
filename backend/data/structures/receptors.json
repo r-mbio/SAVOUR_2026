@@ -1,0 +1,36 @@
+{
+  "casr": {
+    "structure_path": "data/receptors/casr_binding_site.pdb",
+    "source": "rcsb_pdb_5K5S",
+    "confidence": 0.95,
+    "note": "Human CaSR extracellular domain crystal structure (PDB 5K5S). Full-length CaSR experimental structures also exist in PDB, including 7DTT, 8WPU, 8SZF, and 9AXF."
+  },
+  "t1r1_t1r3": {
+    "structure_path": "data/receptors/t1r1_t1r3_binding_site.pdb",
+    "source": "rcsb_pdb_5X2M_homolog",
+    "confidence": 0.82,
+    "alphafold_fallback_models": [
+      "data/structures/alphafold/AF-Q7RTX1-F1-model_v6.pdb",
+      "data/structures/alphafold/AF-Q7RTX0-F1-model_v6.pdb"
+    ],
+    "note": "No human TAS1R1/TAS1R3 full-length experimental structure was located in PDB during this check. This file is the closest experimental umami receptor crystal template available in PDB (medaka fish T1r2a-T1r3 ligand-binding domains, PDB 5X2M). Human full-length AlphaFold monomer models are stored locally for TAS1R1 (Q7RTX1) and TAS1R3 (Q7RTX0). If you want the full human heterodimer, configure alphafold_command to generate an AlphaFold-multimer model from those two chains."
+  },
+  "sweet_t1r2_t1r3": {
+    "structure_path": "data/receptors/t1r1_t1r3_binding_site.pdb",
+    "source": "rcsb_pdb_5X2M_sweet_template",
+    "confidence": 0.82,
+    "note": "The available experimental T1R ligand-binding template in this repository is PDB 5X2M (medaka fish T1R2A-T1R3). It is used here as the sweet receptor docking template. If you need a human sweet receptor model, provide TAS1R2/TAS1R3 sequences to AlphaFold or AlphaFold-multimer."
+  },
+  "t2r": {
+    "structure_path": "data/receptors/t2r_binding_site.pdb",
+    "source": "rcsb_pdb_8RQL",
+    "confidence": 0.93,
+    "note": "Human TAS2R14 cryo-EM structure (PDB 8RQL) is used as the primary bitter receptor template. Alternative experimental bitter receptor structures exist for TAS2R46, including 7XP6 and the newer 9W0R/9W0S/9W0T series."
+  },
+  "t2r46": {
+    "structure_path": "data/receptors/t2r46_binding_site.pdb",
+    "source": "rcsb_pdb_7XP6",
+    "confidence": 0.92,
+    "note": "Human TAS2R46 cryo-EM structure (PDB 7XP6) is stored as an alternative bitter receptor template."
+  }
+}

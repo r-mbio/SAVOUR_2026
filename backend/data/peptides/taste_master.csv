@@ -1,0 +1,2540 @@
+sequence,task,label,n_sources,sources
+AA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AA,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AAA,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AAA,umami,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+AADESERM,umami,1,1,gcforest
+AAEAKLELLE,umami,1,2,gcforest;tastepepai
+AAG,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AAL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+AAL,umami,0,1,gcforest
+AAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AAPHENATLH,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AAPHENATLH,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AAPY,bitter,0,1,conglb
+AAPY,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+AD,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+ADA,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ADC,umami,1,1,tastepepai
+ADE,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ADE,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+ADGLWL,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ADGLWL,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+ADGSTINQNVK,umami,1,1,gcforest
+ADL,umami,1,1,gcforest
+AE,bitter,0,1,conglb
+AE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+AEA,bitter,0,1,conglb
+AEA,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+AEASALR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+AED,bitter,0,1,conglb
+AED,umami,1,3,gcforest;tastedb_b3;tastepepai
+AEDLSTLR,bitter,1,2,tastepepai;tastepepmap
+AEDLSTLR,sweet,1,2,seed_sweet;tastepepai
+AEDLSTLR,umami,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AEEHVEAVN,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AEEVEEERLK,umami,1,1,gcforest
+AEINKILGN,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AEINKILGN,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AELTPEP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AEVKKAP,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AEVKKAP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+AF,umami,0,3,gcforest;iumami_scm;umami_b4
+AFDEK,bitter,0,1,conglb
+AFDEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+AFGRSIVN,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+AFGRSIVN,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AFP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AFQWTAWR,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+AFQWTAWR,umami,0,1,gcforest
+AG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AGA,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AGAGPTP,bitter,0,1,conglb
+AGAGPTP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+AGCD,umami,1,1,tastepepai
+AGDDAPR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AGDDAPR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+AGE,umami,1,1,gcforest
+AGFAGDDAPR,kokumi,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+AGFAGDDAPR,sweet,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+AGFAGDDAPR,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+AGFAGRRAPR,sweet,1,2,seed_sweet;tastepepai
+AGFMPLP,umami,1,1,tastepepai
+AGG,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AGKNTNGSQF,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai;tastepepmap"
+AGKNTNGSQF,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AGKNTNGSQF,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AGLELLK,umami,1,1,gcforest
+AGLQFPVGR,bitter,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+AGLQFPVGR,kokumi,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+AGLQFPVGR,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+AGN,umami,1,1,gcforest
+AGNPDIEHPE,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+AGNPDIEHPE,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+AGPSIVH,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AH,kokumi,1,1,seed_kokumi
+AH,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AHLRF,umami,1,1,gcforest
+AHSVRFY,bitter,0,1,conglb
+AHSVRFY,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+AHSY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AIA,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+AIA,umami,0,1,gcforest
+AIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AIPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AIPPKKNQDKTEIPTIN,bitter,1,2,bitterdb_conglb;conglb
+AIPPKKNQDKTEIPTINTIASGEPT,bitter,1,2,bitterdb_conglb;conglb
+AIYK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AKALKEEDL,umami,1,2,gcforest;tastepepai
+AKEKFD,umami,1,1,gcforest
+AKK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AKLTSLEEECQR,bitter,0,1,conglb
+AKLTSLEEECQR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AKLTSLEEECQR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+AKYDDIK,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+AKYDDIK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AKYSY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AL,bitter,1,8,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+AL,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+AL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+ALASLDGEFKG,kokumi,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+ALASLDGEFKG,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+ALASLDGEFKG,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+ALDELGT,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ALEPDHR,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+ALEPDHR,umami,0,3,gcforest;iumami_scm;umami_b4
+ALKAWSVAR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALNEINQFY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALNEINQFYQK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALPAEV,bitter,0,1,conglb
+ALPAEV,umami,1,3,gcforest;tastedb_b3;tastepepai
+ALPEEV,bitter,0,1,conglb
+ALPEEV,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ALPHA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALPMH,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALPMHIR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ALTSLDGEFKG,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ALVDDDEWGKE,umami,1,1,gcforest
+AM,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+AM,sweet,1,2,seed_sweet;tastepepai
+AMAPKHKEMPFPKYPVEPF,bitter,1,2,bitterdb_conglb;conglb
+AMDDDEADLLLLAM,umami,1,2,gcforest;tastepepai
+AMKLEKENAL,umami,1,2,gcforest;tastepepai
+AMKPW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AMKPWIQPK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AMLEQVAMTDK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AMPKPW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ANPGPVRDLR,bitter,0,1,conglb
+ANPGPVRDLR,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+ANPGPVRDLR,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+APA,bitter,0,1,conglb
+APA,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+APAP,umami,1,2,gcforest;tastepepai
+APDFGNR,umami,1,1,gcforest
+APFPE,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+APFPEVF,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+APFPEVF,umami,0,3,gcforest;iumami_scm;umami_b4
+APFPEVFG,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+APFPEVFG,umami,0,3,gcforest;iumami_scm;umami_b4
+APGF,umami,1,1,literature:Maehashi2008
+APHGKEMPFPKYPVEPF,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+APK,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+APK,umami,0,3,gcforest;iumami_scm;umami_b4
+APKHKEMPFPKYPVEPF,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm
+APKHKEMPFPKYPVEPF,umami,0,3,iumami_scm;umami_b1;umami_b4
+APYLR,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+APYSGY,umami,1,1,tastepepai
+AQALQAQA,bitter,0,1,conglb
+AQALQAQA,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+AQALQAQA,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+AQKDEEKME,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+AQPA,umami,1,1,gcforest
+AQPT,umami,1,1,gcforest
+AQTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AQTQSLVYPFPGPIPNSLPQNIPPLTQ,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm
+AQTQSLVYPFPGPIPNSLPQNIPPLTQ,umami,0,2,iumami_scm;umami_b4
+AR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AREALQELGEQAK,umami,1,1,tastepepai
+AREIALQELGEQAK,bitter,0,1,conglb
+AREIALQELGEQAK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+ARHPHPHLSFM,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+ASCNGVCSPFDIPPCGSPLCRCIPVGLVIGKCRNPYG,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+ASEFFR,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastedb_b3;tastepepai"
+ASEFFR,umami,1,1,tastepepai
+ASLDGEFKG,kokumi,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+ASLDGEFKG,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+ASLDGEFKG,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+ASNMSDL,bitter,0,1,conglb
+ASNMSDL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+AT,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AT,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+ATQ,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ATQ,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AV,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+AV,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+AV,umami,0,3,gcforest;iumami_scm;umami_b4
+AVDNIPVGPN,bitter,1,2,bipe;tastepepai
+AVLEEAQKVELK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+AVLEEAQKVELK,umami,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+AVNPIR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AVP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AVPYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AVPYPQR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AVVRP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+AYFYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AYFYPE,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+AYFYPEL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+AYFYPEL,umami,0,3,gcforest;iumami_scm;umami_b4
+CALTP,bitter,0,1,conglb
+CALTP,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+CALTP,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+CCNKSV,bitter,0,1,conglb
+CCNKSV,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+CE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+CF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+CGV,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+CHANTERELLES,kokumi,1,1,seed_kokumi
+CKEVVRNANE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+CLN,kokumi,1,1,seed_kokumi
+CM,bitter,0,1,conglb
+CM,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+CMENSA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+CMT,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+CN,sweet,1,2,seed_sweet;tastepepai
+CN,umami,1,3,gcforest;tastepepai;tastepepmap
+CPR,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+CPR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+CQ,umami,1,1,gcforest
+CRD,sweet,1,2,seed_sweet;tastepepai
+CRD,umami,1,3,gcforest;tastepepai;tastepepmap
+CSQ,umami,1,1,gcforest
+CWLPVY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DA,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DAE,bitter,0,1,conglb
+DAE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DAG,bitter,0,1,conglb
+DAG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DAGVIAGLNVLR,kokumi,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+DAGVIAGLNVLR,sweet,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+DAGVIAGLNVLR,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+DAL,bitter,1,1,tastepepai
+DAL,umami,1,2,gcforest;tastepepai
+DALAHK,umami,1,1,tastepepai
+DALKKK,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+DALKKK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+DALNVNRHIV,bitter,1,1,tastepepai
+DAP,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+DAP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+DAPASGN,umami,1,1,tastepepai
+DAPYDYK,bitter,0,1,conglb
+DAPYDYK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DAT,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+DAT,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+DATE,umami,1,1,gcforest
+DAWP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DAYPSGAW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DCG,bitter,0,1,conglb
+DCG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DCIY,umami,1,1,tastepepai
+DD,bitter,0,1,conglb
+DD,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DDCPDK,umami,1,1,gcforest
+DDD,bitter,0,1,conglb
+DDD,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DDDD,bitter,0,1,conglb
+DDDD,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+DDE,bitter,0,1,conglb
+DDE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DDF,umami,1,1,tastepepai
+DDL,umami,1,1,gcforest
+DDLDR,umami,1,2,gcforest;tastepepai
+DDNK,umami,1,2,gcforest;tastepepai
+DDPKLVH,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+DDWWR,umami,1,1,gcforest
+DE,bitter,0,1,conglb
+DE,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;literature:Yamaguchi1998;tastedb_b3;tastepepai;umami_b4"
+DEAVARGATF,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+DEAVARGATF,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+DED,bitter,0,1,conglb
+DED,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+DEDEQPRPIP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DEDEQPRPIP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DEDFKREP,umami,1,3,gcforest;tastedb_b3;tastepepai
+DEE,bitter,0,1,conglb
+DEE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DEED,umami,1,1,literature:Yamaguchi1998
+DEELNKLL,bitter,1,1,tastepepai
+DEELNKLL,umami,1,2,gcforest;tastepepai
+DEESLA,bitter,1,2,tastepepai;tastepepmap
+DEESLA,sweet,1,2,seed_sweet;tastepepai
+DEEYPDL,umami,1,1,gcforest
+DEEYPDLS,bitter,1,1,tastepepai
+DEEYPDLS,umami,1,1,gcforest
+DEGDLDF,umami,1,1,gcforest
+DEGEQPRPFP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DEGEQPRPFP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DEK,bitter,0,1,conglb
+DEK,umami,1,2,gcforest;tastepepai
+DEL,bitter,0,1,conglb
+DEL,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+DELDFE,kokumi,1,1,seed_kokumi
+DELDFE,umami,1,1,literature:Nishimura2016
+DERF,sweet,1,2,seed_sweet;tastepepai
+DERF,umami,1,3,gcforest;tastepepai;tastepepmap
+DES,bitter,0,1,conglb
+DES,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DETL,umami,1,1,gcforest
+DF,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+DFE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DFE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DFKREP,bitter,0,1,conglb
+DFKREP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DFKREP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DFNALPFK,umami,1,1,gcforest
+DFVAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DG,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+DGC,sweet,1,2,seed_sweet;tastepepai
+DGC,umami,1,3,gcforest;tastepepai;tastepepmap
+DGEKVDFDD,umami,1,1,gcforest
+DGF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DGFASD,umami,1,2,gcforest;tastepepai
+DGFP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DGG,bitter,0,1,conglb
+DGG,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+DGGRYY,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+DGGRYY,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DGPL,bitter,1,1,bipe
+DGPL,umami,1,1,gcforest
+DGRGHL,umami,1,1,gcforest
+DGSDE,umami,1,1,literature:Yamaguchi1998
+DGV,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DIKQM,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+DK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DKIHPF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DKIYPSFQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DL,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DL,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+DLAGRDLTDYLMKIL,umami,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest"
+DLL,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+DLL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+DLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DLRAD,umami,1,2,gcforest;tastepepai
+DLSESV,umami,1,1,gcforest
+DLTK,umami,1,2,gcforest;tastepepai
+DM,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+DMC,umami,1,1,gcforest
+DMIPAQK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+DMP,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+DN,umami,1,1,gcforest
+DNPNW,umami,1,1,gcforest
+DNW,umami,1,1,tastepepai
+DP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DP,umami,1,1,gcforest
+DPDGW,umami,1,1,gcforest
+DPIIQDRHGG,umami,1,1,gcforest
+DPLRGGYY,kokumi,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+DPLRGGYY,umami,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastedb_b3;tastepepai
+DPLRYM,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DPNDPDMKY,umami,1,2,gcforest;tastepepai
+DPNHFGPADLPDKY,umami,1,1,gcforest
+DPPFIV,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+DPPFIV,umami,0,1,gcforest
+DPQ,bitter,0,1,conglb
+DPQ,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+DPRVI,umami,1,1,gcforest
+DQAIPNKPEE,bitter,1,1,bipe
+DQEDDLDESLIGVK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+DQEDDLDESLIGVK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+DQEDLDESLIGVK,umami,1,2,gcforest;tastepepai
+DQLEKQVK,umami,1,2,gcforest;tastepepai
+DQR,bitter,0,1,conglb
+DQR,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+DR,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+DR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+DREKFDE,bitter,0,1,conglb
+DREKFDE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+DREKFDE,umami,1,3,gcforest;tastedb_b3;tastepepai
+DS,kokumi,1,1,seed_kokumi
+DSAV,kokumi,1,1,seed_kokumi
+DSQ,umami,1,1,gcforest
+DSTDEKFLR,umami,1,2,gcforest;tastepepai
+DTNPQR,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+DTYNPR,sweet,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);seed_sweet;tastepepai
+DTYNPR,umami,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai;tastepepmap
+DV,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+DV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+DVELSK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DVILPVPAF,umami,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+DVL,bitter,1,1,tastepepai
+DVL,umami,1,2,gcforest;tastepepai
+DVNNPANQLD,bitter,0,1,conglb
+DVNNPANQLD,umami,1,3,gcforest;tastedb_b3;tastepepai
+DWDPHGL,sweet,1,2,seed_sweet;tastepepai
+DWDPHGL,umami,1,3,gcforest;tastepepai;tastepepmap
+DWTDDVEAR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+DY,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+DY,umami,0,3,gcforest;iumami_scm;umami_b4
+DYGLYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EA,sweet,1,1,seed_sweet
+EA,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+EAF,sweet,1,2,seed_sweet;tastepepai
+EAF,umami,1,3,gcforest;tastepepai;tastepepmap
+EAGIQ,bitter,0,1,conglb
+EAGIQ,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+EAGIQ,umami,1,8,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b1;umami_b4"
+EAI,kokumi,1,1,seed_kokumi
+EAK,kokumi,1,1,seed_kokumi
+EALEATAQ,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+EAPGTYHH,umami,1,1,gcforest
+EATLWDMEEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EAVEKPQS,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EC,kokumi,1,1,seed_kokumi
+ECG,kokumi,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+ECG,umami,1,1,gcforest
+ECH,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ECH,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+ED,bitter,0,1,conglb
+ED,sweet,1,1,seed_sweet
+ED,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;literature:Yamaguchi1998;tastedb_b3;tastepepai;umami_b4"
+EDAP,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+EDAP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+EDCS,umami,1,1,gcforest
+EDD,bitter,0,1,conglb
+EDD,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EDDEE,umami,1,1,literature:Yamaguchi1998
+EDE,bitter,0,1,conglb
+EDE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EDEDE,umami,1,1,gcforest
+EDEGEQPRPF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EDEIFPR,umami,1,1,gcforest
+EDF,bitter,0,1,conglb
+EDF,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EDG,bitter,0,1,conglb
+EDG,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+EDQK,bitter,0,1,conglb
+EDQK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EDV,bitter,0,1,conglb
+EDV,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EDVHTK,kokumi,1,1,seed_kokumi
+EE,kokumi,1,1,seed_kokumi
+EE,sweet,1,1,seed_sweet
+EE,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;literature:Yamaguchi1998;tastedb_b3;tastepepai;umami_b4"
+EEAEGT,umami,1,2,gcforest;tastepepai
+EED,bitter,0,1,conglb
+EED,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+EEDE,umami,1,1,literature:Yamaguchi1998
+EEDGK,bitter,0,1,conglb
+EEDGK,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+EEDGK,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+EEE,bitter,0,1,conglb
+EEE,kokumi,1,1,seed_kokumi
+EEE,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;literature:Yamaguchi1998;tastedb_b3;tastepepai;umami_b4"
+EEEE,kokumi,1,1,seed_kokumi
+EEEE,umami,1,1,literature:Yamaguchi1998
+EEEEEF,kokumi,1,1,seed_kokumi
+EEEEF,kokumi,1,1,seed_kokumi
+EEEF,kokumi,1,1,seed_kokumi
+EEEQ,bitter,0,1,conglb
+EEEQ,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+EEEVVEEVE,umami,1,1,gcforest
+EEEY,kokumi,1,1,seed_kokumi
+EEF,kokumi,1,1,seed_kokumi
+EEFLK,umami,1,2,gcforest;tastepepai
+EEGEEK,kokumi,1,1,seed_kokumi
+EEGEEK,umami,1,1,literature:Winkel2008
+EEGSE,kokumi,1,1,seed_kokumi
+EEGSE,umami,1,1,literature:Kuroda2012
+EEGSEK,kokumi,1,1,seed_kokumi
+EEGSK,kokumi,1,1,seed_kokumi
+EEHPVLLTEA,bitter,1,1,bipe
+EEI,bitter,1,1,tastepepai
+EEI,umami,1,2,gcforest;tastepepai
+EEIVF,kokumi,1,1,seed_kokumi
+EEK,bitter,0,1,conglb
+EEK,kokumi,1,1,seed_kokumi
+EEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EEL,bitter,0,1,conglb
+EEL,kokumi,1,1,seed_kokumi
+EEL,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EELK,kokumi,1,1,seed_kokumi
+EELNVPG,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+EEMK,kokumi,1,1,seed_kokumi
+EEN,umami,0,3,gcforest;iumami_scm;umami_b4
+EERAESGES,umami,1,1,gcforest
+EESLA,bitter,0,1,conglb
+EESLA,umami,1,3,gcforest;tastedb_b3;tastepepai
+EEVK,kokumi,1,1,seed_kokumi
+EEY,kokumi,1,1,seed_kokumi
+EF,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+EF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+EFEGGSIEH,bitter,0,1,conglb
+EFEGGSIEH,umami,1,3,gcforest;tastedb_b3;tastepepai
+EFKDHF,umami,1,2,gcforest;tastepepai
+EFKEYN,bitter,0,1,conglb
+EFKEYN,umami,1,3,gcforest;tastedb_b3;tastepepai
+EFL,kokumi,1,1,seed_kokumi
+EFLKEQF,umami,1,2,gcforest;tastepepai
+EFSLT,kokumi,1,1,seed_kokumi
+EG,kokumi,1,1,seed_kokumi
+EG,sweet,1,2,seed_sweet;tastepepai
+EG,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+EGA,umami,1,2,gcforest;tastepepai
+EGELPR,umami,1,1,gcforest
+EGF,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+EGF,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+EGG,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+EGG,umami,0,3,gcforest;iumami_scm;umami_b4
+EGNPAHQK,umami,1,1,gcforest
+EGS,bitter,0,1,conglb
+EGS,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EGSEAPDGSSR,bitter,0,1,conglb
+EGSEAPDGSSR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+EGSTIGLSK,bitter,0,1,conglb
+EGSTIGLSK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EGTAG,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EHAMLN,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+EHAMLN,umami,1,3,gcforest;tastedb_b3;tastepepai
+EHGE,umami,1,2,gcforest;tastepepai
+EHGK,umami,1,2,gcforest;tastepepai
+EI,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+EI,umami,0,3,gcforest;iumami_scm;umami_b4
+EIEELR,bitter,1,1,bipe
+EIG,kokumi,1,1,seed_kokumi
+EIK,kokumi,1,1,seed_kokumi
+EIKKAALDANEK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EIM,kokumi,1,1,seed_kokumi
+EINEL,bitter,0,1,conglb
+EINEL,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+EIVPN,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+EIVPNSVEQK,bitter,1,1,tastepepai
+EK,bitter,0,1,conglb
+EK,kokumi,1,1,seed_kokumi
+EK,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EKDERF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EKNRLNFLK,sweet,1,2,seed_sweet;tastepepai
+EKNRLNFLK,umami,1,3,gcforest;tastepepai;tastepepmap
+EL,kokumi,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+EL,sweet,1,2,seed_sweet;tastepepai
+EL,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+ELCLC,kokumi,1,1,seed_kokumi
+ELEEL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+ELL,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+ELL,kokumi,1,1,seed_kokumi
+ELL,umami,0,3,gcforest;iumami_scm;umami_b4
+ELLKLH,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ELSK,kokumi,1,1,seed_kokumi
+ELY,umami,1,2,gcforest;tastepepai
+EMGPE,umami,1,1,literature:Seki2007
+EMH,bitter,0,1,conglb
+EMH,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EMPFPK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EMPFPKYPVEPF,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+EN,bitter,0,1,conglb
+EN,kokumi,1,1,seed_kokumi
+EN,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ENE,bitter,0,1,conglb
+ENE,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+ENG,umami,1,1,gcforest
+ENGLPVHLDQSIFRR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ENGLPVHLDQSIFRRP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ENINEL,bitter,0,1,conglb
+ENINEL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ENL,kokumi,1,1,seed_kokumi
+ENLHLPLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EP,bitter,0,1,conglb
+EP,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EPA,kokumi,1,1,seed_kokumi
+EPAD,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+EPAD,umami,0,2,iumami_scm;umami_b4
+EPE,bitter,0,1,conglb
+EPE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+EPEPEPEPE,umami,1,1,gcforest
+EPIPYGFLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+EPL,bitter,1,1,tastepepai
+EPL,umami,1,2,gcforest;tastepepai
+EPLCNQ,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EPS,kokumi,1,1,seed_kokumi
+EPVLGPVRGPFP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+EPVLGPVRGPFPIIV,bitter,1,2,bitterdb_conglb;conglb
+EPVTLT,umami,1,2,gcforest;tastepepai
+EQ,umami,1,1,gcforest
+EQDNDGNNIFSGFKR,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+EQE,bitter,0,1,conglb
+EQE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EQEEK,bitter,0,1,conglb
+EQEEK,umami,1,3,gcforest;tastedb_b3;tastepepai
+EQEEL,bitter,0,1,conglb
+EQEEL,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+EQEFDPV,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+EQFPGAND,umami,1,1,gcforest
+EQGGEQG,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+EQGGEQG,umami,0,3,gcforest;iumami_scm;umami_b4
+EQLEATVQKLDESR,bitter,0,1,conglb
+EQLEATVQKLDESR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+EQPQQNE,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+EQPQQNE,umami,0,3,gcforest;iumami_scm;umami_b4
+EQQQQ,bitter,0,1,conglb
+EQQQQ,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EQRQQEGVIVEL,umami,1,1,gcforest
+ER,kokumi,1,1,seed_kokumi
+ERGLACMC,kokumi,1,1,seed_kokumi
+ERKIKVYL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ERRY,umami,1,2,gcforest;tastepepai
+ERYLGYLEQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+ES,bitter,0,1,conglb
+ES,kokumi,1,1,seed_kokumi
+ES,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ESCAPQL,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ESE,kokumi,1,1,seed_kokumi
+ESE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ESHQQTLDD,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ESHQQTLDD,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+ESKIL,umami,1,1,gcforest
+ESLA,bitter,0,1,conglb
+ESLA,umami,1,3,gcforest;tastedb_b3;tastepepai
+ESLPALP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+ESPERPFL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+ESTER,kokumi,1,1,seed_kokumi
+ESV,bitter,0,1,conglb
+ESV,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+ESY,kokumi,1,1,seed_kokumi
+ET,bitter,0,1,conglb
+ET,kokumi,1,1,seed_kokumi
+ET,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+ETG,kokumi,1,1,seed_kokumi
+ETL,kokumi,1,1,seed_kokumi
+EV,kokumi,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+EV,sweet,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+EV,umami,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b1;umami_b4"
+EVAEALDAPKTT,bitter,1,1,tastepepai
+EVAEALDAPKTT,sweet,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+EVAEALDAPKTT,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+EVC,kokumi,1,1,seed_kokumi
+EVC,umami,1,1,tastepepai
+EVD,kokumi,1,1,seed_kokumi
+EVDELRSYSSLMK,umami,0,1,gcforest
+EVDRLLKN,bitter,1,1,bipe
+EVE,kokumi,1,1,seed_kokumi
+EVF,kokumi,1,1,seed_kokumi
+EVG,kokumi,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+EVGGK,kokumi,1,1,seed_kokumi
+EVGH,kokumi,1,1,seed_kokumi
+EVGYGY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+EVH,kokumi,1,1,seed_kokumi
+EVK,kokumi,1,1,seed_kokumi
+EVL,kokumi,1,1,seed_kokumi
+EVLN,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+EVLN,umami,0,3,gcforest;iumami_scm;umami_b4
+EVM,kokumi,1,1,seed_kokumi
+EVN,kokumi,1,1,seed_kokumi
+EVNYDFGGK,bitter,1,1,tastepepai
+EVNYDFGGK,umami,1,2,gcforest;tastepepai
+EVP,kokumi,1,1,seed_kokumi
+EVQ,kokumi,1,1,seed_kokumi
+EVR,kokumi,1,1,seed_kokumi
+EVS,kokumi,1,1,seed_kokumi
+EVT,kokumi,1,1,seed_kokumi
+EVV,kokumi,1,1,seed_kokumi
+EW,bitter,1,2,bipe;tastepepai
+EWVPVTK,sweet,1,2,seed_sweet;tastepepai
+EWVPVTK,umami,1,3,gcforest;tastepepai;tastepepmap
+EY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+EY,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+EYPPLGR,umami,1,2,gcforest;tastepepai
+EYPPLGRFA,umami,1,2,gcforest;tastepepai
+FADNVFAL,bitter,0,1,conglb
+FADNVFAL,umami,1,3,gcforest;tastedb_b3;tastepepai
+FAGDDAPR,bitter,0,1,conglb
+FAGDDAPR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+FAGDDAPR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+FAGDDAPRAVFPS,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FALPQY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FALPQYLK,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FALPQYLK,umami,0,3,gcforest;iumami_scm;umami_b4
+FALPQYLKT,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+FAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FAPEF,bitter,1,1,tastepepai
+FAQTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FCF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FDDGWESR,umami,1,1,gcforest
+FDDLP,umami,1,1,gcforest
+FDELLEK,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+FDELLEK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FDGK,umami,1,1,gcforest
+FDSL,umami,1,1,gcforest
+FE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+FE,umami,1,1,gcforest
+FEE,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+FEGGSIE,sweet,1,2,seed_sweet;tastepepai
+FF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FF,umami,0,3,gcforest;iumami_scm;umami_b4
+FFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FFFF,bitter,1,1,literature:Matoba1972
+FFFFF,bitter,1,1,literature:Matoba1972
+FFG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFG,umami,0,3,gcforest;iumami_scm;umami_b4
+FFGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFGG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FFGRCVSP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FFL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FFPE,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFPE,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FFPG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFPG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FFPGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFPGG,umami,0,3,gcforest;iumami_scm;umami_b4
+FFPP,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFPP,umami,0,3,gcforest;iumami_scm;umami_b4
+FFPR,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFPR,umami,0,3,gcforest;iumami_scm;umami_b4
+FFRPFFRPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FFRPFFRPFF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FFRPFFRPFFRPFF,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+FFRPFFRPFFRPFF,umami,0,1,gcforest
+FFSDKIAK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+FFVAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FFVAPFPEVF,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+FFVAPFPEVFGK,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FFVAPFPEVFGK,umami,0,3,gcforest;iumami_scm;umami_b4
+FFVAPFPFEVFGK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FG,umami,0,3,gcforest;iumami_scm;umami_b4
+FGASTRGA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FGDGAP,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+FGEKL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FGF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FGF,umami,0,3,gcforest;iumami_scm;umami_b4
+FGFG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FGFG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FGG,umami,0,3,gcforest;iumami_scm;umami_b4
+FGGF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FGGF,umami,0,3,gcforest;iumami_scm;umami_b4
+FGK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FGRCVSP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FHHGD,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+FHSGIQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FI,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FI,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FIV,umami,0,3,gcforest;iumami_scm;umami_b4
+FKGRYYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FKKFP,umami,1,1,gcforest
+FL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FL,umami,0,3,gcforest;iumami_scm;umami_b4
+FLDR,bitter,1,2,bipe;tastepepai
+FLDR,umami,1,2,gcforest;tastepepai
+FLL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FLL,umami,0,2,iumami_scm;umami_b4
+FLLVPL,bitter,1,1,literature:Ney1971
+FLNQDEEAR,bitter,1,1,tastepepai
+FLNQDEEAR,umami,1,2,gcforest;tastepepai
+FLRMD,kokumi,1,1,seed_kokumi
+FMSALF,umami,1,1,gcforest
+FNEIIKETST,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+FNEIIKETST,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+FNKEE,umami,1,2,gcforest;tastepepai
+FNQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FP,umami,0,3,gcforest;iumami_scm;umami_b4
+FPEE,umami,1,2,gcforest;tastepepai
+FPEVFGK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FPF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FPF,umami,0,3,gcforest;iumami_scm;umami_b4
+FPFEVFGK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FPK,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FPK,umami,0,3,gcforest;iumami_scm;umami_b4
+FPP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FPP,umami,0,3,gcforest;iumami_scm;umami_b4
+FPPFIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FPPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+FPQYLQY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FQ,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+FQ,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+FQEY,umami,1,1,gcforest
+FQKPKR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FQKVVA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FQKVVA,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+FQKVVA,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+FQKVVAG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FQKVVAK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FQLSAER,umami,1,1,gcforest
+FQP,umami,0,1,gcforest
+FQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FRAEHPL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FRDEH,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+FRDEHQ,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+FREGDI,umami,0,1,gcforest
+FREGDL,umami,1,1,gcforest
+FSGLDGAK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FSGLDGSK,bitter,1,1,tastepepai
+FSGLDGSK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FSYGDVGPR,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+FT,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+FTERVQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FTKK,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+FV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+FV,umami,0,3,gcforest;iumami_scm;umami_b4
+FVAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FVGLQER,bitter,0,1,conglb
+FVGLQER,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+FVPISGW,umami,1,1,gcforest
+FVT,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+FW,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FW,umami,0,3,gcforest;iumami_scm;umami_b4
+FWN,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+FY,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+FY,umami,0,3,gcforest;iumami_scm;umami_b4
+FYPE,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FYPE,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FYPELF,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FYPELF,umami,0,3,gcforest;iumami_scm;umami_b4
+FYPELFR,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+FYPELFR,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+FYQQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GAA,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GAAELPCSADWW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GAG,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GAL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+GAL,umami,0,1,gcforest
+GALEQILQ,sweet,1,2,seed_sweet;tastepepai
+GALEQILQ,umami,1,3,gcforest;tastepepai;tastepepmap
+GALEQILQDFE,umami,1,1,gcforest
+GANQLDPR,umami,1,2,gcforest;tastepepai
+GARLIC,kokumi,1,1,seed_kokumi
+GATGRDGAR,sweet,1,2,seed_sweet;tastepepai
+GC,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GCG,bitter,0,1,conglb
+GCG,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+GD,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GD,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+GDAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GDG,bitter,0,1,conglb
+GDG,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+GE,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+GEG,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+GEI,bitter,1,1,tastepepai
+GEI,umami,1,2,gcforest;tastepepai
+GENEEEDSGAIVTVK,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+GENEEEDSGAIVTVK,umami,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest"
+GEP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GESMTDGF,sweet,1,2,seed_sweet;tastepepai
+GESMTDGF,umami,1,3,gcforest;tastepepai;tastepepmap
+GETGEAGER,sweet,1,2,seed_sweet;tastepepai
+GETGEAGER,umami,1,3,gcforest;tastepepai;tastepepmap
+GETGEAGERG,umami,1,2,gcforest;tastepepai
+GEVDDSIQE,umami,1,1,gcforest
+GEVED,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GF,umami,0,3,gcforest;iumami_scm;umami_b4
+GFAE,umami,1,1,gcforest
+GFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GFF,umami,0,3,gcforest;iumami_scm;umami_b4
+GFG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GFG,umami,0,3,gcforest;iumami_scm;umami_b4
+GFGDSCTPGKNER,bitter,0,1,conglb
+GFGDSCTPGKNER,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GFLGPQ,bitter,0,1,conglb
+GFLGPQ,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GFP,bitter,0,1,conglb
+GFP,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GFP,umami,1,3,gcforest;tastedb_b3;tastepepai
+GFSFTTTAER,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+GFSFTTTAER,umami,1,4,gcforest;tastedb_b3;tastepepai;tastepepmap
+GFSSEFLA,sweet,1,2,seed_sweet;tastepepai
+GG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GGA,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GGE,umami,1,1,tastepepai
+GGF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGF,umami,0,3,gcforest;iumami_scm;umami_b4
+GGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+GGFFGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGFFGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GGGE,bitter,0,1,conglb
+GGGE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GGGGL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGGGL,umami,0,3,gcforest;iumami_scm;umami_b4
+GGGL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGGL,umami,0,3,gcforest;iumami_scm;umami_b4
+GGGLG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGGLG,umami,0,3,gcforest;iumami_scm;umami_b4
+GGKATIIHAQ,umami,1,1,gcforest
+GGKLVVDGHAIT,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GGL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGL,umami,0,3,gcforest;iumami_scm;umami_b4
+GGLG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGLG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GGLGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGLGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GGLRIINPEG,bitter,1,1,tastepepai
+GGLRIINPEGQQQ,bitter,1,1,tastepepai
+GGLSIITPPERQA,bitter,1,1,tastepepai
+GGNP,bitter,0,1,conglb
+GGNP,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+GGP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGP,umami,0,3,gcforest;iumami_scm;umami_b4
+GGPG,bitter,0,1,conglb
+GGPG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GGRGPPFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGRGPPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+GGRGPPFIVGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGRGPPFIVGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GGRPFF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+GGRPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+GGRPFFGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGRPFFGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GGV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGV,umami,0,3,gcforest;iumami_scm;umami_b4
+GGVVV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GGVVV,umami,0,3,gcforest;iumami_scm;umami_b4
+GGY,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+GH,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GHDGPFG,umami,1,1,gcforest
+GHENQR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GHF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GHGD,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GHGD,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GHKIATFQER,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GI,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GI,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GID,bitter,1,1,tastepepai
+GID,umami,1,2,gcforest;tastepepai
+GIPAWGY,bitter,1,1,tastepepai
+GIPAWGY,umami,0,1,gcforest
+GIQKELQF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GIQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GKEKVNELSK,sweet,1,2,seed_sweet;tastepepai
+GKEKVNELSK,umami,1,3,gcforest;tastepepai;tastepepmap
+GKHQQEEENEGG,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+GKHQQEEENEGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GKKIATYQER,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GKKVLQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GKP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GKRID,kokumi,1,1,seed_kokumi
+GKVQPEDNKGVF,umami,1,1,gcforest
+GL,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+GL,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GL,umami,0,3,gcforest;iumami_scm;umami_b4
+GLDIQK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GLE,bitter,0,1,conglb
+GLE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GLG,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+GLG,umami,0,3,gcforest;iumami_scm;umami_b4
+GLGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GLGG,umami,0,3,gcforest;iumami_scm;umami_b4
+GLGGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GLGGG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GLL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GLL,umami,0,3,gcforest;iumami_scm;umami_b4
+GLLPDGTPR,bitter,0,1,conglb
+GLLPDGTPR,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+GLLPDGTPR,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+GLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GLPD,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GLPD,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GLY,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+GLY,umami,0,3,gcforest;iumami_scm;umami_b4
+GM,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GMIYPG,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+GMIYPG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GNPDIEHP,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+GNPDIEHP,umami,0,3,gcforest;iumami_scm;umami_b4
+GP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GP,umami,0,3,gcforest;iumami_scm;umami_b4
+GPA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GPAGAPGAA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GPAGPAGPR,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+GPAGPAGPR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+GPDPER,bitter,0,1,conglb
+GPDPER,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+GPDPLRYM,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+GPFP,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+GPFPI,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+GPFPII,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;literature:Ishibashi1988;tastepepai
+GPFPII,umami,0,3,gcforest;iumami_scm;umami_b4
+GPFPIIV,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+GPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+GPFPILN,umami,1,1,gcforest
+GPFPILV,umami,1,1,gcforest
+GPFPVI,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+GPFPVI,umami,0,3,gcforest;iumami_scm;umami_b4
+GPG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GPG,umami,0,3,gcforest;iumami_scm;umami_b4
+GPL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GPPF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GPPF,umami,0,3,gcforest;iumami_scm;umami_b4
+GPPFIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GPPFIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GPSGKLW,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+GPSGKLW,umami,0,1,gcforest
+GPTAANRM,bitter,1,1,bipe
+GPV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GPVGYGYE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GPVGYGYEY,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+GPVRGPFP,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;conglb;tastepepai"
+GPVRGPFP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+GPVRGPFP,umami,0,1,gcforest
+GPVRGPFPIIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+GPVRGPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+GQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GQEDYDRLRPL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+GQIEEL,bitter,1,1,bipe
+GR,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GR,umami,0,3,gcforest;iumami_scm;umami_b4
+GRP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GRP,umami,0,3,gcforest;iumami_scm;umami_b4
+GRVMP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GRVSNCAA,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+GRVSNCAA,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+GS,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GSAQA,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GSAQA,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+GSAQEVD,bitter,1,1,bipe
+GSNRFET,bitter,1,1,bipe
+GSNRFET,umami,1,1,gcforest
+GSQPAEGAK,sweet,1,2,seed_sweet;tastepepai
+GSSHEVD,bitter,1,1,bipe
+GT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GTW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GV,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GV,umami,0,3,gcforest;iumami_scm;umami_b4
+GVHGV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GVV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GVV,umami,0,3,gcforest;iumami_scm;umami_b4
+GVW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GVYPHK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GW,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GW,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+GWAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GY,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GY,umami,0,3,gcforest;iumami_scm;umami_b4
+GYALPHA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GYG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GYG,umami,0,3,gcforest;iumami_scm;umami_b4
+GYK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+GYSFLLAER,sweet,1,2,seed_sweet;tastepepai
+GYSFTTTAER,bitter,0,1,conglb
+GYSFTTTAER,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+GYSFTTTAER,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+GYY,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+GYY,umami,0,3,gcforest;iumami_scm;umami_b4
+HANR,umami,1,1,gcforest
+HCHTN,bitter,0,1,conglb
+HCHTN,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+HD,umami,1,1,gcforest
+HE,umami,1,1,gcforest
+HEAL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+HEEDKEGE,umami,1,1,gcforest
+HEGEQGQEG,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+HEGEQGQEG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+HEKLSEESEE,bitter,1,1,bipe
+HERRING,kokumi,1,1,seed_kokumi
+HEWQH,umami,1,1,gcforest
+HFR,bitter,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+HFR,kokumi,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+HFR,umami,0,1,gcforest
+HG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HGEDKEGE,bitter,0,1,conglb
+HGEDKEGE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+HGLF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HHL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HHYE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+HIR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HIRL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HLEEEIK,umami,1,2,gcforest;tastepepai
+HLFCHNK,umami,1,1,gcforest
+HLL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HLPLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HLPLPLLQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+HLPLPLLQS,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+HLQLAIR,bitter,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+HLQLAIR,kokumi,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+HLQLAIR,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+HLYHPVPIEE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+HNESQN,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+HP,kokumi,1,1,seed_kokumi
+HPFAQTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HQAAGW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HS,bitter,0,1,conglb
+HS,umami,1,3,gcforest;tastedb_b3;tastepepai
+HSGIQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HSIISDLQ,umami,1,1,gcforest
+HSISDLQ,umami,1,2,gcforest;tastepepai
+HSSIQSQPQAFT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HV,bitter,0,1,conglb
+HV,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+HVKELE,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+HVKELE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+HVRRK,umami,1,1,gcforest
+HY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+HYKGSSF,bitter,1,1,bipe
+IA,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+IA,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+IAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IAIPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IAK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IAKYIPI,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+ID,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IDEQHPR,umami,1,1,gcforest
+IDM,kokumi,1,1,seed_kokumi
+IDVDGKPQIQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+IE,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai;tastepepmap"
+IE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+IE,sweet,1,2,seed_sweet;tastepepai
+IEE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+IF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IF,umami,0,3,gcforest;iumami_scm;umami_b4
+IFG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IFTS,kokumi,1,1,seed_kokumi
+IG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IG,umami,0,3,gcforest;iumami_scm;umami_b4
+IGAEVYHNLK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+IGDM,umami,1,1,tastepepai
+IGPDVVIGPN,bitter,1,1,tastepepai
+IGPGLGR,bitter,0,1,conglb
+IGPGLGR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+IGTLAGA,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+IGTLAGA,umami,0,3,gcforest;iumami_scm;umami_b4
+IH,umami,1,1,tastepepai
+IHNSLPQN,kokumi,1,1,seed_kokumi
+IHPFAQTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+II,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+II,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+IIVDAYGGA,bitter,1,1,tastepepai
+IIVDAYGGA,umami,0,1,gcforest
+IIVFGRQLL,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+IIVFGRQLL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+IK,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IK,umami,0,3,gcforest;iumami_scm;umami_b4
+IKDPHVD,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+IKDPHVD,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+IKP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IKPLNY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IKQD,umami,1,1,gcforest
+IKW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IL,umami,0,3,gcforest;iumami_scm;umami_b4
+ILP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IMEALAGAGIDPRR,bitter,0,1,conglb
+IMEALAGAGIDPRR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+IN,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IN,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+INEL,bitter,0,1,conglb
+INEL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+INH,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+INH,umami,0,1,gcforest
+INKPGL,bitter,0,1,conglb
+INKPGL,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+INTIASGEPT,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+IP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IP,umami,0,3,gcforest;iumami_scm;umami_b4
+IPA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IPAVF,bitter,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;conglb;tastedb_b3;tastepepai"
+IPAVF,umami,0,1,gcforest
+IPH,umami,1,1,tastepepai
+IPIPATKT,bitter,0,1,conglb
+IPIPATKT,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+IPIPATKT,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+IPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IPPL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+IPPLTQTPVVVPP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+IPQEVLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IPY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IQ,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IQ,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+IQ,umami,0,3,gcforest;iumami_scm;umami_b4
+IQEL,bitter,0,1,conglb
+IQEL,umami,1,3,gcforest;tastedb_b3;tastepepai
+IQKEDVPS,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+IQKEDVPSERY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+IQKELQF,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+IQKELQF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+IQQDDCK,bitter,0,1,conglb
+IQQDDCK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+IQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IQSQPQAFP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IRA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IRAQQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IRP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IRPVQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IS,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IS,umami,0,3,gcforest;iumami_scm;umami_b4
+ISIEDVEESRNK,umami,1,2,gcforest;tastepepai
+ISKEK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+ISKEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+ISPPVVAY,bitter,1,1,tastepepai
+ISPPVVAY,umami,0,1,gcforest
+IT,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IT,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+IT,umami,0,3,gcforest;iumami_scm;umami_b4
+ITT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+ITTDTPEL,umami,1,1,gcforest
+ITTNP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IV,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IV,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+IV,umami,0,3,gcforest;iumami_scm;umami_b4
+IVD,bitter,1,1,tastepepai
+IVD,umami,1,2,gcforest;tastepepai
+IVGRPRHQG,umami,0,1,gcforest
+IVGRRRHQG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IVLL,bitter,1,1,literature:Matoba1972
+IVPN,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+IVR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IVY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IW,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+IW,umami,0,3,gcforest;iumami_scm;umami_b4
+IWH,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IWHHT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYLL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYPR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYPRY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+IYPSFQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KALSEEL,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KALSEEL,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+KALSEELDN,sweet,1,2,seed_sweet;tastepepai
+KALSEELDN,umami,1,3,gcforest;tastepepai;tastepepmap
+KAPSTM,bitter,0,1,conglb
+KAPSTM,umami,1,3,gcforest;tastedb_b3;tastepepai
+KAVPYPPQ,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+KAVPYPPQ,umami,0,3,gcforest;iumami_scm;umami_b4
+KAVPYPQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+KCC,kokumi,1,1,seed_kokumi
+KCGQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+KDERF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KDFPEAHSQAT,sweet,1,2,seed_sweet;tastepepai
+KDGGGGK,bitter,0,1,conglb
+KDGGGGK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KDGGGGK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+KDLFDPVIQD,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+KDLFDPVIQD,umami,1,2,gcforest;tastepepai
+KDQP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+KEDVPSERY,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+KEDVPSERY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+KEDVPSERY,umami,0,1,gcforest
+KEE,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+KEMQKN,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+KENINELSK,umami,1,1,gcforest
+KEPNRQWTPR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KEPNRQWTPR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+KETLEQEKSG,umami,1,2,gcforest;tastepepai
+KF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai;tastepepmap"
+KF,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KF,umami,0,3,gcforest;iumami_scm;umami_b4
+KFHSGIQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KFY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KFYG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KG,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+KGD,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KGDE,umami,1,1,literature:Seki2007
+KGDEE,bitter,0,1,conglb
+KGDEE,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KGDEE,umami,1,4,gcforest;tastedb_b3;tastepepai;tastepepmap
+KGDEESLA,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+KGDEESLA,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+KGELADEE,sweet,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+KGELADEE,umami,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+KGGGGP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+KGNEESLA,bitter,0,1,conglb
+KGNEESLA,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+KGRYER,bitter,0,1,conglb
+KGRYER,kokumi,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+KGRYER,sweet,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+KGRYER,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+KGSLADEE,bitter,0,1,conglb
+KGSLADEE,sweet,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);seed_sweet;tastepepai
+KGSLADEE,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+KGSLAEEE,umami,1,1,gcforest
+KIHPFAQTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KIYPSFQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KKIATYQER,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KKMFETES,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+KL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KLHENIAR,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+KLHENIAR,umami,0,2,iumami_scm;umami_b4
+KLNDAQAPK,umami,1,2,gcforest;tastepepai
+KP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+KP,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+KPF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+KPF,umami,0,3,gcforest;iumami_scm;umami_b4
+KPK,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+KPK,umami,0,3,gcforest;iumami_scm;umami_b4
+KPPFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+KPPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+KPWIQPK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+KR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KSAEN,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+KSAEN,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+KSIDDVEE,umami,1,1,gcforest
+KSLEEA,umami,1,2,gcforest;tastepepai
+KSQAKEVK,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+KSQAKEVK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KSQAKEVK,umami,1,2,tastepepai;tastepepmap
+KTDLNFENL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+KTGLSPDQF,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KTGLSPDQF,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+KVDVDSLK,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+KVDVDSLK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+KVDVDSLK,umami,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+KVHSSIQSQPQAFT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVLAGM,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVLPVP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVLPVPQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVLPVPQKAVPYPQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+KVREGT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVREGTTY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KVVITAPSS,umami,1,2,gcforest;tastepepai
+KW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+KYY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LA,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LA,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LAA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LADW,umami,1,2,gcforest;tastepepai
+LAGE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LAGE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LAGNQEEE,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+LAGNQEEE,umami,0,3,gcforest;iumami_scm;umami_b4
+LAHKAL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LAKVH,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LALPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LAMA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LAY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LAYFYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LC,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LCF,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LCR,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LD,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LD,umami,0,3,gcforest;iumami_scm;umami_b4
+LDAQSAPLR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LDDALR,umami,1,2,gcforest;tastepepai
+LDDGR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LDELEK,umami,1,2,gcforest;tastepepai
+LDF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LDFR,bitter,1,2,bipe;tastepepai
+LDFR,umami,1,2,gcforest;tastepepai
+LDIQK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LDL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+LDSPATPEK,umami,1,1,gcforest
+LDWDR,umami,1,1,gcforest
+LE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+LEEL,bitter,1,1,tastepepai
+LEF,umami,1,1,gcforest
+LEHA,umami,1,1,gcforest
+LEL,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;conglb;tastedb_b3;tastepepai"
+LEL,umami,0,1,gcforest
+LENLHLPLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LEQL,bitter,0,1,conglb
+LEQL,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+LEQLL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+LEQLL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+LERM,bitter,1,1,tastepepai
+LERM,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LF,umami,0,3,gcforest;iumami_scm;umami_b4
+LFRQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LG,umami,0,3,gcforest;iumami_scm;umami_b4
+LGAGGSLA,bitter,0,1,conglb
+LGAGGSLA,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+LGDVLVR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+LGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LGG,umami,0,3,gcforest;iumami_scm;umami_b4
+LGGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LGGG,umami,0,3,gcforest;iumami_scm;umami_b4
+LGGGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LGGGG,umami,0,3,gcforest;iumami_scm;umami_b4
+LGL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LGL,umami,0,3,gcforest;iumami_scm;umami_b4
+LGLR,umami,1,1,gcforest
+LGP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LGPGEQG,umami,1,1,literature:Maehashi2008
+LGPVRGPFP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LGYLEQLL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+LGYLEQLL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+LH,umami,1,1,tastepepai
+LHLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LHLPLPL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LHLPLPLL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LHLPLPLLQS,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LI,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LI,umami,0,3,gcforest;iumami_scm;umami_b4
+LIDVDGKPQ,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LIDVDGKPQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LIY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LK,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LK,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LKA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LKDGQAQ,umami,1,1,gcforest
+LKGDE,umami,1,1,literature:Seki2007
+LKL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LKP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LKPMN,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LKVGVKQY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LKYPLE,sweet,1,2,seed_sweet;tastepepai
+LKYPLE,umami,1,3,gcforest;tastepepai;tastepepmap
+LL,bitter,1,8,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+LL,kokumi,1,1,seed_kokumi
+LL,umami,0,3,gcforest;iumami_scm;umami_b4
+LLDAFFFDNK,bitter,0,1,conglb
+LLDAFFFDNK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LLDAFFFDNK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+LLEEKLK,sweet,1,2,seed_sweet;tastepepai
+LLEEKLK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+LLG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LLG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+LLL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LLL,umami,0,3,gcforest;iumami_scm;umami_b4
+LLLHALL,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai;tastepepmap"
+LLLHALL,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LLLHALL,umami,0,1,gcforest
+LLLL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;literature:Matoba1972;tastedb_b3;tastepepai"
+LLLL,umami,0,3,gcforest;iumami_scm;umami_b4
+LLLLL,bitter,1,1,literature:Matoba1972
+LLLLPKP,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LLLLPKP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LLLP,bitter,1,1,literature:Ishibashi1988
+LLLPGELAF,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+LLLPGELAF,umami,1,4,gcforest;tastedb_b3;tastepepai;tastepepmap
+LLLPGELAK,bitter,0,1,conglb
+LLLPGELAK,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LLLPGELAK,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+LLMLVV,umami,1,1,gcforest
+LLNPPHQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LLPGELAK,sweet,1,2,seed_sweet;tastepepai
+LLRLKK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LLVVPP,bitter,1,1,literature:Ney1971
+LLYQQPV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LM,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastedb_b3;tastepepai"
+LM,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LM,umami,0,1,gcforest
+LMSL,bitter,1,1,tastepepai
+LMSL,umami,1,1,tastepepai
+LNP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LNPA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LNPPHQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LNVPGEIVE,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LPDEAR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LPEEV,bitter,0,1,conglb
+LPEEV,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+LPEEV,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+LPF,bitter,1,1,literature:Ishibashi1988
+LPFDQL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LPFDQL,umami,0,1,gcforest
+LPFNQL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LPFNQL,umami,0,1,gcforest
+LPFP,bitter,1,1,literature:Ishibashi1988
+LPFPII,bitter,1,1,literature:Ishibashi1988
+LPFSQL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LPFSQL,umami,0,1,gcforest
+LPG,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LPG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+LPGD,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LPGD,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+LPGVAE,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LPKERLYV,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LPKERLYV,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+LPKILLLQLV,bitter,1,1,tastepepai
+LPLLEEAFLSR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+LPLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LPLPLLQSW,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LPLQD,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LPLQDAH,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LPLQDAH,umami,0,1,gcforest
+LPLQDVYK,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LPLQDVYK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LPPL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+LPQE,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+LPQE,umami,0,1,gcforest
+LPQNILP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LPVDE,umami,1,1,gcforest
+LPYPY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LQ,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai;tastepepmap"
+LQ,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LQ,sweet,1,2,seed_sweet;tastepepai
+LQ,umami,0,1,gcforest
+LQKW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LQL,bitter,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LQP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LQPLNAH,bitter,0,1,conglb
+LQPLNAH,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+LQQ,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LQSW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LREY,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LREY,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LRF,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;conglb;tastepepai
+LRL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+LRL,umami,0,3,gcforest;iumami_scm;umami_b4
+LRP,bitter,1,4,bitterpep_gcn;conglb;ibitter_scm;tastepepai
+LRP,umami,0,3,gcforest;iumami_scm;umami_b4
+LRW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LRY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LS,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LSE,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai;tastepepmap"
+LSE,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+LSE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+LSERYP,bitter,0,1,conglb
+LSERYP,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+LSP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LSPA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LSYP,bitter,0,1,conglb
+LT,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+LT,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LT,umami,0,1,gcforest
+LTF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LTLF,umami,1,1,gcforest
+LTPEPEH,umami,1,2,gcforest;tastepepai
+LV,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LV,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+LVDKL,umami,1,1,gcforest
+LVE,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LVG,bitter,0,1,conglb
+LVG,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LVG,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+LVKGGLIP,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+LVKGGLIP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LVR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LVRT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LVVYPWTQR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LVYPFPGPIHN,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+LVYPFPGPIHN,umami,0,2,iumami_scm;umami_b4
+LVYPFPGPIPNSLPQNIPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LW,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LW,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LW,umami,0,3,gcforest;iumami_scm;umami_b4
+LY,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+LY,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+LY,umami,0,3,gcforest;iumami_scm;umami_b4
+LYANNVL,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+LYER,bitter,0,1,conglb
+LYER,kokumi,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+LYER,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+LYER,umami,1,8,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b1;umami_b4"
+LYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+LYPVK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MAASGDVGK,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+MAASGDVGK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+MAPKHKEMPFPKYPVEPF,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm"
+MAPKHKEMPFPKYPVEPF,umami,0,2,iumami_scm;umami_b4
+MDAIKKMQ,sweet,1,2,seed_sweet;tastepepai
+MDAIKKMQ,umami,1,2,tastepepai;tastepepmap
+ME,bitter,1,2,tastepepai;tastepepmap
+ME,sweet,1,1,seed_sweet
+ME,umami,1,3,gcforest;tastepepai;tastepepmap
+MEIDD,umami,1,2,gcforest;tastepepai
+MEREQEESTMR,bitter,0,1,conglb
+MEREQEESTMR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+MF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MGPENGV,sweet,1,2,seed_sweet;tastepepai
+MGPENGV,umami,1,3,gcforest;tastepepai;tastepepmap
+MI,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;conglb;tastepepai"
+MI,umami,0,1,gcforest
+MIFPGGPQL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MILK,kokumi,1,1,seed_kokumi
+MKG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MKIEKENAL,sweet,1,2,seed_sweet;tastepepai
+MKPWIQPK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MKY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MLKKKKLA,umami,1,2,gcforest;tastepepai
+MMEGM,kokumi,1,1,seed_kokumi
+MNLHLSF,bitter,1,2,tastepepai;tastepepmap
+MNLHLSF,sweet,1,2,seed_sweet;tastepepai
+MNLHLSF,umami,1,3,gcforest;tastepepai;tastepepmap
+MNP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MNPPK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MPFPKYPVEP,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+MPFPKYPVEP,umami,0,1,gcforest
+MPFPKYPVEPF,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+MPFPKYPVEPF,umami,0,3,gcforest;iumami_scm;umami_b4
+MQAMKLEK,umami,1,2,gcforest;tastepepai
+MRRRHTS,kokumi,1,1,seed_kokumi
+MS,bitter,1,1,tastepepai
+MS,umami,1,2,gcforest;tastepepai
+MTLERPW,bitter,1,1,tastepepai
+MTLERPW,umami,1,2,gcforest;tastepepai
+MTNLLEDLSFR,bitter,0,1,conglb
+MTNLLEDLSFR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+MTTFTW,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+MY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+MYY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NAL,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;conglb;tastedb_b3;tastepepai"
+NAL,umami,0,1,gcforest
+NALEPDHRVE,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+NALEPDHRVE,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+NALKSVECYDAR,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+NALKSVECYDAR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+NALPE,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+NALPE,umami,0,3,gcforest;iumami_scm;umami_b4
+NALPL,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+NALPL,umami,0,1,gcforest
+NALPP,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+NALPP,umami,0,1,gcforest
+NALPR,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+NALPS,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+NALPS,umami,0,1,gcforest
+NALPW,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+NALPW,umami,0,1,gcforest
+NAMK,umami,1,1,gcforest
+NARIEELEEE,umami,1,2,gcforest;tastepepai
+NAVPIPTPTLNREQ,sweet,1,2,seed_sweet;tastepepai
+NAVPIPTPTLNREQ,umami,1,3,gcforest;tastepepai;tastepepmap
+NDDGW,umami,1,1,tastepepai
+NE,umami,1,1,gcforest
+NEFGYSNR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+NENLL,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+NENLL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+NF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NFADY,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+NFHHGD,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+NFNNQLDQQTPR,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+NFNNQLDQQTPR,umami,0,2,iumami_scm;umami_b4
+NG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NGG,bitter,0,1,conglb
+NGG,umami,1,3,gcforest;tastedb_b3;tastepepai
+NGGLQ,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+NGKET,bitter,0,1,conglb
+NGKET,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+NGSGGGF,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+NH,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+NH,umami,0,1,gcforest
+NI,kokumi,1,1,seed_kokumi
+NIFYCP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NIIGA,umami,1,1,gcforest
+NILP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NIPPLTQTPV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NKF,umami,1,1,gcforest
+NKHGSGK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+NKL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NL,kokumi,1,1,seed_kokumi
+NLHLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NLHLPLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NLHLPLPLLQS,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+NLLRFF,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+NLQG,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+NLQG,umami,0,3,gcforest;iumami_scm;umami_b4
+NLRDNYRF,bitter,1,1,bipe
+NMAINPSK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NMAINPSKENL,sweet,1,2,seed_sweet;tastepepai
+NMAINPSKENL,umami,1,3,gcforest;tastepepai;tastepepmap
+NMKF,umami,1,1,gcforest
+NN,umami,1,1,gcforest
+NNEDT,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+NNEDT,umami,0,3,gcforest;iumami_scm;umami_b4
+NNENQLDEYQR,bitter,0,1,conglb
+NNENQLDEYQR,umami,1,3,gcforest;tastedb_b3;tastepepai
+NNP,bitter,0,1,conglb
+NNP,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+NNP,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+NP,umami,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+NPP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NPPHQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NQEGLFR,bitter,0,1,conglb
+NQEGLFR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+NQS,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+NQS,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+NRTF,bitter,0,1,conglb
+NRTF,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+NRVYVHPF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NSLEGEFKG,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+NSLEGEFKG,umami,1,2,gcforest;tastepepai
+NVIVK,umami,1,2,gcforest;tastepepai
+NVNPWHN,umami,1,2,gcforest;tastepepai
+NVVGET,bitter,0,1,conglb
+NVVGET,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+NWDDMEK,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+NWDDMEK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+NWGPLV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+NY,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+NYYQQKPVA,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+PA,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PA,umami,0,3,gcforest;iumami_scm;umami_b4
+PAA,bitter,0,1,conglb
+PAA,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+PAATIPE,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai;tastepepmap"
+PAATIPE,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+PAATIPE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+PANIKWGD,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PANLPWGSSNV,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PAP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PAQ,bitter,0,1,conglb
+PAQ,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+PAVVLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PAYQVDKGN,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PC,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+PC,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+PDKPNT,bitter,0,1,conglb
+PDKPNT,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+PDVQAAFQK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+PDVQAAFQK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+PE,bitter,0,1,conglb
+PE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+PE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+PECGLVVG,bitter,0,1,conglb
+PECGLVVG,umami,1,3,gcforest;tastedb_b3;tastepepai
+PEDVIMGAF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PEEL,umami,1,1,gcforest
+PEG,umami,1,1,gcforest
+PEGADKPNK,umami,1,2,gcforest;tastepepai
+PEH,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+PET,bitter,0,1,conglb
+PET,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+PEV,kokumi,1,1,seed_kokumi
+PEVF,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+PF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PF,umami,0,3,gcforest;iumami_scm;umami_b4
+PFFDPQIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PFGNTHNNFK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+PFGNTHNNFK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+PFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+PFP,bitter,1,10,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;literature:Matoba1972;tastedb_b3;tastepepai"
+PFP,umami,0,3,gcforest;iumami_scm;umami_b4
+PFPE,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PFPGPI,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PFPGPI,umami,0,3,gcforest;iumami_scm;umami_b4
+PFPGPIP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PFPGPIP,umami,0,3,gcforest;iumami_scm;umami_b4
+PFPGPIPNS,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+PFPGPIPNS,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PFPII,bitter,1,1,literature:Ishibashi1988
+PFPIIV,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PFPIIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PFPKY,bitter,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+PFPP,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PFPP,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PG,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai;tastepepmap
+PG,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+PG,umami,0,3,gcforest;iumami_scm;umami_b4
+PGD,bitter,0,1,conglb
+PGD,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+PGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PGG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PGGVRNG,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+PGGVRNG,umami,1,3,gcforest;tastedb_b3;tastepepai
+PGI,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+PGI,umami,0,3,gcforest;iumami_scm;umami_b4
+PGL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PGP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PGP,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PGPAGPAGP,bitter,0,1,conglb
+PGPAGPAGP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+PGPAGPAGP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+PGPG,umami,0,1,gcforest
+PGPGPG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PGPGPG,umami,0,3,gcforest;iumami_scm;umami_b4
+PGPIP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PGPIP,umami,0,3,gcforest;iumami_scm;umami_b4
+PGR,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PGR,umami,0,3,gcforest;iumami_scm;umami_b4
+PGTAVFK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PHEMQ,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PHQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PI,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PI,umami,0,3,gcforest;iumami_scm;umami_b4
+PIP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PIP,umami,0,3,iumami_scm;umami_b1;umami_b4
+PIYEGY,bitter,1,1,bipe
+PIYEGY,umami,1,1,gcforest
+PK,bitter,1,10,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai;tastepepmap"
+PK,sweet,1,2,seed_sweet;tastepepai
+PK,umami,0,3,gcforest;iumami_scm;umami_b4
+PKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PKALSAFK,umami,1,2,gcforest;tastepepai
+PKESEKPN,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PKLLLLPKP,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PL,umami,0,3,gcforest;iumami_scm;umami_b4
+PLA,bitter,0,1,conglb
+PLA,umami,1,3,gcforest;tastedb_b3;tastepepai
+PLG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PLW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PNSHP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PP,umami,0,3,gcforest;iumami_scm;umami_b4
+PPF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PPF,umami,0,3,gcforest;iumami_scm;umami_b4
+PPFIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+PPFL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+PPG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PPG,umami,0,3,gcforest;iumami_scm;umami_b4
+PPHQIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PPK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PPMF,umami,1,1,tastepepai
+PPP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PPP,umami,0,3,gcforest;iumami_scm;umami_b4
+PPPP,bitter,1,1,literature:Matoba1972
+PPPVHL,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PPQEAAQF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+PQAFP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQEVLP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQNILP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQPIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQR,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PQTLALP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PR,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PR,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+PRY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PSE,bitter,0,1,conglb
+PSE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+PSFQP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PSFQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PSG,bitter,0,1,conglb
+PSG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+PSKIKWGD,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PSY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PTHIKWGD,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PTVEVDLH,umami,1,2,gcforest;tastepepai
+PV,bitter,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+PVARMCR,bitter,0,1,conglb
+PVARMCR,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+PVARMCR,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+PVLGPV,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PVLGPV,umami,0,3,gcforest;iumami_scm;umami_b4
+PVLGPVRGPFP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+PVLGPVRGPFPIIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PVLGPVRGPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+PVPQP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PVRAVP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+PVRGPFPIIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PVRGPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+PY,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+PY,umami,0,3,gcforest;iumami_scm;umami_b4
+QAEADAR,umami,1,1,tastepepai
+QAEADMAR,bitter,0,1,conglb
+QAEADMAR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+QAFT,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QCM,kokumi,1,1,seed_kokumi
+QD,umami,1,1,gcforest
+QDF,umami,1,1,tastepepai
+QDKIHPFAQTQSLVYPFPGP,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm
+QDKIHPFAQTQSLVYPFPGP,umami,0,3,gcforest;iumami_scm;umami_b4
+QDKIHPFAQTQSLVYPFPGPIP,bitter,1,2,bitterdb_conglb;conglb
+QDKIHPFAQTQSLVYPFPGPIPNSLPQNIPPLTQTPVVV,bitter,1,2,bitterdb_conglb;conglb
+QDSIGS,bitter,0,1,conglb
+QDSIGS,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+QDTW,umami,1,1,tastepepai
+QEEGSK,kokumi,1,1,seed_kokumi
+QEEK,bitter,0,1,conglb
+QEEK,umami,1,3,gcforest;tastedb_b3;tastepepai
+QEEL,bitter,0,1,conglb
+QEEL,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+QEGW,bitter,1,1,tastepepai
+QEGW,umami,1,2,gcforest;tastepepai
+QEPVLGPVRGPFP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+QEPVLGPVRGPFPI,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+QEPVLGPVRGPFPII,bitter,1,2,bitterdb_conglb;conglb
+QEPVLGPVRGPFPIIV,bitter,1,2,bitterdb_conglb;conglb
+QEQEAKKR,umami,1,1,gcforest
+QG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QGGDF,umami,1,2,gcforest;tastepepai
+QIEELEGK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+QISPYRRI,umami,1,1,gcforest
+QIVK,umami,1,1,tastepepai
+QK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QKLPEKPER,umami,1,1,gcforest
+QL,bitter,0,1,conglb
+QL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+QLFGPNVNPWHNP,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+QLFGPNVNPWHNP,umami,0,3,gcforest;iumami_scm;umami_b4
+QLFNPS,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+QLFNPS,umami,0,3,gcforest;iumami_scm;umami_b4
+QLFNPSTNP,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+QLFNPSTNP,umami,0,3,gcforest;iumami_scm;umami_b4
+QLFNPSTNPWH,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+QLFNPSTNPWH,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+QLFNPSTNPWHSP,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+QLFNPSTNPWHSP,umami,0,3,gcforest;iumami_scm;umami_b4
+QLQ,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+QLQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+QNDF,umami,1,2,gcforest;tastepepai
+QNDKIHPFAQTQSLVYPFGPIP,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+QNDKIHPFAQTQSLVYPFGPIP,umami,0,2,iumami_scm;umami_b4
+QNDKIHPFAQTQSLVYPFGPIPNSLPQNIPPLTQTPVVV,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+QNDKIHPFAQTQSLVYPFGPIPNSLPQNIPPLTQTPVVV,umami,0,3,iumami_scm;umami_b1;umami_b4
+QP,bitter,0,1,conglb
+QP,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+QPIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QPQAFP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QPS,bitter,0,1,conglb
+QPS,umami,1,1,"KokumiPD (He 2024, Zenodo 10043799, CC-B"
+QPVLGPVRGPFPIIV,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+QPVLGPVRGPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+QQPVLGPVRGPFPI,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+QQPVLGPVRGPFPI,umami,0,3,gcforest;iumami_scm;umami_b4
+QSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QSKVLPVPQ,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+QSKVLPVPQ,umami,0,3,gcforest;iumami_scm;umami_b4
+QSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QSQPQAFP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QTFNTEEDTAK,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+QTQSLVYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QVAIAHRDAK,bitter,0,1,conglb
+QVAIAHRDAK,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+QVAIAHRDAK,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+QVPQPIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+QVSLNSGYY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RA,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RADHPF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RD,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+RDETLDDW,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+RDH,umami,1,2,gcforest;tastepepai
+RDMPIQAFLLY,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+RDMPIQAFLLY,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+REESDFQSSF,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+REESDFQSSF,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+RF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RFESF,bitter,1,1,bipe
+RFESF,umami,1,1,gcforest
+RFGF,bitter,1,1,tastepepai
+RFH,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RFPHADF,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastedb_b3;tastepepai"
+RFPHADF,umami,0,1,gcforest
+RFRQGD,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+RG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RG,umami,0,3,gcforest;iumami_scm;umami_b4
+RGENESDEFGAIVT,bitter,0,1,conglb
+RGENESDEFGAIVT,umami,1,3,gcforest;tastedb_b3;tastepepai
+RGENESDEQGAIVT,bitter,0,1,conglb
+RGENESDEQGAIVT,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+RGENESEEEGAIVT,bitter,0,1,conglb
+RGENESEEEGAIVT,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+RGENESEEEGAIVT,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+RGEPNND,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+RGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGFGGAR,umami,1,1,gcforest
+RGG,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+RGG,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+RGGFIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGGFIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGP,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPEPIIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPEPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPFIV,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+RGPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPFPI,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+RGPFPI,umami,0,1,gcforest
+RGPFPIIV,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+RGPFPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPFPIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPFPIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPGPIIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPGPIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPKPIIV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPKPIIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGPPF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFFF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFGG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFGG,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFI,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFI,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFIIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFIIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFIV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPFIVGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFIVGG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGPPFIVRGPPFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPFIVRGPPFIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGPPGF,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+RGPPGF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPGFG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGFG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGPPGGF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGGF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RGPPGGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPGGGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGGGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPGGV,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGGV,umami,0,3,gcforest;iumami_scm;umami_b4
+RGPPGIG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RGPPGIG,umami,0,3,gcforest;iumami_scm;umami_b4
+RIEAQNKPF,umami,1,1,gcforest
+RIINPEGQQ,bitter,1,1,tastepepai
+RKE,bitter,0,1,conglb
+RKE,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+RKYEEVAR,sweet,1,2,seed_sweet;tastepepai
+RKYEEVAR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+RL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+RLDAPGHRDF,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+RLGSSEVEQVQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+RMLGNTPTK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RMLGQTPTK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RMLGQTPWK,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RP,umami,0,3,gcforest;iumami_scm;umami_b4
+RPF,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+RPF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPFF,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+RPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPFFGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPFFGG,umami,0,3,gcforest;iumami_scm;umami_b4
+RPFFRPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPFFRPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPFFRPFFRPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPFFRPFFRPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPFG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPFG,umami,0,3,gcforest;iumami_scm;umami_b4
+RPG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPG,umami,0,3,gcforest;iumami_scm;umami_b4
+RPGAGQPPRR,umami,1,1,gcforest
+RPGF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPGF,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RPGFF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPGGFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPGGFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPHR,bitter,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+RPHR,kokumi,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+RPHR,umami,0,1,gcforest
+RPKHPIK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+RPKHPIKHQ,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+RPKHPIKHQ,umami,0,3,gcforest;iumami_scm;umami_b4
+RPKHPIKHQGLPQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+RPLGNC,bitter,0,1,conglb
+RPLGNC,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+RPLGNC,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+RPNPFENR,bitter,0,1,conglb
+RPNPFENR,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+RPNPFENR,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+RPPFIV,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPPFIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RPPPFFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RPPPFFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RPRVVR,umami,1,1,gcforest
+RPWHR,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+RPWHR,umami,0,1,gcforest
+RR,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RR,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RRPFF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RRPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RRPP,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RRPP,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+RRPPFF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RRPPFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RRPPFFF,bitter,1,1,tastepepai
+RRPPGF,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai
+RRPPGF,umami,0,3,gcforest;iumami_scm;umami_b4
+RRPPPFFF,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RRPPPFFF,umami,0,3,gcforest;iumami_scm;umami_b4
+RRR,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+RRR,umami,0,3,gcforest;iumami_scm;umami_b4
+RVF,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+RVF,umami,0,1,gcforest
+RW,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+RWDGRG,kokumi,1,3,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+RY,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SAALQAG,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SADETPR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+SADETPR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+SAEFG,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+SAEFG,umami,0,3,gcforest;iumami_scm;umami_b4
+SAELLK,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+SAELLK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SAEQK,bitter,0,1,conglb
+SAEQK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+SAEQT,bitter,0,1,conglb
+SAEQT,umami,1,3,gcforest;tastedb_b3;tastepepai
+SALT,kokumi,1,1,seed_kokumi
+SAYPGQITSN,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SD,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SDEERMDAL,umami,1,1,gcforest
+SDRKIPEK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+SDRKIPEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+SDSCI,umami,1,1,tastepepai
+SDSCIR,bitter,0,1,conglb
+SDSCIR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+SE,bitter,0,1,conglb
+SE,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+SEASNNK,bitter,0,1,conglb
+SEASNNK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+SEE,bitter,0,1,conglb
+SEE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+SEEDS,kokumi,1,1,seed_kokumi
+SEEG,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+SEEK,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+SEEK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SEETTTGVHH,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+SEETTTGVHH,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+SEGGR,bitter,0,1,conglb
+SEGGR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+SEGR,umami,1,1,tastepepai
+SEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SEPSHF,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SF,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SF,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+SFE,bitter,0,1,conglb
+SFE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+SFEAVEAAPT,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SFG,bitter,0,1,conglb
+SFG,umami,1,3,gcforest;tastedb_b3;tastepepai
+SFQPQPLIYP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SG,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SGCVNEL,umami,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SGDAW,umami,1,1,tastepepai
+SGGSPGADRVVF,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+SGIQSEPKAIP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SGVQ,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+SGVVAAVNDAAKDFHG,bitter,0,1,conglb
+SGVVAAVNDAAKDFHG,sweet,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet"
+SGVVAAVNDAAKDFHG,umami,1,3,gcforest;tastedb_b3;tastepepmap
+SHP,bitter,0,3,bitterpep_gcn;conglb;ibitter_scm
+SIEDVEESRNK,umami,1,2,gcforest;tastepepai
+SIHRNLII,kokumi,1,1,seed_kokumi
+SIITPPER,bitter,1,1,tastepepai
+SIITPPERQ,bitter,1,1,tastepepai
+SITRINK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+SKW,kokumi,1,1,seed_kokumi
+SL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+SL,kokumi,1,1,seed_kokumi
+SL,umami,0,3,gcforest;iumami_scm;umami_b4
+SLA,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+SLA,umami,0,3,gcforest;iumami_scm;umami_b4
+SLADEEKG,bitter,0,1,conglb
+SLADEEKG,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+SLAKGDEE,bitter,0,1,conglb
+SLAKGDEE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+SLGFGGPPGY,umami,1,2,gcforest;tastepepai
+SLLSLLELCLEL,kokumi,1,1,seed_kokumi
+SLSL,kokumi,1,1,seed_kokumi
+SLSSLMK,umami,1,1,tastepepai
+SLVYPFPGPIHNS,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+SLVYPFPGPIPNSL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+SM,umami,1,2,gcforest;tastepepai
+SN,kokumi,1,1,seed_kokumi
+SNGDDE,umami,1,1,gcforest
+SNGNE,sweet,1,2,seed_sweet;tastepepai
+SNGNE,umami,1,3,gcforest;tastepepai;tastepepmap
+SPE,bitter,0,1,conglb
+SPE,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+SPEEKKEEET,umami,1,2,gcforest;tastepepai
+SPPTEE,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+SPR,kokumi,1,1,seed_kokumi
+SREQIEEL,bitter,1,1,bipe
+SSAVK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+SSRDEQSR,umami,1,1,gcforest
+SSRM,kokumi,1,1,seed_kokumi
+SSRNEQSR,bitter,0,1,conglb
+SSRNEQSR,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+STAN,umami,1,1,gcforest
+STELFK,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+STELFK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+STLDAEVR,umami,1,1,gcforest
+STMLLESER,bitter,0,1,conglb
+STMLLESER,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+SWLDGK,umami,1,1,gcforest
+SYNPR,bitter,1,2,BIOPEP-UWM sensory (Iwaniak et al. 2016);tastepepai
+SYNPR,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+TAY,bitter,0,1,conglb
+TAY,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+TD,umami,1,1,gcforest
+TDEE,umami,1,1,gcforest
+TDVENLHLPLPL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+TDVENLHLPPLL,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+TDVENLHLPPLL,umami,0,3,gcforest;iumami_scm;umami_b4
+TDVEQEGD,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+TE,bitter,0,1,conglb
+TE,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+TEA,kokumi,1,1,seed_kokumi
+TEDWGR,umami,1,1,gcforest
+TEF,umami,1,1,gcforest
+TESSSE,bitter,0,1,conglb
+TESSSE,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+TESSSE,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b1;umami_b4"
+TETKTFTLK,bitter,1,2,tastepepai;tastepepmap
+TETKTFTLK,sweet,1,2,seed_sweet;tastepepai
+TETKTFTLK,umami,1,3,gcforest;tastepepai;tastepepmap
+TF,sweet,1,2,seed_sweet;tastepepai
+TFEKP,umami,1,1,gcforest
+TFYNELR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+TFYNELRV,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+TFYNELRV,umami,0,1,gcforest
+TG,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+TG,umami,0,1,gcforest
+TGC,bitter,0,1,conglb
+TGC,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+TGDPEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+TGESGAGKTVNTKR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+TGESGAGKTVNTKR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+TGFLPEEYMK,umami,1,2,gcforest;tastepepai
+TGS,umami,1,1,gcforest
+TGWVDVK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+THEA,umami,1,1,gcforest
+TI,kokumi,1,1,seed_kokumi
+TIGHVDHGKTTLT,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+TIGHVDHGKTTLT,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+TIVWNGPPG,bitter,1,2,bipe;tastepepai
+TIVWNGPPG,umami,0,1,gcforest
+TLFQPSF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+TLGGPTTL,bitter,1,2,bipe;tastepepai
+TLGGPTTL,umami,1,1,tastepepai
+TLRRCM,bitter,0,1,conglb
+TLRRCM,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+TLRRCM,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+TLTDVEK,umami,1,1,gcforest
+TNAPWYK,bitter,1,1,tastepepai
+TP,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+TP,umami,0,1,gcforest
+TPDFVR,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+TPE,bitter,0,1,conglb
+TPE,umami,1,3,gcforest;tastedb_b3;tastepepai
+TPELLH,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+TPLVDR,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+TPLVDR,umami,1,1,gcforest
+TPPKID,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+TPVMAEK,kokumi,1,1,seed_kokumi
+TPVVVPPFLQPEVM,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+TQTPVVVPPFL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+TQTPVVVPPFLQPE,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+TREQMIHER,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+TSE,umami,1,1,gcforest
+TTLPDK,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+TV,kokumi,1,1,seed_kokumi
+TVAGGAWTYNTTSAVTVK,umami,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest"
+TVATFSSSTKPDD,umami,1,2,gcforest;tastepepai
+TVDGPSH,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+TVIDAPGHRDFI,umami,1,2,gcforest;tastepepai
+TVPIYEG,bitter,1,1,bipe
+TVPIYEG,umami,1,1,gcforest
+TWEM,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+TWKE,umami,1,2,gcforest;tastepepai
+TYET,umami,1,1,gcforest
+TYLPVH,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+TYLPVH,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+TYNPK,bitter,1,2,BIOPEP-UWM sensory (Iwaniak et al. 2016);tastepepai
+TYNPK,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+TYNPR,bitter,1,2,BIOPEP-UWM sensory (Iwaniak et al. 2016);tastepepai
+TYNPR,umami,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);gcforest;tastepepai
+VA,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VA,umami,0,3,gcforest;iumami_scm;umami_b4
+VADLMR,sweet,1,3,seed_sweet;tastedb_b3;tastepepai
+VADLMR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+VAEQE,umami,1,2,gcforest;tastepepai
+VAMNPVDHPH,umami,1,1,tastepepai
+VAPEEHPT,bitter,0,1,conglb
+VAPEEHPT,umami,1,3,gcforest;tastedb_b3;tastepepai
+VAPFP,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VAPFPE,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VAPFPEVFGKE,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VAQWR,umami,1,1,gcforest
+VAQWRKCL,bitter,1,1,bipe
+VAV,bitter,0,1,conglb
+VAV,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+VC,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VD,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+VDEYIPTPER,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+VDEYIPTPER,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VDFDDLHR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VDFDDLHR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+VDGR,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VDR,bitter,0,1,conglb
+VDR,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+VDV,bitter,0,1,conglb
+VDV,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+VE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VE,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+VEAL,bitter,0,1,conglb
+VEAL,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+VEDEDEKPKEK,umami,1,2,gcforest;tastepepai
+VEH,bitter,0,1,conglb
+VEH,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+VEL,bitter,0,1,conglb
+VEL,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+VENLHLPLPLL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VENLHLPLPLLQSW,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VENQQLAL,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VENQQLAL,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+VES,bitter,0,1,conglb
+VES,umami,1,3,gcforest;tastedb_b3;tastepepai
+VESER,umami,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+VEV,bitter,0,1,conglb
+VEV,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+VFGKEKVNEL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VFLR,kokumi,1,1,seed_kokumi
+VG,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b1;umami_b4"
+VGG,bitter,0,1,conglb
+VGG,umami,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+VGKGAHLSGEH,umami,1,2,gcforest;tastepepai
+VGNEFVTKG,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+VGNEFVTKG,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VGPDDDEKSW,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VGPDDDEKSW,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VGV,sweet,1,4,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VGYDAE,sweet,1,2,seed_sweet;tastepepai
+VGYDAE,umami,1,3,gcforest;tastepepai;tastepepmap
+VH,kokumi,1,1,seed_kokumi
+VI,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VI,umami,0,3,gcforest;iumami_scm;umami_b4
+VIF,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIF,umami,0,3,gcforest;iumami_scm;umami_b4
+VIFGETLTGR,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VIFGETLTGR,umami,0,1,gcforest
+VIFPPG,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIFPPG,umami,0,3,gcforest;iumami_scm;umami_b4
+VIFPPGR,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIFPPGR,umami,0,3,gcforest;iumami_scm;umami_b4
+VIILIH,umami,1,1,gcforest
+VIIPFPG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIIPFPG,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+VIIPFPGR,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIIPFPGR,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+VIPFPGR,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VIPFPGR,umami,0,3,gcforest;iumami_scm;umami_b4
+VIVK,umami,1,1,tastepepai
+VKEAMAPK,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VKKVFK,bitter,1,2,bipe;tastepepai
+VKKVFK,umami,1,1,tastepepai
+VL,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VL,umami,0,3,gcforest;iumami_scm;umami_b4
+VLPTDQNFILR,bitter,0,1,conglb
+VLPTDQNFILR,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VLPTDQNFILR,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+VLPVPQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VLPVPQK,bitter,1,1,bipe
+VLPVPQK,umami,1,1,gcforest
+VLPVPQKAVPYPQ,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VLSLNSGTEAVEAAIK,bitter,0,1,conglb
+VLSLNSGTEAVEAAIK,sweet,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet"
+VLSLNSGTEAVEAAIK,umami,1,3,gcforest;tastedb_b3;tastepepmap
+VLTHGEDKEGE,umami,1,1,gcforest
+VLVLDTDYKK,umami,1,1,gcforest
+VM,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VNT,kokumi,1,1,seed_kokumi
+VNVDEVGGEALGR,sweet,1,2,seed_sweet;tastepepai
+VNVDEVGGEALGR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+VP,sweet,1,3,BIOPEP-UWM sensory (Iwaniak et al. 2016);seed_sweet;tastepepai
+VPA,kokumi,1,1,BIOPEP-UWM sensory (Iwaniak et al. 2016)
+VPAFLRQARCFS,umami,1,1,gcforest
+VPEPEPH,umami,1,2,gcforest;tastepepai
+VPGEIVESL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VPLGTQYTDAPSF,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VPLGTQYTDAPSF,umami,0,3,gcforest;iumami_scm;umami_b4
+VPNSAEER,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VPPFL,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VPPFLE,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VPPFLE,umami,0,3,gcforest;iumami_scm;umami_b4
+VPPFLQ,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VPPFLQ,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+VPPFLQPE,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VPVDILDHDNN,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+VPVDILDHDNN,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VPY,bitter,0,1,conglb
+VPY,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VPY,umami,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+VPYGPARDMP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VQPEDNKGVFQ,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VRF,kokumi,1,1,seed_kokumi
+VRGPFP,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+VRGPFP,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VRGPFP,umami,0,1,gcforest
+VRGPR,umami,1,2,gcforest;tastepepai
+VRST,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VRSY,bitter,0,1,conglb
+VRSY,kokumi,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3;tastepepmap"
+VRSY,sweet,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+VRSY,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+VT,bitter,0,1,conglb
+VT,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+VTADESQQDVLF,bitter,0,1,conglb
+VTADESQQDVLF,umami,1,3,gcforest;tastedb_b3;tastepepai
+VTADESQQDVLK,bitter,0,1,conglb
+VTADESQQDVLK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VTADESQQDVLK,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;tastepepmap;umami_b4"
+VV,umami,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastepepai;umami_b4"
+VVAPFP,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VVAPFPE,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VVAPFPEV,bitter,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai"
+VVEGEPSLK,umami,1,1,gcforest
+VVGET,bitter,0,1,conglb
+VVGET,umami,1,6,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+VVLNPVARVE,bitter,0,1,conglb
+VVLNPVARVE,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+VVLNPVARVE,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+VVPPFL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VVTNPSRPW,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+VVV,bitter,1,10,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;literature:Matoba1972;tastedb_b3;tastepepai"
+VVV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+VVVGTPGRVF,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+VVVPP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+VVVPP,umami,0,1,gcforest
+VVVPPFL,bitter,1,7,BIOPEP-UWM sensory (Iwaniak et al. 2016);bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VVVPPFL,umami,0,3,gcforest;iumami_scm;umami_b4
+VVVPPFLQP,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VVVPPFLQP,umami,0,3,gcforest;iumami_scm;umami_b4
+VVVV,bitter,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;literature:Matoba1972;tastepepai"
+VVVV,umami,0,1,gcforest
+VVVVV,bitter,1,1,literature:Matoba1972
+VVYPWTQRF,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+VVYPWTQRF,umami,0,3,gcforest;iumami_scm;umami_b4
+VY,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VY,umami,0,3,gcforest;iumami_scm;umami_b4
+VYETPDR,bitter,0,1,conglb
+VYETPDR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+VYP,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYP,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPF,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPFGGGINH,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFGGGINH,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+VYPFPGPIPN,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+VYPFPGPIPN,umami,0,1,gcforest
+VYPFPPG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFPPG,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPFPPGI,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFPPGI,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPFPPGIGG,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFPPGIGG,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPFPPGINH,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFPPGINH,umami,0,3,gcforest;iumami_scm;umami_b4
+VYPFPPIGNH,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+VYPFPPIGNH,umami,0,3,gcforest;iumami_scm;umami_b4
+WDDMEK,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+WDDMEK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+WE,bitter,1,7,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+WE,umami,0,3,gcforest;iumami_scm;umami_b4
+WF,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+WF,umami,0,3,gcforest;iumami_scm;umami_b4
+WGDL,umami,1,1,gcforest
+WL,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+WL,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+WLLL,bitter,1,1,literature:Matoba1972
+WMERET,kokumi,1,1,seed_kokumi
+WMHQPHQPLPPTVMFPPQ,bitter,1,2,bitterdb_conglb;conglb
+WNNDAFQSSTN,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+WNNDAFQSSTN,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+WP,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+WP,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+WV,kokumi,1,1,seed_kokumi
+WVNEEDHL,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+WVNEEDHL,umami,1,2,gcforest;tastepepai
+WW,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+WW,umami,0,3,gcforest;iumami_scm;umami_b4
+WWTMK,kokumi,1,1,seed_kokumi
+WWW,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+WWW,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+YADSNIQINGTDR,bitter,0,1,conglb
+YADSNIQINGTDR,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai"
+YDQ,umami,1,1,gcforest
+YDSTHGRFKGEVK,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+YDSTHGRFKGEVK,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+YE,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;tastepepai"
+YE,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+YEAFVK,umami,1,1,gcforest
+YEED,umami,1,1,gcforest
+YEEE,umami,1,1,gcforest
+YEGNS,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+YEGNS,umami,0,3,gcforest;iumami_scm;umami_b4
+YF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YF,umami,0,3,gcforest;iumami_scm;umami_b4
+YG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YG,umami,0,3,gcforest;iumami_scm;umami_b4
+YGDG,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+YGESDL,umami,1,1,gcforest
+YGG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YGG,umami,0,3,gcforest;iumami_scm;umami_b4
+YGGTPFV,sweet,1,2,seed_sweet;tastepepai
+YGGTPPFV,bitter,0,1,conglb
+YGGTPPFV,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+YGGTPPFV,sweet,1,2,seed_sweet;tastepepai
+YGGTPPFV,umami,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;iumami_scm;tastedb_b3;tastepepai;tastepepmap;umami_b4"
+YGLF,bitter,1,5,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;conglb;tastedb_b3;tastepepai"
+YGLF,umami,0,1,gcforest
+YGY,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YGY,umami,0,3,gcforest;iumami_scm;umami_b4
+YKCKDGDLR,kokumi,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi;tastedb_b3"
+YKCKDGDLR,umami,1,3,gcforest;tastedb_b3;tastepepai
+YL,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YL,umami,0,3,gcforest;iumami_scm;umami_b4
+YLASCLSSVKEEK,sweet,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastedb_b3;tastepepai"
+YLASCLSSVKEEK,umami,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastedb_b3;tastepepai;tastepepmap"
+YLEQLLR,bitter,1,5,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm;tastepepai
+YLEQLLR,umami,0,3,gcforest;iumami_scm;umami_b4
+YLGYLEQLLR,bitter,1,6,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai
+YLGYLEQLLR,umami,0,3,gcforest;iumami_scm;umami_b4
+YM,kokumi,1,1,seed_kokumi
+YNEYPPLGR,umami,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai"
+YP,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YP,umami,0,3,gcforest;iumami_scm;umami_b4
+YPF,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YPF,umami,0,3,gcforest;iumami_scm;umami_b4
+YPFPGPI,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YPFPGPI,umami,0,3,gcforest;iumami_scm;umami_b4
+YPFPGPIHN,bitter,1,5,"KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;conglb;tastepepai"
+YPFPGPIHNS,bitter,1,8,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+YPFPGPIHNS,umami,0,3,gcforest;iumami_scm;umami_b4
+YPFPGPIPN,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;conglb;tastedb_b3;tastepepai"
+YPFPGPIPNS,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+YPVEPFTER,kokumi,1,2,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_kokumi"
+YQEPVLGPVRGPFP,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+YQEPVLGPVRGPFPI,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm"
+YQEPVLGPVRGPFPI,umami,0,3,gcforest;iumami_scm;umami_b4
+YQEPVLGPVRGPFPII,bitter,1,2,bitterdb_conglb;conglb
+YQEPVLGPVRGPFPIIV,bitter,1,6,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm"
+YQEPVLGPVRGPFPIIV,umami,0,2,iumami_scm;umami_b4
+YQQKPVAL,bitter,1,3,bitterdb_conglb;conglb;tastepepai
+YQQPVLGPVRGPFPI,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+YQQPVLGPVRGPFPI,umami,0,3,gcforest;iumami_scm;umami_b4
+YQQPVLGPVRGPFPII,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+YQQPVLGPVRGPFPII,umami,0,3,gcforest;iumami_scm;umami_b4
+YQQPVLGPVRGPFPIIV,bitter,1,4,BIOPEP-UWM sensory (Iwaniak et al. 2016);bitterpep_gcn;conglb;ibitter_scm
+YQQPVLGPVRGPFPIIV,umami,0,4,gcforest;iumami_scm;umami_b1;umami_b4
+YVDPNVLPE,bitter,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;tastepepai;tastepepmap"
+YVDPNVLPE,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+YVDPNVLPE,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+YVGDEAQSKRG,sweet,1,2,seed_sweet;tastepepai
+YVGDEAQSKRG,umami,1,4,"KokumiPD (He 2024, Zenodo 10043799, CC-B;gcforest;tastepepai;tastepepmap"
+YVVFKD,umami,1,2,gcforest;tastepepai
+YWLL,bitter,1,1,literature:Matoba1972
+YY,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YY,umami,0,3,gcforest;iumami_scm;umami_b4
+YYG,bitter,1,9,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterdb_conglb;bitterpep_gcn;conglb;ibitter_scm;tastedb_b3;tastepepai"
+YYG,umami,0,3,gcforest;iumami_scm;umami_b4
+YYGSNSA,sweet,1,3,"KokumiPD (He 2024, Zenodo 10043799, CC-B;seed_sweet;tastepepai"
+YYGSNSA,umami,1,3,gcforest;tastepepai;tastepepmap
+YYY,bitter,1,7,"BIOPEP-UWM sensory (Iwaniak et al. 2016);KokumiPD (He 2024, Zenodo 10043799, CC-B;bipe;bitterpep_gcn;conglb;ibitter_scm;tastepepai"
+YYY,umami,0,3,gcforest;iumami_scm;umami_b4

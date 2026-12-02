@@ -1,0 +1,86 @@
+r00_Abramson | doi:10.1038/s41586-024-07487-w | Abramson | 2024
+r01_Ahmad | G protein-coupled receptors in taste physiology and pharmacology Ahmad | Ahmad | 2020
+r02_Ahmad | Activation of the calcium-sensing receptor by glutathione maillard products: Implications for kokumi sensation Ahmad | Ahmad | 2025
+r03_Ahmad | Investigation of free amino acids in lactic acid bacteria fermented milk and their ability to activate the calcium sensing receptor Ahmad | Ahmad | 2023
+r04_Angelopoulos | doi:10.1561/9781638281597 | Angelopoulos | 2023
+r05_Bernett | doi:10.1038/s41592-024-02362-y | Bernett | 2024
+r06_Charoenkwan | doi:10.1021/acs.jcim.0c00707 | Charoenkwan | 2020
+r07_Charoenkwan | doi:10.1016/j.ygeno.2020.03.019 | Charoenkwan | 2020
+r08_Charoenkwan | doi:10.3390/ijms222313124 | Charoenkwan | 2021
+r09_Charoenkwan | doi:10.3390/ijms22168958 | Charoenkwan | 2021
+r10_Charoenkwan | doi:10.1093/bioinformatics/btab133 | Charoenkwan | 2021
+r11_Chen | SaltyMeta: A curated benchmark and protein language model-informed web tool for salty peptide prediction Chen | Chen | 2026
+r12_Clemente | doi:10.1016/S0924-2244(01)00007-3 | Clemente | 2000
+r13_Dunkel | doi:10.1021/jf071276u | Dunkel | 2007
+r14_Elnaggar | doi:10.1109/TPAMI.2021.3095381 | Elnaggar | 2022
+r15_Francoeur | doi:10.1021/acs.jcim.0c00411 | Francoeur | 2020
+r16_Gao | doi:10.1038/s41586-021-03691-0 | Gao | 2021
+r17_Gasteiger | doi:10.1385/1-59259-890-0:571 | Gasteiger | 2005
+r18_Geng | doi:10.7554/eLife.13662 | Geng | 2016
+r19_Guo | On calibration of modern neural networks Guo | Guo | 2017
+r20_Gunning | doi:10.1016/j.crfs.2025.101127 | Gunning | 2025
+r21_He | doi:10.1021/acs.jcim.3c01728 | He | 2024
+r22_Ibrahem | doi:10.3389/fmolb.2024.1444457 | Ibrahem | 2025
+r23_Ito | Identification of the glutaminase genes of Aspergillus sojae involved in glutamate production during soy sauce fermentation Ito | Ito | 2013
+r24_Jiang | doi:10.3390/foods11223742 | Jiang | 2022
+r25_Jiang | doi:10.3390/foods12071498 | Jiang | 2023
+r26_Jumper | doi:10.1038/s41586-021-03819-2 | Jumper | 2021
+r27_Juen | doi:10.1016/j.cell.2025.04.021 | Juen | 2025
+r28_Kapoor | doi:10.1016/j.patter.2023.100804 | Kapoor | 2023
+r29_Kim | Objective measurements associated with the preferred eating qualities of fermented salamis Kim | Kim | 2021
+r30_Kim | doi:10.1021/jf062422j | Kim | 2006
+r31_Kim | doi:10.1038/s41586-024-07253-y | Kim | 2024
+r32_Kim | Protecting kokumi activity of meat hydrolysates: effects of Maillard reaction on calcium-sensing receptor activation during heating Kim | Kim | 2026
+r33_Kim | Generation and identification of kokumi compounds and their validation by taste-receptor assay: An example with dry-cured lamb meat Kim | Kim | 2022
+r34_Lacroix | doi:10.1016/j.jff.2012.01.008 | Lacroix | 2012
+r35_Lei | doi:10.1080/01621459.2017.1307116 | Lei | 2018
+r36_Li | doi:10.1080/10408398.2020.1837726 | Li | 2020
+r37_Li | doi:10.1073/pnas.072090199 | Li | 2002
+r38_Lin | doi:10.1126/science.ade2574 | Lin | 2023
+r39_Liu | doi:10.3390/ijms25189844 | Liu | 2024
+r40_Lv | doi:10.1016/j.jmb.2025.169005 | Lv | 2025
+r41_Maehashi | doi:10.1016/j.bbrc.2007.11.070 | Maehashi | 2008
+r42_Maes | Peptide profiling to predict bitterness in fermented milk from different bacterial cultures and relationship with human bitter taste receptor activation Maes | Maes | 2025
+r43_Maruyama | doi:10.1371/journal.pone.0034489 | Maruyama | 2012
+r44_McNutt | doi:10.1186/s13321-021-00522-2 | McNutt | 2021
+r45_Mei | doi:10.3390/foods14234057 | Mei | 2025
+r46_Meyerhof | doi:10.1093/chemse/bjp092 | Meyerhof | 2009
+r47_Minkiewicz | doi:10.3390/ijms20235978 | Minkiewicz | 2019
+r48_Mirzapour-Kouhdasht | doi:10.1038/s41538-023-00198-y | Mirzapour-Kouhdasht | 2023
+r49_Morris | doi:10.1002/jcc.21256 | Morris | 2009
+r50_Nelson | doi:10.1038/nature726 | Nelson | 2002
+r51_Ney | doi:10.1021/bk-1979-0115.ch006 | Ney | 1979
+r52_Nguyen | doi:10.1186/s13321-025-01078-1 | Nguyen | 2025
+r53_Niculescu-Mizil | doi:10.1145/1102351.1102430 | Niculescu-Mizil | 2005
+r54_Nuemket | doi:10.1038/ncomms15530 | Nuemket | 2017
+r55_Ohsu | doi:10.1074/jbc.m109.029165 | Ohsu | 2010
+r56_Olsen | doi:10.1074/mcp.t400003-mcp200 | Olsen | 2004
+r57_Pallante | doi:10.1038/s41598-022-25935-3 | Pallante | 2022
+r58_Pantsar | doi:10.3390/molecules23081899 | Pantsar | 2018
+r59_Passaro | doi:10.1101/2025.06.14.659707 | Passaro | 2025
+r60_Pei | doi:10.18653/v1/2024.findings-acl.71 | Pei | 2024
+r61_Qi | doi:10.1111/1541-4337.12916 | Qi | 2022
+r62_Quiroga | doi:10.1371/journal.pone.0155183 | Quiroga | 2016
+r63_Rathore | doi:10.1016/j.compbiomed.2024.108926 | Rathore | 2024
+r64_Rawlings | doi:10.1093/nar/gkx1134 | Rawlings | 2017
+r65_Rives | doi:10.1073/pnas.2016239118 | Rives | 2021
+r66_Saha | doi:10.1016/S0734-9750(01)00070-2 | Saha | 2001
+r67_Sakai | Umami and saltiness enhancements of textured pea proteins by combining protease-and glutaminase-catalyzed reactions Sakai | Sakai | 2025
+r68_Sakai | Glutamic acid production methods by protease and protein-glutaminase for plant-based meat analog patties Sakai | Sakai | 2025
+r69_Shewry | doi:10.2307/3870049 | Shewry | 1995
+r70_Shen | doi:10.1016/j.fochx.2025.102544 | Shen | 2025
+r71_Shi | doi:10.1038/s41586-025-09302-6 | Shi | 2025
+r72_Song | doi:10.1371/journal.pone.0050300 | Song | 2012
+r73_Tamura | doi:10.1080/00021369.1989.10869317 | Tamura | 1989
+r74_Tavano | doi:10.1016/j.molcatb.2013.01.011 | Tavano | 2013
+r75_The | doi:10.1093/nar/gkac1052 | The | 2022
+r76_Toelstede | doi:10.1021/jf900280j | Toelstede | 2009
+r77_Trott | doi:10.1002/jcc.21334 | Trott | 2009
+r78_Varadi | doi:10.1093/nar/gkab1061 | Varadi | 2021
+r79_Walsh | doi:10.1038/s41592-021-01205-4 | Walsh | 2021
+r80_Xia | doi:10.1016/j.lwt.2022.113228 | Xia | 2022
+r81_Yamasaki | doi:10.1080/00021369.1978.10863242 | Yamasaki | 1978
+r82_Yue | doi:10.1371/journal.pcbi.1013602 | Yue | 2025
+r83_Zhang | doi:10.1073/pnas.0810174106 | Zhang | 2008
+r84_Zhang | PepBenchmark: A standardized benchmark for peptide machine learning Zhang | Zhang | 2026
+r85_Zhang | doi:10.1111/1750-3841.13576 | Zhang | 2016

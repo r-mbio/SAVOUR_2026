@@ -1,0 +1,28 @@
+# Environment of the last full run (no host or user names)
+python 3.12.10 on Linux 6.8.0-139-generic (x86_64)
+git commit 0bb0715 on 2026-11-16
+gpu: NVIDIA H100 NVL, 570.172.08
+
+packages:
+  numpy==2.4.2
+  scipy==1.17.1
+  pandas==2.3.3
+  scikit-learn==1.7.2
+  joblib==1.5.3
+  torch==2.10.0
+  rdkit==2026.3.3
+  fastapi==0.128.8
+  uvicorn==installed, version not reported
+  pydantic==2.12.5
+  pydantic-settings==2.14.0
+  jinja2==3.1.6
+  matplotlib==3.11.1
+  networkx==3.6.1
+  fair-esm==2.0.0
+  transformers==5.5.4
+  biopython==1.86
+  botorch==not installed
+  gpytorch==not installed
+  pytest==8.4.2
+
+external tools: gnina: not found, chromium: found, pdftotext: found

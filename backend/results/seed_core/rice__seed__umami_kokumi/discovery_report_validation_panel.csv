@@ -1,0 +1,25 @@
+role,sequence,mw_da,rank,predicted_target,predicted_bitter,rationale
+candidate,DER,418.39,1,0.7189,0.1438,top-ranked
+candidate,DGEGEA,576.41,2,0.6729,0.1693,top-ranked
+candidate,TEA,319.3,3,0.6539,0.1404,top-ranked
+candidate,EGDA,390.29,4,0.679,0.1697,top-ranked
+candidate,EDR,418.39,5,0.7262,0.1779,top-ranked
+candidate,ESV,333.33,6,0.7813,0.189,top-ranked
+candidate,TSE,335.3,7,0.6628,0.1566,top-ranked
+candidate,DEAA,404.35,8,0.61,0.1568,top-ranked
+candidate,DSE,349.28,9,0.6774,0.1673,top-ranked
+candidate,SEE,363.31,10,0.8193,0.209,top-ranked
+rank-spread control,ESLA,418.42,11,0.628,0.1757,mid/low-ranked among passing peptides (tests whether the ranking carries signal)
+rank-spread control,EVGHGD,612.5,14,0.5508,0.1862,mid/low-ranked among passing peptides (tests whether the ranking carries signal)
+rank-spread control,DEK,390.38,17,0.6827,0.1902,mid/low-ranked among passing peptides (tests whether the ranking carries signal)
+rank-spread control,DADE,448.36,20,0.6898,0.2212,mid/low-ranked among passing peptides (tests whether the ranking carries signal)
+scrambled negative,RDE,418.39,,,,composition-matched scramble of DER (sequence-specificity control)
+scrambled negative,GAEEDG,576.41,,,,composition-matched scramble of DGEGEA (sequence-specificity control)
+scrambled negative,ATE,319.3,,,,composition-matched scramble of TEA (sequence-specificity control)
+scrambled negative,ADEG,390.29,,,,composition-matched scramble of EGDA (sequence-specificity control)
+scrambled negative,ERD,418.39,,,,composition-matched scramble of EDR (sequence-specificity control)
+literature positive,EEE,405.35,,,,"recorded as a umami peptide in 8 curated tables, citing Yamaguchi1998; the tables list many of the same peptides, so this is one line of evidence, not several. Check it against its source before using it as a positive control"
+literature positive,AEA,289.27,,,,"recorded as a umami peptide in 8 curated tables, with no paper named in our data; the tables list many of the same peptides, so this is one line of evidence, not several. Check it against its source before using it as a positive control"
+literature positive,DED,377.29,,,,"recorded as a umami peptide in 8 curated tables, with no paper named in our data; the tables list many of the same peptides, so this is one line of evidence, not several. Check it against its source before using it as a positive control"
+bitter counter-screen,PFP,359.41,,,,recorded as bitter in 10 curated tables (tables that list many of the same peptides): positive control for the T2R cells; check the source before relying on it
+bitter counter-screen,VVV,315.41,,,,recorded as bitter in 10 curated tables (tables that list many of the same peptides): positive control for the T2R cells; check the source before relying on it

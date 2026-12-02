@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Free disk space (the default runner is nearly full once PyTorch is installed)
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+      - name: Install CPU-only PyTorch first so the CUDA wheels are never downloaded
+        run: pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r backend/requirements.txt pytest
+        env: {PIP_EXTRA_INDEX_URL: "https://download.pytorch.org/whl/cpu"}
+      - run: python paper_peptides/build_all.py
+      - run: cd backend && python -m pytest tests/test_paper_peptides_build.py -q

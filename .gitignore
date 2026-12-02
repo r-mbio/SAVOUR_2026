@@ -1,0 +1,9 @@
+__pycache__/
+
+# local hand-off folder for the experiment team; not part of the repository
+usb/
+
+# Third-party material that is not ours to redistribute (kept on disk locally; see docs/RELEASE_CHECKLIST.md)
+backend/data/ci3c01728_si_001*.xlsx
+backend/data/peptides/supplements/
+backend/data/peptides/external/raw/biopep_*

@@ -1,0 +1,74 @@
+{
+ "receptor": "t1r2_t1r3_human",
+ "pdb": "9UTC",
+ "control_sucralose_redock": {
+  "ok": true,
+  "affinity": -8.63097,
+  "centroid_dev_A": 0.91
+ },
+ "sets": {
+  "sweet vs random": {
+   "n_pos": 40,
+   "n_neg": 40,
+   "components": {
+    "GNINA affinity": {
+     "auc": 0.403,
+     "ci": [
+      0.282,
+      0.53
+     ],
+     "n": 80
+    },
+    "CNN affinity": {
+     "auc": 0.316,
+     "ci": [
+      0.202,
+      0.436
+     ],
+     "n": 80
+    },
+    "length (control)": {
+     "auc": 0.5,
+     "ci": [
+      0.376,
+      0.617
+     ],
+     "n": 80
+    }
+   },
+   "transferred": false
+  },
+  "umami vs random": {
+   "n_pos": 40,
+   "n_neg": 40,
+   "components": {
+    "GNINA affinity": {
+     "auc": 0.488,
+     "ci": [
+      0.366,
+      0.616
+     ],
+     "n": 80
+    },
+    "CNN affinity": {
+     "auc": 0.329,
+     "ci": [
+      0.217,
+      0.454
+     ],
+     "n": 80
+    },
+    "length (control)": {
+     "auc": 0.5,
+     "ci": [
+      0.386,
+      0.62
+     ],
+     "n": 80
+    }
+   },
+   "transferred": true
+  }
+ },
+ "n_failed": 0
+}

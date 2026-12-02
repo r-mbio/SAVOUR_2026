@@ -1,0 +1,3886 @@
+{
+  "target": "umami_kokumi",
+  "taste_weights": {
+    "umami": 0.5,
+    "kokumi": 0.5
+  },
+  "source_name": "pea (seed)",
+  "n_proteins": 27,
+  "n_residues": 8377,
+  "n_candidates": 31947,
+  "n_deep_scored": 400,
+  "n_passing": 180,
+  "scoring_backend": "taste_v2_esm2+rules",
+  "scoring_warnings": [],
+  "peptides": [
+    {
+      "rank": 1,
+      "sequence": "ESEA",
+      "length": 4,
+      "molecular_weight_da": 434.38,
+      "parent_protein": "sp|P05692|LEGJ_PEA",
+      "start": 47,
+      "end": 51,
+      "target_score": 0.6963,
+      "rank_score": 0.9049,
+      "axis_scores": {
+        "umami": 0.5682,
+        "kokumi": 0.8243,
+        "sweet": 1.0,
+        "mouthfulness": 0.283,
+        "meaty": 0.3765,
+        "brothy": 0.4618
+      },
+      "bitter_score": 0.1398,
+      "off_flavour_risk": 0.1398,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.087,
+      "confidence": 0.213,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "papain"
+      ],
+      "release_missed_cleavages": {
+        "papain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9867,
+      "expected_chance_hits": 13.3,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.82, umami 0.57; acidic N-terminus (E); 50% acidic residues; bitter 0.14; released by papain (best papain, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 2,
+      "sequence": "ESENR",
+      "length": 5,
+      "molecular_weight_da": 633.59,
+      "parent_protein": "sp|P02857|LEGA_PEA",
+      "start": 509,
+      "end": 514,
+      "target_score": 0.6264,
+      "rank_score": 0.8962,
+      "axis_scores": {
+        "umami": 0.471,
+        "kokumi": 0.7818,
+        "sweet": 1.0,
+        "mouthfulness": 0.368,
+        "meaty": 0.3367,
+        "brothy": 0.4074
+      },
+      "bitter_score": 0.1546,
+      "off_flavour_risk": 0.1546,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.087,
+      "confidence": 0.206,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "trypsin",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "trypsin": 0,
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0,
+        "bromelain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9899,
+      "expected_chance_hits": 10.1,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.78, umami 0.47; acidic N-terminus (E); bitter 0.15; released by aspergillus_oryzae_protease, bromelain, papain, trypsin (best trypsin, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 3,
+      "sequence": "DER",
+      "length": 3,
+      "molecular_weight_da": 418.39,
+      "parent_protein": "sp|P05692|LEGJ_PEA",
+      "start": 263,
+      "end": 266,
+      "target_score": 0.7189,
+      "rank_score": 0.8934,
+      "axis_scores": {
+        "umami": 0.6792,
+        "kokumi": 0.7585,
+        "sweet": 1.0,
+        "mouthfulness": 0.327,
+        "meaty": 0.3934,
+        "brothy": 0.4953
+      },
+      "bitter_score": 0.1438,
+      "off_flavour_risk": 0.1438,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.089,
+      "confidence": 0.255,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "trypsin",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "trypsin": 0,
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0,
+        "bromelain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9785,
+      "expected_chance_hits": 21.5,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.76, umami 0.68; acidic N-terminus (D); 67% acidic residues; bitter 0.14; released by aspergillus_oryzae_protease, bromelain, papain, trypsin (best trypsin, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 4,
+      "sequence": "EDR",
+      "length": 3,
+      "molecular_weight_da": 418.39,
+      "parent_protein": "sp|P13915|CVCA_PEA",
+      "start": 449,
+      "end": 452,
+      "target_score": 0.7262,
+      "rank_score": 0.868,
+      "axis_scores": {
+        "umami": 0.6137,
+        "kokumi": 0.8387,
+        "sweet": 1.0,
+        "mouthfulness": 0.327,
+        "meaty": 0.3938,
+        "brothy": 0.4858
+      },
+      "bitter_score": 0.1779,
+      "off_flavour_risk": 0.1779,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.089,
+      "confidence": 0.263,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "trypsin",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "trypsin": 0,
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0,
+        "bromelain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9804,
+      "expected_chance_hits": 19.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.84, umami 0.61; acidic N-terminus (E); 67% acidic residues; bitter 0.18; released by aspergillus_oryzae_protease, bromelain, papain, trypsin (best trypsin, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 5,
+      "sequence": "ESV",
+      "length": 3,
+      "molecular_weight_da": 333.33,
+      "parent_protein": "sp|P09918|LOX3_PEA",
+      "start": 291,
+      "end": 294,
+      "target_score": 0.7813,
+      "rank_score": 0.8674,
+      "axis_scores": {
+        "umami": 0.6561,
+        "kokumi": 0.9064,
+        "sweet": 0.884,
+        "mouthfulness": 0.27,
+        "meaty": 0.4234,
+        "brothy": 0.5219
+      },
+      "bitter_score": 0.189,
+      "off_flavour_risk": 0.189,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.089,
+      "confidence": 0.241,
+      "evidence": "literature",
+      "known_labels": [
+        "umami"
+      ],
+      "references": [
+        "gcforest;tastedb_b3;tastepepai"
+      ],
+      "releasing_enzymes": [
+        "papain",
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "papain": 0,
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9886,
+      "expected_chance_hits": 11.4,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.91, umami 0.66; acidic N-terminus (E); bitter 0.19; released by ficin, papain (best papain, 0 missed); literature: umami",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree)."
+      ]
+    },
+    {
+      "rank": 6,
+      "sequence": "DEDE",
+      "length": 4,
+      "molecular_weight_da": 506.4,
+      "parent_protein": "sp|P02857|LEGA_PEA",
+      "start": 273,
+      "end": 277,
+      "target_score": 0.824,
+      "rank_score": 0.8578,
+      "axis_scores": {
+        "umami": 0.8795,
+        "kokumi": 0.7685,
+        "sweet": 1.0,
+        "mouthfulness": 0.188,
+        "meaty": 0.456,
+        "brothy": 0.5879
+      },
+      "bitter_score": 0.2145,
+      "off_flavour_risk": 0.2145,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -4.086,
+      "confidence": 0.239,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9994,
+      "expected_chance_hits": 0.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: umami 0.88, kokumi 0.77; acidic N-terminus (D); 100% acidic residues; bitter 0.21; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 7,
+      "sequence": "SEE",
+      "length": 3,
+      "molecular_weight_da": 363.31,
+      "parent_protein": "sp|P05692|LEGJ_PEA",
+      "start": 226,
+      "end": 229,
+      "target_score": 0.8193,
+      "rank_score": 0.8571,
+      "axis_scores": {
+        "umami": 0.8366,
+        "kokumi": 0.802,
+        "sweet": 1.0,
+        "mouthfulness": 0.274,
+        "meaty": 0.4515,
+        "brothy": 0.577
+      },
+      "bitter_score": 0.209,
+      "off_flavour_risk": 0.209,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.087,
+      "confidence": 0.222,
+      "evidence": "literature",
+      "known_labels": [
+        "umami"
+      ],
+      "references": [
+        "gcforest;iumami_scm;tastedb_b3;tastepepai;umami_b4"
+      ],
+      "releasing_enzymes": [
+        "alcalase",
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "alcalase": 1,
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9943,
+      "expected_chance_hits": 5.7,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: umami 0.84, kokumi 0.80; 67% acidic residues; bitter 0.21; released by alcalase, ficin (best alcalase, 1 missed); literature: umami",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree)."
+      ]
+    },
+    {
+      "rank": 8,
+      "sequence": "EAEA",
+      "length": 4,
+      "molecular_weight_da": 418.38,
+      "parent_protein": "sp|O82711|PIP22_PEA",
+      "start": 203,
+      "end": 207,
+      "target_score": 0.6751,
+      "rank_score": 0.8556,
+      "axis_scores": {
+        "umami": 0.5447,
+        "kokumi": 0.8055,
+        "sweet": 1.0,
+        "mouthfulness": 0.314,
+        "meaty": 0.3648,
+        "brothy": 0.4465
+      },
+      "bitter_score": 0.1919,
+      "off_flavour_risk": 0.1919,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.087,
+      "confidence": 0.179,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "papain"
+      ],
+      "release_missed_cleavages": {
+        "papain": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9791,
+      "expected_chance_hits": 20.9,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.81, umami 0.54; acidic N-terminus (E); 50% acidic residues; bitter 0.19; released by papain (best papain, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 9,
+      "sequence": "EDKKE",
+      "length": 5,
+      "molecular_weight_da": 647.66,
+      "parent_protein": "sp|P02857|LEGA_PEA",
+      "start": 312,
+      "end": 317,
+      "target_score": 0.5966,
+      "rank_score": 0.8541,
+      "axis_scores": {
+        "umami": 0.5126,
+        "kokumi": 0.6806,
+        "sweet": 0.946,
+        "mouthfulness": 0.284,
+        "meaty": 0.3239,
+        "brothy": 0.4008
+      },
+      "bitter_score": 0.1937,
+      "off_flavour_risk": 0.1937,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.087,
+      "confidence": 0.171,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9791,
+      "expected_chance_hits": 20.9,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.68, umami 0.51; acidic N-terminus (E); 60% acidic residues; bitter 0.19; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 10,
+      "sequence": "DEEWR",
+      "length": 5,
+      "molecular_weight_da": 733.71,
+      "parent_protein": "sp|P13919|CVCB_PEA",
+      "start": 151,
+      "end": 156,
+      "target_score": 0.731,
+      "rank_score": 0.845,
+      "axis_scores": {
+        "umami": 0.6445,
+        "kokumi": 0.8175,
+        "sweet": 0.898,
+        "mouthfulness": 0.275,
+        "meaty": 0.4877,
+        "brothy": 0.4944
+      },
+      "bitter_score": 0.2289,
+      "off_flavour_risk": 0.2289,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.087,
+      "confidence": 0.254,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "papain"
+      ],
+      "release_missed_cleavages": {
+        "papain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9981,
+      "expected_chance_hits": 1.9,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.82, umami 0.64; acidic N-terminus (D); 60% acidic residues; bitter 0.23; released by papain (best papain, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 11,
+      "sequence": "DEGSE",
+      "length": 5,
+      "molecular_weight_da": 535.4,
+      "parent_protein": "sp|P13915|CVCA_PEA",
+      "start": 30,
+      "end": 35,
+      "target_score": 0.6672,
+      "rank_score": 0.8449,
+      "axis_scores": {
+        "umami": 0.5529,
+        "kokumi": 0.7814,
+        "sweet": 1.0,
+        "mouthfulness": 0.32,
+        "meaty": 0.3612,
+        "brothy": 0.4442
+      },
+      "bitter_score": 0.2211,
+      "off_flavour_risk": 0.2211,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -3.087,
+      "confidence": 0.154,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9918,
+      "expected_chance_hits": 8.2,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.78, umami 0.55; acidic N-terminus (D); 60% acidic residues; bitter 0.22; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 12,
+      "sequence": "TSDE",
+      "length": 4,
+      "molecular_weight_da": 450.38,
+      "parent_protein": "sp|P09918|LOX3_PEA",
+      "start": 656,
+      "end": 660,
+      "target_score": 0.5477,
+      "rank_score": 0.8444,
+      "axis_scores": {
+        "umami": 0.5167,
+        "kokumi": 0.5788,
+        "sweet": 1.0,
+        "mouthfulness": 0.235,
+        "meaty": 0.2997,
+        "brothy": 0.3772
+      },
+      "bitter_score": 0.1243,
+      "off_flavour_risk": 0.1243,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.089,
+      "confidence": 0.311,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin",
+        "alcalase"
+      ],
+      "release_missed_cleavages": {
+        "alcalase": 1,
+        "ficin": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9138,
+      "expected_chance_hits": 86.2,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.58, umami 0.52; 50% acidic residues; bitter 0.12; released by alcalase, ficin (best ficin, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 13,
+      "sequence": "DEA",
+      "length": 3,
+      "molecular_weight_da": 333.28,
+      "parent_protein": "sp|O82711|PIP22_PEA",
+      "start": 183,
+      "end": 186,
+      "target_score": 0.7022,
+      "rank_score": 0.8417,
+      "axis_scores": {
+        "umami": 0.6461,
+        "kokumi": 0.7584,
+        "sweet": 1.0,
+        "mouthfulness": 0.232,
+        "meaty": 0.3834,
+        "brothy": 0.4803
+      },
+      "bitter_score": 0.2013,
+      "off_flavour_risk": 0.2013,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.089,
+      "confidence": 0.165,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0,
+        "bromelain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9728,
+      "expected_chance_hits": 27.2,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.76, umami 0.65; acidic N-terminus (D); 67% acidic residues; bitter 0.20; released by aspergillus_oryzae_protease, bromelain, papain (best papain, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 14,
+      "sequence": "DDEE",
+      "length": 4,
+      "molecular_weight_da": 506.4,
+      "parent_protein": "sp|P13915|CVCA_PEA",
+      "start": 257,
+      "end": 261,
+      "target_score": 0.8399,
+      "rank_score": 0.8413,
+      "axis_scores": {
+        "umami": 0.903,
+        "kokumi": 0.7768,
+        "sweet": 1.0,
+        "mouthfulness": 0.188,
+        "meaty": 0.5776,
+        "brothy": 0.6005
+      },
+      "bitter_score": 0.2351,
+      "off_flavour_risk": 0.2351,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -4.086,
+      "confidence": 0.222,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9994,
+      "expected_chance_hits": 0.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: umami 0.90, kokumi 0.78; acidic N-terminus (D); 100% acidic residues; bitter 0.24; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 15,
+      "sequence": "ETRDR",
+      "length": 5,
+      "molecular_weight_da": 675.67,
+      "parent_protein": "sp|P13918|VCLC_PEA",
+      "start": 450,
+      "end": 455,
+      "target_score": 0.5351,
+      "rank_score": 0.8398,
+      "axis_scores": {
+        "umami": 0.3217,
+        "kokumi": 0.7485,
+        "sweet": 0.914,
+        "mouthfulness": 0.288,
+        "meaty": 0.2836,
+        "brothy": 0.3319
+      },
+      "bitter_score": 0.1633,
+      "off_flavour_risk": 0.1633,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -0.089,
+      "confidence": 0.22,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "trypsin",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "trypsin": 1,
+        "papain": 1,
+        "aspergillus_oryzae_protease": 1,
+        "bromelain": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9404,
+      "expected_chance_hits": 59.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.75, umami 0.32; acidic N-terminus (E); bitter 0.16; released by aspergillus_oryzae_protease, bromelain, papain, trypsin (best trypsin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 16,
+      "sequence": "EEESQR",
+      "length": 6,
+      "molecular_weight_da": 776.73,
+      "parent_protein": "sp|P13915|CVCA_PEA",
+      "start": 552,
+      "end": 558,
+      "target_score": 0.6917,
+      "rank_score": 0.8376,
+      "axis_scores": {
+        "umami": 0.5808,
+        "kokumi": 0.8025,
+        "sweet": 1.0,
+        "mouthfulness": 0.319,
+        "meaty": 0.4499,
+        "brothy": 0.462
+      },
+      "bitter_score": 0.2334,
+      "off_flavour_risk": 0.2334,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.085,
+      "confidence": 0.151,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "trypsin",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "bromelain"
+      ],
+      "release_missed_cleavages": {
+        "trypsin": 0,
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0,
+        "bromelain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9943,
+      "expected_chance_hits": 5.7,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.80, umami 0.58; acidic N-terminus (E); 50% acidic residues; bitter 0.23; released by aspergillus_oryzae_protease, bromelain, papain, trypsin (best trypsin, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 17,
+      "sequence": "EDDE",
+      "length": 4,
+      "molecular_weight_da": 506.4,
+      "parent_protein": "sp|P13918|VCLC_PEA",
+      "start": 335,
+      "end": 339,
+      "target_score": 0.8418,
+      "rank_score": 0.8374,
+      "axis_scores": {
+        "umami": 0.889,
+        "kokumi": 0.7947,
+        "sweet": 1.0,
+        "mouthfulness": 0.188,
+        "meaty": 0.4654,
+        "brothy": 0.5987
+      },
+      "bitter_score": 0.2399,
+      "off_flavour_risk": 0.2399,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -4.086,
+      "confidence": 0.221,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": true,
+      "background_percentile": 0.9994,
+      "expected_chance_hits": 0.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: umami 0.89, kokumi 0.79; acidic N-terminus (E); 100% acidic residues; bitter 0.24; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 18,
+      "sequence": "ASDE",
+      "length": 4,
+      "molecular_weight_da": 420.35,
+      "parent_protein": "sp|P09918|LOX3_PEA",
+      "start": 780,
+      "end": 784,
+      "target_score": 0.6045,
+      "rank_score": 0.8373,
+      "axis_scores": {
+        "umami": 0.6444,
+        "kokumi": 0.5647,
+        "sweet": 1.0,
+        "mouthfulness": 0.134,
+        "meaty": 0.3345,
+        "brothy": 0.4312
+      },
+      "bitter_score": 0.183,
+      "off_flavour_risk": 0.183,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.089,
+      "confidence": 0.242,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "neutrase"
+      ],
+      "release_missed_cleavages": {
+        "neutrase": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9537,
+      "expected_chance_hits": 46.3,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: umami 0.64, kokumi 0.56; 50% acidic residues; bitter 0.18; released by neutrase (best neutrase, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 19,
+      "sequence": "EGTA",
+      "length": 4,
+      "molecular_weight_da": 376.31,
+      "parent_protein": "sp|P14856|LOX2_PEA",
+      "start": 743,
+      "end": 747,
+      "target_score": 0.5786,
+      "rank_score": 0.8371,
+      "axis_scores": {
+        "umami": 0.3318,
+        "kokumi": 0.8254,
+        "sweet": 1.0,
+        "mouthfulness": 0.411,
+        "meaty": 0.3059,
+        "brothy": 0.3557
+      },
+      "bitter_score": 0.1635,
+      "off_flavour_risk": 0.1635,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.089,
+      "confidence": 0.186,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "alcalase"
+      ],
+      "release_missed_cleavages": {
+        "alcalase": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9379,
+      "expected_chance_hits": 62.1,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.83, umami 0.33; acidic N-terminus (E); bitter 0.16; released by alcalase (best alcalase, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 20,
+      "sequence": "EWDHE",
+      "length": 5,
+      "molecular_weight_da": 714.67,
+      "parent_protein": "sp|P14856|LOX2_PEA",
+      "start": 111,
+      "end": 116,
+      "target_score": 0.7241,
+      "rank_score": 0.836,
+      "axis_scores": {
+        "umami": 0.6706,
+        "kokumi": 0.7777,
+        "sweet": 0.877,
+        "mouthfulness": 0.226,
+        "meaty": 0.3956,
+        "brothy": 0.4962
+      },
+      "bitter_score": 0.2401,
+      "off_flavour_risk": 0.2401,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.996,
+      "confidence": 0.229,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9981,
+      "expected_chance_hits": 1.9,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.78, umami 0.67; acidic N-terminus (E); 60% acidic residues; bitter 0.24; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 21,
+      "sequence": "DVGE",
+      "length": 4,
+      "molecular_weight_da": 418.35,
+      "parent_protein": "sp|P56679|IBBB_PEA",
+      "start": 25,
+      "end": 29,
+      "target_score": 0.7333,
+      "rank_score": 0.835,
+      "axis_scores": {
+        "umami": 0.6233,
+        "kokumi": 0.8432,
+        "sweet": 0.939,
+        "mouthfulness": 0.288,
+        "meaty": 0.3978,
+        "brothy": 0.4913
+      },
+      "bitter_score": 0.2343,
+      "off_flavour_risk": 0.2343,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.089,
+      "confidence": 0.171,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9924,
+      "expected_chance_hits": 7.6,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.84, umami 0.62; acidic N-terminus (D); 50% acidic residues; bitter 0.23; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 22,
+      "sequence": "DEGV",
+      "length": 4,
+      "molecular_weight_da": 418.35,
+      "parent_protein": "sp|P14856|LOX2_PEA",
+      "start": 495,
+      "end": 499,
+      "target_score": 0.7094,
+      "rank_score": 0.8293,
+      "axis_scores": {
+        "umami": 0.5839,
+        "kokumi": 0.8349,
+        "sweet": 0.939,
+        "mouthfulness": 0.207,
+        "meaty": 0.3839,
+        "brothy": 0.4715
+      },
+      "bitter_score": 0.2366,
+      "off_flavour_risk": 0.2366,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -2.089,
+      "confidence": 0.171,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "papain"
+      ],
+      "release_missed_cleavages": {
+        "papain": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9886,
+      "expected_chance_hits": 11.4,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.83, umami 0.58; acidic N-terminus (D); 50% acidic residues; bitter 0.24; released by papain (best papain, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 23,
+      "sequence": "EKE",
+      "length": 3,
+      "molecular_weight_da": 404.41,
+      "parent_protein": "sp|P05692|LEGJ_PEA",
+      "start": 287,
+      "end": 290,
+      "target_score": 0.7514,
+      "rank_score": 0.829,
+      "axis_scores": {
+        "umami": 0.6047,
+        "kokumi": 0.898,
+        "sweet": 0.98,
+        "mouthfulness": 0.42,
+        "meaty": 0.4059,
+        "brothy": 0.4966
+      },
+      "bitter_score": 0.2315,
+      "off_flavour_risk": 0.2315,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.088,
+      "confidence": 0.199,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "ficin"
+      ],
+      "release_missed_cleavages": {
+        "ficin": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9842,
+      "expected_chance_hits": 15.8,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.90, umami 0.60; acidic N-terminus (E); 67% acidic residues; bitter 0.23; released by ficin (best ficin, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 24,
+      "sequence": "ETSK",
+      "length": 4,
+      "molecular_weight_da": 463.47,
+      "parent_protein": "sp|P02854|VCLB_PEA",
+      "start": 329,
+      "end": 333,
+      "target_score": 0.5396,
+      "rank_score": 0.8289,
+      "axis_scores": {
+        "umami": 0.2949,
+        "kokumi": 0.7842,
+        "sweet": 0.937,
+        "mouthfulness": 0.288,
+        "meaty": 0.2845,
+        "brothy": 0.3288
+      },
+      "bitter_score": 0.1302,
+      "off_flavour_risk": 0.1302,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -0.089,
+      "confidence": 0.26,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "alcalase"
+      ],
+      "release_missed_cleavages": {
+        "alcalase": 1
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.903,
+      "expected_chance_hits": 97.0,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.78, umami 0.29; acidic N-terminus (E); bitter 0.13; released by alcalase (best alcalase, 1 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    },
+    {
+      "rank": 25,
+      "sequence": "ESA",
+      "length": 3,
+      "molecular_weight_da": 305.27,
+      "parent_protein": "sp|P14856|LOX2_PEA",
+      "start": 103,
+      "end": 106,
+      "target_score": 0.6004,
+      "rank_score": 0.8268,
+      "axis_scores": {
+        "umami": 0.3809,
+        "kokumi": 0.8199,
+        "sweet": 1.0,
+        "mouthfulness": 0.522,
+        "meaty": 0.3192,
+        "brothy": 0.3764
+      },
+      "bitter_score": 0.1566,
+      "off_flavour_risk": 0.1566,
+      "toxicity_risk": 0.0,
+      "allergen_match": false,
+      "allergen_motifs": [],
+      "net_charge_ph7": -1.089,
+      "confidence": 0.175,
+      "evidence": "predicted",
+      "known_labels": [],
+      "references": [],
+      "releasing_enzymes": [
+        "bromelain",
+        "papain",
+        "aspergillus_oryzae_protease",
+        "alcalase"
+      ],
+      "release_missed_cleavages": {
+        "bromelain": 0,
+        "alcalase": 1,
+        "papain": 0,
+        "aspergillus_oryzae_protease": 0
+      },
+      "releasing_cascades": [],
+      "route": "enzymatic",
+      "pareto_optimal": false,
+      "background_percentile": 0.9221,
+      "expected_chance_hits": 77.9,
+      "docking": null,
+      "scoring_tier": "deep",
+      "rationale": "drivers: kokumi 0.82, umami 0.38; acidic N-terminus (E); bitter 0.16; released by alcalase, aspergillus_oryzae_protease, bromelain, papain (best bromelain, 0 missed)",
+      "warnings": [
+        "Low model confidence (rules-based or models disagree).",
+        "No literature match: prediction only."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "reason": "not distinguishable from random protein fragments",
+      "count": 99,
+      "examples": [
+        "DD",
+        "DNE",
+        "END",
+        "DQIE"
+      ]
+    },
+    {
+      "reason": "too bitter",
+      "count": 75,
+      "examples": [
+        "EIE",
+        "EPD",
+        "EPQE",
+        "EWE"
+      ]
+    },
+    {
+      "reason": "reported bitter in literature",
+      "count": 26,
+      "examples": [
+        "DV",
+        "LD",
+        "DR",
+        "IE"
+      ]
+    },
+    {
+      "reason": "target taste score below minimum",
+      "count": 18,
+      "examples": [
+        "DND",
+        "NED",
+        "EGDIIA",
+        "DSINA"
+      ]
+    },
+    {
+      "reason": "off-flavour risk",
+      "count": 2,
+      "examples": [
+        "VC",
+        "CE"
+      ]
+    },
+    {
+      "reason": "not promoted to the deep tier (low rule-tier prior for this target)",
+      "count": 31547,
+      "examples": []
+    }
+  ],
+  "processes": [
+    {
+      "rank": 1,
+      "enzymes": [
+        "papain"
+      ],
+      "condition": {
+        "enzyme_sequence": [
+          "papain"
+        ],
+        "mode": "single",
+        "pH": 6.5,
+        "temperature_c": 65.0,
+        "hydrolysis_time_h": 8.0,
+        "step_pH": null,
+        "step_temperature_c": null,
+        "enzyme_substrate_ratio": 1.0,
+        "step_enzyme_substrate_ratio": null,
+        "step_time_h": null,
+        "heat_temperature_c": null,
+        "heat_time_min": null,
+        "water_activity_heat": 0.6,
+        "sugar_type": "none",
+        "sugar_pct": 0.0,
+        "debittering_strategy": "none",
+        "fractionation_cutoff_da": null,
+        "acid_hydrolysis_enabled": false,
+        "glutaminase_enabled": false,
+        "ggt_enabled": false
+      },
+      "metrics": {
+        "target_yield": 0.00547,
+        "n_targets_released": 9,
+        "pool_desirability": 0.1454,
+        "pool_bitter": 0.1779,
+        "pool_toxic_share": 0.0035,
+        "degree_of_hydrolysis": 54.32,
+        "objective": 0.3944,
+        "released_targets": [
+          "EDR",
+          "DEEWR",
+          "ESENR",
+          "ESEA",
+          "DER",
+          "ETRDR",
+          "DEA",
+          "ESV",
+          "EAEA"
+        ],
+        "enzyme_cost_index": 1.0,
+        "max_cost_tier": 1
+      },
+      "debittering_note": "No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.18 with this enzyme choice.",
+      "heat_note": "",
+      "off_flavour_notes": [],
+      "rationale": "papain alone (pH 6.5, 65.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 9/15 selected peptides (share of hydrolysate 0.55 %), pool bitterness 0.18, DH \u2248 54 %.",
+      "verified": true,
+      "verified_summary": {
+        "taste_profile": {
+          "kokumi": 0.622,
+          "umami": 0.287,
+          "bitter": 0.358,
+          "sweet": 0.768,
+          "mouthfulness": 0.207,
+          "brothy": 0.1,
+          "roasted": 0.0,
+          "beany": 0.187,
+          "burnt": 0.0
+        },
+        "safety_grade": "B",
+        "safety_blocked": false,
+        "safety_flags": [
+          "Allergenicity screening flag: 62% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment",
+          "22/200 peptides share a contiguous allergen 6-mer or seed motif"
+        ],
+        "block_reasons": [],
+        "degree_of_hydrolysis": 54.32,
+        "targets_present_in_top_200": [
+          "ESENR"
+        ],
+        "scoring_backend": "taste_v2_esm2+rules"
+      },
+      "maillard": null,
+      "step_stats": [
+        {
+          "step": 1,
+          "enzyme": "papain",
+          "n_peptides": 2629,
+          "n_target": 9,
+          "good_share": 0.1489,
+          "bitter_share": 0.1829,
+          "mean_length": 5.47,
+          "step_dh": 54.32,
+          "dh_cumulative": 54.32
+        }
+      ],
+      "design_space": {
+        "delta_pH": [
+          -1.5,
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5
+        ],
+        "delta_T": [
+          -10.0,
+          -5.0,
+          0.0,
+          5.0,
+          10.0
+        ],
+        "ph_temp": [
+          [
+            0.2193,
+            0.2557,
+            0.2882,
+            0.3011,
+            0.2882,
+            0.2557,
+            0.2193
+          ],
+          [
+            0.2512,
+            0.308,
+            0.355,
+            0.3728,
+            0.355,
+            0.308,
+            0.2512
+          ],
+          [
+            0.2723,
+            0.3405,
+            0.394,
+            0.3944,
+            0.394,
+            0.3405,
+            0.2723
+          ],
+          [
+            0.2972,
+            0.3766,
+            0.3944,
+            0.3944,
+            0.3944,
+            0.3766,
+            0.2972
+          ],
+          [
+            0.1841,
+            0.1941,
+            0.2034,
+            0.2073,
+            0.2034,
+            0.1941,
+            0.1841
+          ]
+        ],
+        "times": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          6.0,
+          8.0,
+          12.0
+        ],
+        "es": [
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          6.0,
+          8.0
+        ],
+        "time_es": [
+          [
+            0.2065,
+            0.2266,
+            0.2459,
+            0.2641,
+            0.2981,
+            0.3289,
+            0.3822
+          ],
+          [
+            0.2141,
+            0.2516,
+            0.2856,
+            0.3164,
+            0.3697,
+            0.3944,
+            0.3944
+          ],
+          [
+            0.2266,
+            0.2914,
+            0.3447,
+            0.3694,
+            0.3694,
+            0.3694,
+            0.3694
+          ],
+          [
+            0.2356,
+            0.3197,
+            0.3444,
+            0.3444,
+            0.3444,
+            0.3444,
+            0.3444
+          ],
+          [
+            0.2414,
+            0.3194,
+            0.3194,
+            0.3194,
+            0.3194,
+            0.3194,
+            0.3194
+          ],
+          [
+            0.1914,
+            0.2694,
+            0.2694,
+            0.2694,
+            0.2694,
+            0.2694,
+            0.2694
+          ],
+          [
+            0.1414,
+            0.2194,
+            0.2194,
+            0.2194,
+            0.2194,
+            0.2194,
+            0.2194
+          ]
+        ],
+        "base_objective": 0.3944,
+        "base": {
+          "pH": 6.5,
+          "temperature_c": 65.0,
+          "time_h": 8.0,
+          "es": 1.0
+        }
+      },
+      "recipe": {
+        "recipe_id": "03e5e828-41df-4ac9-88df-9d7761cef696",
+        "recipe_name": "Papain | pH 6.5 | 65.0\u00b0C | 8.0h",
+        "commercial_mode": null,
+        "target_profile": "kokumi_umami_rich",
+        "source_type": "pea",
+        "source_name": "pea (seed)",
+        "steps": [
+          {
+            "step_number": 1,
+            "enzyme_id": "papain",
+            "enzyme_display_name": "Papain (Carica papaya cysteine protease)",
+            "pH": 6.5,
+            "temperature_c": 65.0,
+            "duration_h": 8.0,
+            "enzyme_substrate_ratio_pct": 1.0,
+            "notes": "Endoprotease step"
+          }
+        ],
+        "heat_treatment": null,
+        "sugar_addition": null,
+        "debittering_strategy": "none",
+        "fractionation_cutoff_da": null,
+        "predicted_dh_pct": 54.32,
+        "predicted_taste": {
+          "kokumi": 0.622,
+          "umami": 0.287,
+          "bitter": 0.358,
+          "sweet": 0.768,
+          "kokumi_intensity": 0.622,
+          "umami_intensity": 0.287,
+          "salty_enhancement": 0.0,
+          "mouthfulness": 0.207,
+          "continuity": 0.184,
+          "brothy": 0.1,
+          "roasted": 0.0,
+          "beany": 0.187,
+          "grassy": 0.16,
+          "rancid": 0.12,
+          "nutty": 0.0,
+          "burnt": 0.0,
+          "sulfur": 0.0,
+          "astringent": 0.0,
+          "label": "predicted \u2014 requires sensory panel validation"
+        },
+        "predicted_safety": {
+          "acrylamide_risk": 0.0,
+          "hmf_risk": 0.0,
+          "furfural_risk": 0.0,
+          "cml_age_risk": 0.0,
+          "lysine_retention": 1.0,
+          "mcpd_risk": 0.0,
+          "hca_pah_risk": 0.0,
+          "peptide_toxicity_risk": 0.0,
+          "allergenicity_risk": 0.623,
+          "overall_safety_risk": 0.311,
+          "safety_grade": "B",
+          "safety_flags": [
+            "Allergenicity screening flag: 62% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment",
+            "22/200 peptides share a contiguous allergen 6-mer or seed motif"
+          ],
+          "blocked": false,
+          "block_reasons": [],
+          "label": "screening estimate \u2014 requires validated analytical methods"
+        },
+        "predicted_maillard": {
+          "maillard_desirability": 0.0,
+          "browning_score": 0.0,
+          "amadori_fraction": 0.0,
+          "pyrazine_potential": 0.0,
+          "furan_potential": 0.0,
+          "strecker_potential": 0.0,
+          "acrylamide_risk": 0.0,
+          "hmf_risk": 0.0,
+          "furfural_risk": 0.0,
+          "cml_age_risk": 0.0,
+          "lysine_retention": 1.0,
+          "label": "relative risk score \u2014 not absolute concentration"
+        },
+        "predicted_volatile": {
+          "brothy": 0.1,
+          "meaty": 0.06,
+          "roasted": 0.0,
+          "caramel": 0.038,
+          "malty": 0.0,
+          "nutty": 0.0,
+          "sulfur": 0.0,
+          "burnt": 0.0,
+          "green": 0.06,
+          "beany": 0.16,
+          "rancid": 0.08,
+          "floral": 0.0,
+          "label": "predicted relative intensity \u2014 requires GC-MS validation"
+        },
+        "objective_score": 0.0,
+        "ingredient_grade": "F",
+        "dominant_positive_drivers": [
+          "EV (predicted kokumi, CaSR agonist)",
+          "EA (predicted umami, T1R1/T1R3)"
+        ],
+        "dominant_negative_drivers": [
+          "GF (predicted bitter, Ney-Q rule)",
+          "Safety flag: Allergenicity screening flag: 62% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment"
+        ],
+        "top_kokumi_peptides": [
+          "EV",
+          "TL",
+          "EL",
+          "EY",
+          "NL"
+        ],
+        "top_umami_peptides": [
+          "EA",
+          "DA",
+          "EV",
+          "EN",
+          "DL"
+        ],
+        "top_bitter_peptides": [
+          "GF",
+          "IF",
+          "WL",
+          "IV",
+          "IL"
+        ],
+        "confidence": 0.4,
+        "uncertainty_reason": "Predicted scores; see scoring_backend and the scorecard for model provenance.",
+        "use_case_rationale": "Enzymatic hydrolysis conditions selected by grid optimisation to maximise the target taste profile objective score. All predicted outcomes are relative heuristics requiring experimental validation (sensory panel, LC-MS, safety analytics).",
+        "suggested_dosage_pct": "Application-specific; typically 0.1\u20131.0% in final product (indicative)",
+        "key_risks": [
+          "Predicted scores are heuristic \u2014 sensory validation required before scale-up",
+          "Allergenicity depends on source protein \u2014 declare on label",
+          "Maillard risk increases with heat treatment temperature and reducing sugar content"
+        ],
+        "next_validation_steps": [
+          "Sensory panel: triangle test vs. reference ingredient",
+          "LC-MS: confirm top predicted peptide sequences",
+          "Safety analytics: acrylamide, HMF if heat treatment used"
+        ],
+        "created_at": "2026-10-28T00:57:08.104458Z",
+        "label": "predicted recipe \u2014 all outcomes require experimental validation"
+      },
+      "warnings": []
+    },
+    {
+      "rank": 2,
+      "enzymes": [
+        "papain",
+        "neutrase",
+        "glutaminase"
+      ],
+      "condition": {
+        "enzyme_sequence": [
+          "papain",
+          "neutrase",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "pH": 6.5,
+        "temperature_c": 50.0,
+        "hydrolysis_time_h": 8.0,
+        "step_pH": null,
+        "step_temperature_c": null,
+        "enzyme_substrate_ratio": 1.0,
+        "step_enzyme_substrate_ratio": null,
+        "step_time_h": null,
+        "heat_temperature_c": null,
+        "heat_time_min": null,
+        "water_activity_heat": 0.6,
+        "sugar_type": "none",
+        "sugar_pct": 0.0,
+        "debittering_strategy": "none",
+        "fractionation_cutoff_da": null,
+        "acid_hydrolysis_enabled": false,
+        "glutaminase_enabled": false,
+        "ggt_enabled": false
+      },
+      "metrics": {
+        "target_yield": 0.00761,
+        "n_targets_released": 9,
+        "pool_desirability": 0.2179,
+        "pool_bitter": 0.1272,
+        "pool_toxic_share": 0.0,
+        "degree_of_hydrolysis": 27.73,
+        "objective": 0.442,
+        "released_targets": [
+          "ESENR",
+          "DER",
+          "EDR",
+          "DEEWR",
+          "SEE",
+          "ESEA",
+          "ETRDR",
+          "DEA",
+          "ESV"
+        ],
+        "enzyme_cost_index": 1.67,
+        "max_cost_tier": 2
+      },
+      "debittering_note": "No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.13 with this enzyme choice.",
+      "heat_note": "",
+      "off_flavour_notes": [],
+      "rationale": "one-pot cocktail papain + neutrase + glutaminase (shared pH 6.5, 50.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 9/15 selected peptides (share of hydrolysate 0.76 %), pool bitterness 0.13, DH \u2248 28 %.",
+      "verified": true,
+      "verified_summary": {
+        "taste_profile": {
+          "kokumi": 0.651,
+          "umami": 0.376,
+          "bitter": 0.334,
+          "sweet": 0.901,
+          "mouthfulness": 0.214,
+          "brothy": 0.1,
+          "roasted": 0.0,
+          "beany": 0.187,
+          "burnt": 0.0
+        },
+        "safety_grade": "A",
+        "safety_blocked": false,
+        "safety_flags": [
+          "Allergenicity screening flag: 34% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment",
+          "9/200 peptides share a contiguous allergen 6-mer or seed motif"
+        ],
+        "block_reasons": [],
+        "degree_of_hydrolysis": 27.73,
+        "targets_present_in_top_200": [
+          "EDR",
+          "ESENR"
+        ],
+        "scoring_backend": "taste_v2_esm2+rules"
+      },
+      "maillard": null,
+      "step_stats": [
+        {
+          "step": 1,
+          "enzyme": "papain + neutrase + glutaminase",
+          "n_peptides": 2458,
+          "n_target": 9,
+          "good_share": 0.268,
+          "bitter_share": 0.1337,
+          "mean_length": 4.59,
+          "step_dh": 27.73,
+          "dh_cumulative": 27.73
+        }
+      ],
+      "design_space": null,
+      "recipe": {
+        "recipe_id": "a143c0c0-9515-43fc-a22e-1ceb3097c86e",
+        "recipe_name": "Papain\u2192Neutrase\u2192Glutaminase | pH 6.5 | 50.0\u00b0C | 8.0h",
+        "commercial_mode": null,
+        "target_profile": "kokumi_umami_rich",
+        "source_type": "pea",
+        "source_name": "pea (seed)",
+        "steps": [
+          {
+            "step_number": 1,
+            "enzyme_id": "papain",
+            "enzyme_display_name": "Papain (Carica papaya cysteine protease)",
+            "pH": 6.5,
+            "temperature_c": 50.0,
+            "duration_h": 8.0,
+            "enzyme_substrate_ratio_pct": 0.333,
+            "notes": "Endoprotease step; added together with the other enzymes (one-pot cocktail, shared pH and temperature)"
+          },
+          {
+            "step_number": 2,
+            "enzyme_id": "neutrase",
+            "enzyme_display_name": "Neutrase (Bacillus amyloliquefaciens endoprotease)",
+            "pH": 6.5,
+            "temperature_c": 50.0,
+            "duration_h": 8.0,
+            "enzyme_substrate_ratio_pct": 0.333,
+            "notes": "Endoprotease step; added together with the other enzymes (one-pot cocktail, shared pH and temperature)"
+          },
+          {
+            "step_number": 3,
+            "enzyme_id": "glutaminase",
+            "enzyme_display_name": "Glutaminase (Bacillus subtilis, Gln\u2192Glu conversion)",
+            "pH": 6.5,
+            "temperature_c": 50.0,
+            "duration_h": 8.0,
+            "enzyme_substrate_ratio_pct": 0.333,
+            "notes": "Modifier step (does not cleave peptide bonds); added together with the other enzymes (one-pot cocktail, shared pH and temperature)"
+          }
+        ],
+        "heat_treatment": null,
+        "sugar_addition": null,
+        "debittering_strategy": "none",
+        "fractionation_cutoff_da": null,
+        "predicted_dh_pct": 27.73,
+        "predicted_taste": {
+          "kokumi": 0.651,
+          "umami": 0.376,
+          "bitter": 0.334,
+          "sweet": 0.901,
+          "kokumi_intensity": 0.361,
+          "umami_intensity": 0.209,
+          "salty_enhancement": 0.0,
+          "mouthfulness": 0.214,
+          "continuity": 0.19,
+          "brothy": 0.1,
+          "roasted": 0.0,
+          "beany": 0.187,
+          "grassy": 0.16,
+          "rancid": 0.12,
+          "nutty": 0.0,
+          "burnt": 0.0,
+          "sulfur": 0.0,
+          "astringent": 0.0,
+          "label": "predicted \u2014 requires sensory panel validation"
+        },
+        "predicted_safety": {
+          "acrylamide_risk": 0.0,
+          "hmf_risk": 0.0,
+          "furfural_risk": 0.0,
+          "cml_age_risk": 0.0,
+          "lysine_retention": 1.0,
+          "mcpd_risk": 0.0,
+          "hca_pah_risk": 0.0,
+          "peptide_toxicity_risk": 0.0,
+          "allergenicity_risk": 0.343,
+          "overall_safety_risk": 0.171,
+          "safety_grade": "A",
+          "safety_flags": [
+            "Allergenicity screening flag: 34% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment",
+            "9/200 peptides share a contiguous allergen 6-mer or seed motif"
+          ],
+          "blocked": false,
+          "block_reasons": [],
+          "label": "screening estimate \u2014 requires validated analytical methods"
+        },
+        "predicted_maillard": {
+          "maillard_desirability": 0.0,
+          "browning_score": 0.0,
+          "amadori_fraction": 0.0,
+          "pyrazine_potential": 0.0,
+          "furan_potential": 0.0,
+          "strecker_potential": 0.0,
+          "acrylamide_risk": 0.0,
+          "hmf_risk": 0.0,
+          "furfural_risk": 0.0,
+          "cml_age_risk": 0.0,
+          "lysine_retention": 1.0,
+          "label": "relative risk score \u2014 not absolute concentration"
+        },
+        "predicted_volatile": {
+          "brothy": 0.1,
+          "meaty": 0.06,
+          "roasted": 0.0,
+          "caramel": 0.004,
+          "malty": 0.0,
+          "nutty": 0.0,
+          "sulfur": 0.0,
+          "burnt": 0.0,
+          "green": 0.06,
+          "beany": 0.16,
+          "rancid": 0.08,
+          "floral": 0.0,
+          "label": "predicted relative intensity \u2014 requires GC-MS validation"
+        },
+        "objective_score": 0.003,
+        "ingredient_grade": "F",
+        "dominant_positive_drivers": [
+          "ET (predicted kokumi, CaSR agonist)",
+          "DE (predicted umami, T1R1/T1R3)"
+        ],
+        "dominant_negative_drivers": [
+          "GPPGGG (predicted bitter, Ney-Q rule)",
+          "Safety flag: Allergenicity screening flag: 34% of screenable peptide mass shares a contiguous allergen 6-mer; declare the allergen source and run a validated assessment"
+        ],
+        "top_kokumi_peptides": [
+          "ET",
+          "EE",
+          "EE",
+          "EE",
+          "EY"
+        ],
+        "top_umami_peptides": [
+          "DE",
+          "EE",
+          "EE",
+          "EE",
+          "ED"
+        ],
+        "top_bitter_peptides": [
+          "GPPGGG",
+          "IP",
+          "LP",
+          "GG",
+          "IG"
+        ],
+        "confidence": 0.4,
+        "uncertainty_reason": "Predicted scores; see scoring_backend and the scorecard for model provenance. Note: hydrolysis time is split equally between steps as a heuristic; real sequential hydrolysis requires separate time optimisation per step.",
+        "use_case_rationale": "Enzymatic hydrolysis conditions selected by grid optimisation to maximise the target taste profile objective score. All predicted outcomes are relative heuristics requiring experimental validation (sensory panel, LC-MS, safety analytics).",
+        "suggested_dosage_pct": "Application-specific; typically 0.1\u20131.0% in final product (indicative)",
+        "key_risks": [
+          "Predicted scores are heuristic \u2014 sensory validation required before scale-up",
+          "Allergenicity depends on source protein \u2014 declare on label",
+          "Maillard risk increases with heat treatment temperature and reducing sugar content"
+        ],
+        "next_validation_steps": [
+          "Sensory panel: triangle test vs. reference ingredient",
+          "LC-MS: confirm top predicted peptide sequences",
+          "Safety analytics: acrylamide, HMF if heat treatment used"
+        ],
+        "created_at": "2026-10-28T00:57:18.740413Z",
+        "label": "predicted recipe \u2014 all outcomes require experimental validation"
+      },
+      "warnings": [
+        "Alternative cocktail: its objective differs by +0.05 from the best single enzyme, which is preferred unless a cocktail wins by more than 0.05."
+      ]
+    },
+    {
+      "rank": 3,
+      "enzymes": [
+        "trypsin",
+        "glutaminase"
+      ],
+      "condition": {
+        "enzyme_sequence": [
+          "trypsin",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "hydrolysis_time_h": 8.0,
+        "step_pH": null,
+        "step_temperature_c": null,
+        "enzyme_substrate_ratio": 1.0,
+        "step_enzyme_substrate_ratio": null,
+        "step_time_h": null,
+        "heat_temperature_c": null,
+        "heat_time_min": null,
+        "water_activity_heat": 0.6,
+        "sugar_type": "none",
+        "sugar_pct": 0.0,
+        "debittering_strategy": "none",
+        "fractionation_cutoff_da": null,
+        "acid_hydrolysis_enabled": false,
+        "glutaminase_enabled": false,
+        "ggt_enabled": false
+      },
+      "metrics": {
+        "target_yield": 0.00901,
+        "n_targets_released": 4,
+        "pool_desirability": 0.1942,
+        "pool_bitter": 0.071,
+        "pool_toxic_share": 0.0024,
+        "degree_of_hydrolysis": 39.92,
+        "objective": 0.3977,
+        "released_targets": [
+          "ESENR",
+          "EDR",
+          "DER",
+          "ETRDR"
+        ],
+        "enzyme_cost_index": 3.0,
+        "max_cost_tier": 2
+      },
+      "debittering_note": "No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.07 with this enzyme choice.",
+      "heat_note": "",
+      "off_flavour_notes": [],
+      "rationale": "one-pot cocktail trypsin + glutaminase (shared pH 7.5, 50.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 4/15 selected peptides (share of hydrolysate 0.90 %), pool bitterness 0.07, DH \u2248 40 %.",
+      "verified": false,
+      "verified_summary": null,
+      "maillard": null,
+      "step_stats": [
+        {
+          "step": 1,
+          "enzyme": "trypsin + glutaminase",
+          "n_peptides": 1091,
+          "n_target": 4,
+          "good_share": 0.133,
+          "bitter_share": 0.0789,
+          "mean_length": 8.81,
+          "step_dh": 39.92,
+          "dh_cumulative": 39.92
+        }
+      ],
+      "design_space": null,
+      "recipe": null,
+      "warnings": [
+        "Alternative cocktail: its objective differs by +0.00 from the best single enzyme, which is preferred unless a cocktail wins by more than 0.05."
+      ]
+    }
+  ],
+  "off_flavour_guidance": [
+    "Bitterness: the shortlist excludes bitter peptides outright; the recommended one-pot processes control bitterness through the choice of enzyme(s) (no ultrafiltration or sequential trimming step).",
+    "Use enzymatic hydrolysis only \u2014 acid hydrolysis forms 3-MCPD and is blocked by the safety gate.",
+    "Avoid excessive heat: burnt / acrylamide / CML risks rise steeply above ~140 \u00b0C with reducing sugars.",
+    "Met/Cys-rich peptides are penalised for this target (sulfurous off-notes); they are preferred only for meaty / brothy targets."
+  ],
+  "metadata": {
+    "generated": "2026-10-28 13:57:18",
+    "python": "3.12.10",
+    "scoring_backend": "taste_v2_esm2+rules",
+    "candidate_mode": "window",
+    "calibrated_against_random_fragments": true,
+    "background_table": {
+      "backend": "taste_v2_esm2+rules",
+      "seed": 7,
+      "n": 28804,
+      "sources": [
+        "soy:451",
+        "pea:422",
+        "wheat:392",
+        "chicken:2368",
+        "rice:87",
+        "yeast:6733",
+        "salmon:167",
+        "mushroom:39",
+        "bovine_muscle:43"
+      ],
+      "built": "2026-10-28"
+    },
+    "docking_calibration": {
+      "built": "2026-10-26",
+      "per_bucket": 25,
+      "seed": 11,
+      "exhaustiveness": 8,
+      "num_modes": 5,
+      "gnina": "gnina",
+      "decoy_source": "random windows of real food proteomes (UniProt)",
+      "note": "per-receptor tables carry their own build date; failed decoys are replaced from 2026-10-26 on"
+    },
+    "docking_controls": [
+      {
+        "receptor": "casr",
+        "ok": true,
+        "affinity": -8.01891,
+        "cnn_score": 0.9392427206,
+        "cnn_affinity": 4.7884516716,
+        "centroid_dev_A": 0.33,
+        "percentile_vs_decoys": 0.72,
+        "n_decoy_failed": 0
+      },
+      {
+        "receptor": "t1r1_t1r3",
+        "ok": true,
+        "affinity": -5.80999,
+        "cnn_score": 0.897785306,
+        "cnn_affinity": 3.8969643116,
+        "centroid_dev_A": 0.66,
+        "percentile_vs_decoys": 0.0,
+        "n_decoy_failed": 0
+      },
+      {
+        "receptor": "t2r",
+        "ok": true,
+        "affinity": -8.82174,
+        "cnn_score": 0.4504705071,
+        "cnn_affinity": 4.9474864006,
+        "centroid_dev_A": 1.47,
+        "percentile_vs_decoys": 0.78,
+        "n_decoy_failed": 0
+      }
+    ],
+    "safety_models": {
+      "toxicity": {
+        "built": "2026-10-25",
+        "n_train": 10380,
+        "n_test": 1344,
+        "results": {
+          "hgb_composition": {
+            "cv": {
+              "n": 10380,
+              "auc": 0.9017,
+              "ap": 0.9065,
+              "mcc": 0.6449,
+              "f1": 0.8053
+            }
+          },
+          "logreg_composition": {
+            "cv": {
+              "n": 10380,
+              "auc": 0.8643,
+              "ap": 0.8727,
+              "mcc": 0.568,
+              "f1": 0.7644
+            }
+          },
+          "logreg_esm": {
+            "cv": {
+              "n": 10380,
+              "auc": 0.8878,
+              "ap": 0.8927,
+              "mcc": 0.6235,
+              "f1": 0.7948
+            }
+          },
+          "chosen": "hgb_composition",
+          "test": {
+            "overall": {
+              "n": 1344,
+              "auc": 0.9146,
+              "ap": 0.8944,
+              "mcc": 0.7116,
+              "f1": 0.8118
+            },
+            "len_4_8": {
+              "n": 46,
+              "auc": 0.7983,
+              "ap": 0.8459,
+              "mcc": 0.5387,
+              "f1": 0.6842
+            },
+            "len_9_15": {
+              "n": 326,
+              "auc": 0.9024,
+              "ap": 0.8893,
+              "mcc": 0.6815,
+              "f1": 0.7967
+            },
+            "len_16_35": {
+              "n": 972,
+              "auc": 0.9236,
+              "ap": 0.9003,
+              "mcc": 0.7336,
+              "f1": 0.8246
+            }
+          }
+        },
+        "applicability": "trained on 4-35 aa peptides (median ~20); <5 aa peptides are out of domain",
+        "sources": [
+          "ToxinPred3 (Raghava lab)",
+          "TasToxPred (TastePepAI)"
+        ]
+      },
+      "allergen": {
+        "built": "2026-10-25",
+        "n_allergen_proteins": 10075,
+        "n_nonallergen_proteins": 10075,
+        "n_specific_6mers": 312312,
+        "heldout_protein_recall": 0.999,
+        "heldout_protein_fpr": 0.9107,
+        "window_hit_rate_in_proteomes": {
+          "soy": 0.0956,
+          "wheat": 0.1137,
+          "chicken": 0.0701,
+          "yeast": 0.0372
+        },
+        "source": "AlgPred2 datasets (Raghava lab)",
+        "criterion": "FAO/WHO 6-aa contiguous identity to an allergen, excluding 6-mers also present in non-allergens",
+        "caveat": "sequence identity indicates hazard to be assessed, not IgE reactivity"
+      }
+    },
+    "seed": 42,
+    "max_missed_cleavages": 1,
+    "enzyme_cost_weight": 0.5,
+    "allow_research_grade_enzymes": false,
+    "constraints": {
+      "min_length": 2,
+      "max_length": 8,
+      "max_bitter": 0.35,
+      "max_bitter_percentile": 0.9,
+      "max_off_flavour": 0.4,
+      "max_toxicity_risk": 0.25,
+      "exclude_allergen_matches": false,
+      "exclude_known_bitter": true,
+      "require_releasable": true,
+      "min_target_score": 0.35,
+      "min_background_percentile": 0.9,
+      "max_mw_da": null,
+      "min_confidence": 0.0
+    },
+    "target_weights": {
+      "umami": 0.5,
+      "kokumi": 0.5
+    },
+    "enzymes_considered": "all food-grade endoproteases",
+    "taste_model_validation": {
+      "v1_esm35m": {
+        "backend": "esm2_separate+rules",
+        "tasks": {
+          "kokumi": {
+            "auc_vs_background": 0.8199,
+            "ap_vs_background": 0.3997,
+            "recall_at_5pct_bg_fpr": 0.4474,
+            "recall_at_1pct_bg_fpr": 0.2368,
+            "auc_all": 0.8398,
+            "f1_at_thr": 0.203,
+            "n_pos": 38,
+            "n_bg": 510,
+            "n": 930
+          },
+          "umami": {
+            "auc_vs_background": 0.6638,
+            "ap_vs_background": 0.3385,
+            "recall_at_5pct_bg_fpr": 0.1583,
+            "recall_at_1pct_bg_fpr": 0.0216,
+            "auc_all": 0.6423,
+            "f1_at_thr": 0.3266,
+            "n_pos": 139,
+            "n_bg": 510,
+            "n": 930,
+            "auc_vs_experimental_negatives": 0.5014
+          },
+          "bitter": {
+            "auc_vs_background": 0.8407,
+            "ap_vs_background": 0.7093,
+            "recall_at_5pct_bg_fpr": 0.555,
+            "recall_at_1pct_bg_fpr": 0.115,
+            "auc_all": 0.8195,
+            "f1_at_thr": 0.5115,
+            "n_pos": 200,
+            "n_bg": 510,
+            "n": 930,
+            "auc_vs_experimental_negatives": 0.6506
+          },
+          "sweet": {
+            "auc_vs_background": 0.8249,
+            "ap_vs_background": 0.1359,
+            "recall_at_5pct_bg_fpr": 0.0,
+            "recall_at_1pct_bg_fpr": 0.0,
+            "auc_all": 0.8337,
+            "f1_at_thr": 0.08,
+            "n_pos": 30,
+            "n_bg": 510,
+            "n": 930
+          }
+        }
+      },
+      "v2_current": {
+        "backend": "taste_v2_esm2+rules",
+        "tasks": {
+          "kokumi": {
+            "auc_vs_background": 0.8424,
+            "ap_vs_background": 0.4923,
+            "recall_at_5pct_bg_fpr": 0.5,
+            "recall_at_1pct_bg_fpr": 0.2895,
+            "auc_all": 0.8302,
+            "f1_at_thr": 0.1508,
+            "n_pos": 38,
+            "n_bg": 510,
+            "n": 930
+          },
+          "umami": {
+            "auc_vs_background": 0.7944,
+            "ap_vs_background": 0.5094,
+            "recall_at_5pct_bg_fpr": 0.259,
+            "recall_at_1pct_bg_fpr": 0.0791,
+            "auc_all": 0.7932,
+            "f1_at_thr": 0.3282,
+            "n_pos": 139,
+            "n_bg": 510,
+            "n": 930,
+            "auc_vs_experimental_negatives": 0.801
+          },
+          "bitter": {
+            "auc_vs_background": 0.9358,
+            "ap_vs_background": 0.8842,
+            "recall_at_5pct_bg_fpr": 0.755,
+            "recall_at_1pct_bg_fpr": 0.415,
+            "auc_all": 0.9011,
+            "f1_at_thr": 0.6946,
+            "n_pos": 200,
+            "n_bg": 510,
+            "n": 930,
+            "auc_vs_experimental_negatives": 0.7983
+          },
+          "sweet": {
+            "auc_vs_background": 0.8249,
+            "ap_vs_background": 0.1359,
+            "recall_at_5pct_bg_fpr": 0.0,
+            "recall_at_1pct_bg_fpr": 0.0,
+            "auc_all": 0.8337,
+            "f1_at_thr": 0.08,
+            "n_pos": 30,
+            "n_bg": 510,
+            "n": 930
+          }
+        }
+      }
+    },
+    "process_candidates": [
+      {
+        "enzymes": [
+          "papain",
+          "neutrase",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "refined",
+        "pH": 6.5,
+        "temperature_c": 50.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.442,
+        "objective_no_cost": 0.4837,
+        "cost_index": 1.667,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            0.3333
+          ],
+          [
+            1,
+            0.3333
+          ],
+          [
+            2,
+            0.3333
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "refined",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.3977,
+        "objective_no_cost": 0.4727,
+        "cost_index": 3.0,
+        "max_tier": 2,
+        "n_targets": 4,
+        "tier_dose": [
+          [
+            2,
+            0.5
+          ],
+          [
+            2,
+            0.5
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "refined",
+        "pH": 6.75,
+        "temperature_c": 60.0,
+        "time_h": 6.0,
+        "es_total": 2.0,
+        "objective": 0.3771,
+        "objective_no_cost": 0.4271,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain"
+        ],
+        "mode": "single",
+        "stage": "refined",
+        "pH": 6.5,
+        "temperature_c": 65.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.3944,
+        "objective_no_cost": 0.4194,
+        "cost_index": 1.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "neutrase"
+        ],
+        "mode": "cocktail",
+        "stage": "refined",
+        "pH": 6.75,
+        "temperature_c": 60.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.3831,
+        "objective_no_cost": 0.4081,
+        "cost_index": 1.0,
+        "max_tier": 1,
+        "n_targets": 8,
+        "tier_dose": [
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "refined",
+        "pH": 7.0,
+        "temperature_c": 60.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.3543,
+        "objective_no_cost": 0.3793,
+        "cost_index": 1.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin"
+        ],
+        "mode": "single",
+        "stage": "refined",
+        "pH": 8.0,
+        "temperature_c": 42.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.2995,
+        "objective_no_cost": 0.3745,
+        "cost_index": 3.0,
+        "max_tier": 2,
+        "n_targets": 4,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "bromelain"
+        ],
+        "mode": "single",
+        "stage": "refined",
+        "pH": 7.0,
+        "temperature_c": 60.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.2294,
+        "objective_no_cost": 0.2544,
+        "cost_index": 1.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "single",
+        "stage": "refined",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 8.0,
+        "es_total": 1.0,
+        "objective": 0.2077,
+        "objective_no_cost": 0.2327,
+        "cost_index": 1.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.3227,
+        "objective_no_cost": 0.4727,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 4,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "neutrase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.75,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.3581,
+        "objective_no_cost": 0.4081,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 8,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 6.5,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.3478,
+        "objective_no_cost": 0.3978,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.75,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.3457,
+        "objective_no_cost": 0.3957,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.0,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.3293,
+        "objective_no_cost": 0.3793,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.2674,
+        "objective_no_cost": 0.3674,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 37.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.2032,
+        "objective_no_cost": 0.3532,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 4,
+        "tier_dose": [
+          [
+            2,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 5.5,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.2452,
+        "objective_no_cost": 0.3452,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.75,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.2286,
+        "objective_no_cost": 0.3286,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "papain",
+          "ficin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.25,
+        "temperature_c": 65.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.2204,
+        "objective_no_cost": 0.3204,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease",
+          "ficin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.75,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1736,
+        "objective_no_cost": 0.2736,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "bromelain",
+          "ficin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.25,
+        "temperature_c": 65.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1698,
+        "objective_no_cost": 0.2698,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 8,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "ficin",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.0,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1173,
+        "objective_no_cost": 0.2673,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 7,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "papain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1581,
+        "objective_no_cost": 0.2581,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase",
+          "ficin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.5,
+        "temperature_c": 65.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1533,
+        "objective_no_cost": 0.2533,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 6,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "bromelain",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.75,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1514,
+        "objective_no_cost": 0.2514,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "ficin"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 6.0,
+        "temperature_c": 62.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0998,
+        "objective_no_cost": 0.2498,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 7,
+        "tier_dose": [
+          [
+            2,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin",
+          "papain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1428,
+        "objective_no_cost": 0.2428,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 9,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.25,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1891,
+        "objective_no_cost": 0.2391,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 6,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.25,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1856,
+        "objective_no_cost": 0.2356,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "bromelain"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 7.0,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1832,
+        "objective_no_cost": 0.2332,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.0,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1803,
+        "objective_no_cost": 0.2303,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1237,
+        "objective_no_cost": 0.2237,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1237,
+        "objective_no_cost": 0.2237,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1209,
+        "objective_no_cost": 0.2209,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "ficin",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 5.5,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0609,
+        "objective_no_cost": 0.2109,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 7,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1601,
+        "objective_no_cost": 0.2101,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "chymotrypsin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 40.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0552,
+        "objective_no_cost": 0.2052,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 4,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.1005,
+        "objective_no_cost": 0.2005,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "trypsin",
+          "neutrase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0989,
+        "objective_no_cost": 0.1989,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.085,
+        "objective_no_cost": 0.185,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "bromelain",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 5.75,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0799,
+        "objective_no_cost": 0.1799,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "aspergillus_oryzae_protease",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.25,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0506,
+        "objective_no_cost": 0.1506,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 5,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "neutrase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0396,
+        "objective_no_cost": 0.0896,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "papain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 60.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0391,
+        "objective_no_cost": 0.0891,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 3,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "ficin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.0,
+        "temperature_c": 65.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.0206,
+        "objective_no_cost": 0.0794,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 3,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "aspergillus_oryzae_protease"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0275,
+        "objective_no_cost": 0.0775,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0269,
+        "objective_no_cost": 0.0769,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "trypsin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.0241,
+        "objective_no_cost": 0.0759,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "chymotrypsin"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.0247,
+        "objective_no_cost": 0.0753,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "alcalase",
+          "bromelain"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 55.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": 0.0163,
+        "objective_no_cost": 0.0663,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 2,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin",
+          "neutrase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.75,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.0704,
+        "objective_no_cost": 0.0296,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 1,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1091,
+        "objective_no_cost": -0.0091,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 6.0,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1114,
+        "objective_no_cost": -0.0114,
+        "cost_index": 4.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "neutrase"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 7.0,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.0711,
+        "objective_no_cost": -0.0211,
+        "cost_index": 2.0,
+        "max_tier": 1,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            1,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 7.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1715,
+        "objective_no_cost": -0.0215,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "pepsin",
+          "prolyl_endopeptidase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 3.0,
+        "temperature_c": 45.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1816,
+        "objective_no_cost": -0.0316,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "prolyl_endopeptidase",
+          "glutaminase"
+        ],
+        "mode": "cocktail",
+        "stage": "stage1",
+        "pH": 5.25,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1823,
+        "objective_no_cost": -0.0323,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "chymotrypsin"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 8.0,
+        "temperature_c": 37.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1826,
+        "objective_no_cost": -0.0326,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "pepsin"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 2.0,
+        "temperature_c": 37.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1826,
+        "objective_no_cost": -0.0326,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            2.0
+          ]
+        ]
+      },
+      {
+        "enzymes": [
+          "prolyl_endopeptidase"
+        ],
+        "mode": "single",
+        "stage": "stage1",
+        "pH": 4.5,
+        "temperature_c": 50.0,
+        "time_h": 4.0,
+        "es_total": 2.0,
+        "objective": -0.1922,
+        "objective_no_cost": -0.0422,
+        "cost_index": 6.0,
+        "max_tier": 2,
+        "n_targets": 0,
+        "tier_dose": [
+          [
+            2,
+            2.0
+          ]
+        ]
+      }
+    ]
+  },
+  "report": null,
+  "report_markdown": "# Peptide discovery \u2014 target: umami_kokumi\n*predicted \u2014 screening result, not validated; confirm by synthesis, receptor assay and sensory panel*\n\nSource: **pea (seed)** \u2014 27 protein(s), 8377 residues; 31947 candidate peptides, 400 deep-scored, **180 passed** all constraints. Scoring backend: `taste_v2_esm2+rules`.\n\nTarget weights: umami 0.50, kokumi 0.50\n\n\n## Top peptides\n\n| # | Peptide | Target | vs random | Bitter | Tox | Conf | Evidence | Released by |\n|---|---------|--------|-----------|--------|-----|------|----------|-------------|\n| 1 | `ESEA` | 0.70 | 98.7% | 0.14 | 0.00 | 0.21 | predicted | papain |\n| 2 | `ESENR` | 0.63 | 99.0% | 0.15 | 0.00 | 0.21 | predicted | trypsin, papain, aspergillus_oryzae_protease, bromelain |\n| 3 | `DER` | 0.72 | 97.9% | 0.14 | 0.00 | 0.26 | predicted | trypsin, papain, aspergillus_oryzae_protease, bromelain |\n| 4 | `EDR` | 0.73 | 98.0% | 0.18 | 0.00 | 0.26 | predicted | trypsin, papain, aspergillus_oryzae_protease, bromelain |\n| 5 | `ESV` | 0.78 | 98.9% | 0.19 | 0.00 | 0.24 | literature | papain, ficin |\n| 6 | `DEDE` | 0.82 | 99.9% | 0.21 | 0.00 | 0.24 | predicted | ficin |\n| 7 | `SEE` | 0.82 | 99.4% | 0.21 | 0.00 | 0.22 | literature | alcalase, ficin |\n| 8 | `EAEA` | 0.68 | 97.9% | 0.19 | 0.00 | 0.18 | predicted | papain |\n| 9 | `EDKKE` | 0.60 | 97.9% | 0.19 | 0.00 | 0.17 | predicted | ficin |\n| 10 | `DEEWR` | 0.73 | 99.8% | 0.23 | 0.00 | 0.25 | predicted | papain |\n| 11 | `DEGSE` | 0.67 | 99.2% | 0.22 | 0.00 | 0.15 | predicted | ficin |\n| 12 | `TSDE` | 0.55 | 91.4% | 0.12 | 0.00 | 0.31 | predicted | ficin, alcalase |\n| 13 | `DEA` | 0.70 | 97.3% | 0.20 | 0.00 | 0.17 | predicted | papain, aspergillus_oryzae_protease, bromelain |\n| 14 | `DDEE` | 0.84 | 99.9% | 0.24 | 0.00 | 0.22 | predicted | ficin |\n| 15 | `ETRDR` | 0.54 | 94.0% | 0.16 | 0.00 | 0.22 | predicted | trypsin, papain, aspergillus_oryzae_protease, bromelain |\n| 16 | `EEESQR` | 0.69 | 99.4% | 0.23 | 0.00 | 0.15 | predicted | trypsin, papain, aspergillus_oryzae_protease, bromelain |\n| 17 | `EDDE` | 0.84 | 99.9% | 0.24 | 0.00 | 0.22 | predicted | ficin |\n| 18 | `ASDE` | 0.60 | 95.4% | 0.18 | 0.00 | 0.24 | predicted | neutrase |\n| 19 | `EGTA` | 0.58 | 93.8% | 0.16 | 0.00 | 0.19 | predicted | alcalase |\n| 20 | `EWDHE` | 0.72 | 99.8% | 0.24 | 0.00 | 0.23 | predicted | ficin |\n| 21 | `DVGE` | 0.73 | 99.2% | 0.23 | 0.00 | 0.17 | predicted | ficin |\n| 22 | `DEGV` | 0.71 | 98.9% | 0.24 | 0.00 | 0.17 | predicted | papain |\n| 23 | `EKE` | 0.75 | 98.4% | 0.23 | 0.00 | 0.20 | predicted | ficin |\n| 24 | `ETSK` | 0.54 | 90.3% | 0.13 | 0.00 | 0.26 | predicted | alcalase |\n| 25 | `ESA` | 0.60 | 92.2% | 0.16 | 0.00 | 0.17 | predicted | bromelain, papain, aspergillus_oryzae_protease, alcalase |\n\n## Recommended processes\n\n### 1. papain\npapain alone (pH 6.5, 65.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 9/15 selected peptides (share of hydrolysate 0.55 %), pool bitterness 0.18, DH \u2248 54 %.\n- Debittering: No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.18 with this enzyme choice.\n- Verified by full simulation: safety grade B, backend taste_v2_esm2+rules.\n\n### 2. papain \u2192 neutrase \u2192 glutaminase\none-pot cocktail papain + neutrase + glutaminase (shared pH 6.5, 50.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 9/15 selected peptides (share of hydrolysate 0.76 %), pool bitterness 0.13, DH \u2248 28 %.\n- Debittering: No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.13 with this enzyme choice.\n- Verified by full simulation: safety grade A, backend taste_v2_esm2+rules.\n- \u26a0 Alternative cocktail: its objective differs by +0.05 from the best single enzyme, which is preferred unless a cocktail wins by more than 0.05.\n\n### 3. trypsin \u2192 glutaminase\none-pot cocktail trypsin + glutaminase (shared pH 7.5, 50.0 \u00b0C); 8.0 h, E/S 1.0 %. Predicted to release 4/15 selected peptides (share of hydrolysate 0.90 %), pool bitterness 0.07, DH \u2248 40 %.\n- Debittering: No separate debittering step (single vessel, no ultrafiltration or sequential trimming): predicted pool bitterness is 0.07 with this enzyme choice.\n- \u26a0 Alternative cocktail: its objective differs by +0.00 from the best single enzyme, which is preferred unless a cocktail wins by more than 0.05.\n\n## Off-flavour guidance\n\n- Bitterness: the shortlist excludes bitter peptides outright; the recommended one-pot processes control bitterness through the choice of enzyme(s) (no ultrafiltration or sequential trimming step).\n- Use enzymatic hydrolysis only \u2014 acid hydrolysis forms 3-MCPD and is blocked by the safety gate.\n- Avoid excessive heat: burnt / acrylamide / CML risks rise steeply above ~140 \u00b0C with reducing sugars.\n- Met/Cys-rich peptides are penalised for this target (sulfurous off-notes); they are preferred only for meaty / brothy targets.\n\n## Excluded\n\n- not distinguishable from random protein fragments: 99 (e.g. DD, DNE, END, DQIE)\n- too bitter: 75 (e.g. EIE, EPD, EPQE, EWE)\n- reported bitter in literature: 26 (e.g. DV, LD, DR, IE)\n- target taste score below minimum: 18 (e.g. DND, NED, EGDIIA, DSINA)\n- off-flavour risk: 2 (e.g. VC, CE)\n- not promoted to the deep tier (low rule-tier prior for this target): 31547\n\n*All values are model predictions. Confirm by peptide synthesis, CaSR/T1R1-T1R3 receptor assays and a trained sensory panel before any claim.*",
+  "csv": "rank,sequence,length,mw_da,parent,start,end,target_score,rank_score,umami,kokumi,sweet,meaty,brothy,mouthfulness,bitter,off_flavour,toxicity_risk,allergen_match,confidence,evidence,route,releasing_enzymes,releasing_cascades,pareto,background_percentile,expected_chance_hits_per_1000\r\n1,ESEA,4,434.38,sp|P05692|LEGJ_PEA,47,51,0.6963,0.9049,0.5682,0.8243,1.0,0.3765,0.4618,0.283,0.1398,0.1398,0.0,False,0.213,predicted,enzymatic,papain,,True,0.9867,13.3\r\n2,ESENR,5,633.59,sp|P02857|LEGA_PEA,509,514,0.6264,0.8962,0.471,0.7818,1.0,0.3367,0.4074,0.368,0.1546,0.1546,0.0,False,0.206,predicted,enzymatic,trypsin;papain;aspergillus_oryzae_protease;bromelain,,False,0.9899,10.1\r\n3,DER,3,418.39,sp|P05692|LEGJ_PEA,263,266,0.7189,0.8934,0.6792,0.7585,1.0,0.3934,0.4953,0.327,0.1438,0.1438,0.0,False,0.255,predicted,enzymatic,trypsin;papain;aspergillus_oryzae_protease;bromelain,,True,0.9785,21.5\r\n4,EDR,3,418.39,sp|P13915|CVCA_PEA,449,452,0.7262,0.868,0.6137,0.8387,1.0,0.3938,0.4858,0.327,0.1779,0.1779,0.0,False,0.263,predicted,enzymatic,trypsin;papain;aspergillus_oryzae_protease;bromelain,,True,0.9804,19.6\r\n5,ESV,3,333.33,sp|P09918|LOX3_PEA,291,294,0.7813,0.8674,0.6561,0.9064,0.884,0.4234,0.5219,0.27,0.189,0.189,0.0,False,0.241,literature,enzymatic,papain;ficin,,True,0.9886,11.4\r\n6,DEDE,4,506.4,sp|P02857|LEGA_PEA,273,277,0.824,0.8578,0.8795,0.7685,1.0,0.456,0.5879,0.188,0.2145,0.2145,0.0,False,0.239,predicted,enzymatic,ficin,,True,0.9994,0.6\r\n7,SEE,3,363.31,sp|P05692|LEGJ_PEA,226,229,0.8193,0.8571,0.8366,0.802,1.0,0.4515,0.577,0.274,0.209,0.209,0.0,False,0.222,literature,enzymatic,alcalase;ficin,,True,0.9943,5.7\r\n8,EAEA,4,418.38,sp|O82711|PIP22_PEA,203,207,0.6751,0.8556,0.5447,0.8055,1.0,0.3648,0.4465,0.314,0.1919,0.1919,0.0,False,0.179,predicted,enzymatic,papain,,False,0.9791,20.9\r\n9,EDKKE,5,647.66,sp|P02857|LEGA_PEA,312,317,0.5966,0.8541,0.5126,0.6806,0.946,0.3239,0.4008,0.284,0.1937,0.1937,0.0,False,0.171,predicted,enzymatic,ficin,,False,0.9791,20.9\r\n10,DEEWR,5,733.71,sp|P13919|CVCB_PEA,151,156,0.731,0.845,0.6445,0.8175,0.898,0.4877,0.4944,0.275,0.2289,0.2289,0.0,False,0.254,predicted,enzymatic,papain,,False,0.9981,1.9\r\n11,DEGSE,5,535.4,sp|P13915|CVCA_PEA,30,35,0.6672,0.8449,0.5529,0.7814,1.0,0.3612,0.4442,0.32,0.2211,0.2211,0.0,False,0.154,predicted,enzymatic,ficin,,False,0.9918,8.2\r\n12,TSDE,4,450.38,sp|P09918|LOX3_PEA,656,660,0.5477,0.8444,0.5167,0.5788,1.0,0.2997,0.3772,0.235,0.1243,0.1243,0.0,False,0.311,predicted,enzymatic,ficin;alcalase,,True,0.9138,86.2\r\n13,DEA,3,333.28,sp|O82711|PIP22_PEA,183,186,0.7022,0.8417,0.6461,0.7584,1.0,0.3834,0.4803,0.232,0.2013,0.2013,0.0,False,0.165,predicted,enzymatic,papain;aspergillus_oryzae_protease;bromelain,,False,0.9728,27.2\r\n14,DDEE,4,506.4,sp|P13915|CVCA_PEA,257,261,0.8399,0.8413,0.903,0.7768,1.0,0.5776,0.6005,0.188,0.2351,0.2351,0.0,False,0.222,predicted,enzymatic,ficin,,True,0.9994,0.6\r\n15,ETRDR,5,675.67,sp|P13918|VCLC_PEA,450,455,0.5351,0.8398,0.3217,0.7485,0.914,0.2836,0.3319,0.288,0.1633,0.1633,0.0,False,0.22,predicted,enzymatic,trypsin;papain;aspergillus_oryzae_protease;bromelain,,False,0.9404,59.6\r\n16,EEESQR,6,776.73,sp|P13915|CVCA_PEA,552,558,0.6917,0.8376,0.5808,0.8025,1.0,0.4499,0.462,0.319,0.2334,0.2334,0.0,False,0.151,predicted,enzymatic,trypsin;papain;aspergillus_oryzae_protease;bromelain,,False,0.9943,5.7\r\n17,EDDE,4,506.4,sp|P13918|VCLC_PEA,335,339,0.8418,0.8374,0.889,0.7947,1.0,0.4654,0.5987,0.188,0.2399,0.2399,0.0,False,0.221,predicted,enzymatic,ficin,,True,0.9994,0.6\r\n18,ASDE,4,420.35,sp|P09918|LOX3_PEA,780,784,0.6045,0.8373,0.6444,0.5647,1.0,0.3345,0.4312,0.134,0.183,0.183,0.0,False,0.242,predicted,enzymatic,neutrase,,False,0.9537,46.3\r\n19,EGTA,4,376.31,sp|P14856|LOX2_PEA,743,747,0.5786,0.8371,0.3318,0.8254,1.0,0.3059,0.3557,0.411,0.1635,0.1635,0.0,False,0.186,predicted,enzymatic,alcalase,,False,0.9379,62.1\r\n20,EWDHE,5,714.67,sp|P14856|LOX2_PEA,111,116,0.7241,0.836,0.6706,0.7777,0.877,0.3956,0.4962,0.226,0.2401,0.2401,0.0,False,0.229,predicted,enzymatic,ficin,,False,0.9981,1.9\r\n21,DVGE,4,418.35,sp|P56679|IBBB_PEA,25,29,0.7333,0.835,0.6233,0.8432,0.939,0.3978,0.4913,0.288,0.2343,0.2343,0.0,False,0.171,predicted,enzymatic,ficin,,False,0.9924,7.6\r\n22,DEGV,4,418.35,sp|P14856|LOX2_PEA,495,499,0.7094,0.8293,0.5839,0.8349,0.939,0.3839,0.4715,0.207,0.2366,0.2366,0.0,False,0.171,predicted,enzymatic,papain,,False,0.9886,11.4\r\n23,EKE,3,404.41,sp|P05692|LEGJ_PEA,287,290,0.7514,0.829,0.6047,0.898,0.98,0.4059,0.4966,0.42,0.2315,0.2315,0.0,False,0.199,predicted,enzymatic,ficin,,False,0.9842,15.8\r\n24,ETSK,4,463.47,sp|P02854|VCLB_PEA,329,333,0.5396,0.8289,0.2949,0.7842,0.937,0.2845,0.3288,0.288,0.1302,0.1302,0.0,False,0.26,predicted,enzymatic,alcalase,,False,0.903,97.0\r\n25,ESA,3,305.27,sp|P14856|LOX2_PEA,103,106,0.6004,0.8268,0.3809,0.8199,1.0,0.3192,0.3764,0.522,0.1566,0.1566,0.0,False,0.175,predicted,enzymatic,bromelain;papain;aspergillus_oryzae_protease;alcalase,,False,0.9221,77.9\r\n",
+  "label": "predicted \u2014 screening result, not validated; confirm by synthesis, receptor assay and sensory panel"
+}

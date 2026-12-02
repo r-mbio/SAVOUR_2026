@@ -1,0 +1,20 @@
+{
+  "thresholds": {
+    "kokumi": 0.79,
+    "umami": 0.58,
+    "bitter": 0.57,
+    "sweet": 0.45
+  },
+  "metrics": {
+    "kokumi": 0.987013,
+    "umami": 0.963365,
+    "bitter": 0.9839,
+    "sweet": null
+  },
+  "macro_f1": 0.978093,
+  "model_pair": [
+    "torch_taste_model_cnn.pt",
+    "torch_taste_model_transformer.pt"
+  ],
+  "split": "random_80_20_seed_42"
+}

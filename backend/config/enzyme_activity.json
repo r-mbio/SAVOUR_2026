@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "note": "Estimated default activity windows derived from common vendor/literature ranges. Replace with literature URLs for authoritative values.",
+    "updated_by": "agent",
+    "updated_on": "2026-05-31"
+  },
+  "alcalase": {"temp_min": 40.0, "temp_opt": 55.0, "temp_max": 65.0, "pH_min": 7.0, "pH_opt": 8.5, "pH_max": 10.0},
+  "flavourzyme": {"temp_min": 30.0, "temp_opt": 50.0, "temp_max": 60.0, "pH_min": 4.0, "pH_opt": 6.0, "pH_max": 8.0},
+  "neutrase": {"temp_min": 30.0, "temp_opt": 45.0, "temp_max": 55.0, "pH_min": 6.0, "pH_opt": 7.0, "pH_max": 8.0},
+  "papain": {"temp_min": 30.0, "temp_opt": 60.0, "temp_max": 70.0, "pH_min": 5.0, "pH_opt": 6.0, "pH_max": 8.0},
+  "bromelain": {"temp_min": 30.0, "temp_opt": 50.0, "temp_max": 60.0, "pH_min": 5.0, "pH_opt": 6.0, "pH_max": 8.0},
+  "pepsin": {"temp_min": 20.0, "temp_opt": 37.0, "temp_max": 45.0, "pH_min": 1.0, "pH_opt": 2.0, "pH_max": 4.0},
+  "trypsin": {"temp_min": 20.0, "temp_opt": 37.0, "temp_max": 45.0, "pH_min": 7.0, "pH_opt": 8.0, "pH_max": 9.0},
+  "chymotrypsin": {"temp_min": 20.0, "temp_opt": 37.0, "temp_max": 45.0, "pH_min": 7.0, "pH_opt": 8.0, "pH_max": 9.0},
+  "fungal_protease": {"temp_min": 30.0, "temp_opt": 50.0, "temp_max": 60.0, "pH_min": 3.5, "pH_opt": 5.5, "pH_max": 7.0},
+  "glutaminase": {"temp_min": 30.0, "temp_opt": 50.0, "temp_max": 60.0, "pH_min": 5.5, "pH_opt": 6.5, "pH_max": 8.0},
+  "ggt": {"temp_min": 25.0, "temp_opt": 37.0, "temp_max": 50.0, "pH_min": 6.5, "pH_opt": 8.0, "pH_max": 9.5}
+}

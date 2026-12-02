@@ -1,0 +1,41 @@
+li2002 | Human receptors for sweet and umami taste | Li | 2002
+zhang2008 | Molecular mechanism for the umami taste synergism | Zhang | 2008
+maruyama2012 | Kokumi substances, enhancers of basic tastes, induce responses in calcium-sensing receptor expressing taste cells | Maruyama | 2012
+meyerhof2010 | The molecular receptive ranges of human TAS2R bitter taste receptors | Meyerhof | 2010
+toelstede2008 | Kokumi-active glutamyl peptides in cheeses and their biogeneration by Penicillium roquefortii | Toelstede | 2008
+dunkel2007 | Molecular and sensory characterization of gamma-glutamyl peptides as key contributors to the kokumi taste of edible beans | Dunkel | 2007
+maehashi2008 | Bitter peptides activate hTAS2Rs, the human bitter receptors | Maehashi | 2008
+nuemket2017 | Structural basis for perception of diverse chemical substances by T1r taste receptors | Nuemket | 2017
+geng2016 | Structural mechanism of ligand activation in human calcium-sensing receptor | Geng | 2016
+gao2021 | Asymmetric ligand binding facilitates conformational transitions in pentameric ligand-gated ion channels OR calcium-sensing receptor cryo-EM | Gao | 2021
+clemente2000 | Enzymatic protein hydrolysates in human nutrition | Clemente | 2000
+tavano2013 | Protein hydrolysis using proteases: an important tool for food biotechnology | Tavano | 2013
+saha2001 | Debittering of protein hydrolyzates | Saha | 2001
+minkiewicz2019 | BIOPEP-UWM database of bioactive peptides: current opportunities | Minkiewicz | 2019
+dagan2019 | BitterDB: taste ligands and receptors database in 2019 | Dagan-Wiener | 2019
+dagan2017 | BitterPredict, a tool to predict bitterness of molecules | Dagan-Wiener | 2017
+garg2018 | FlavorDB: a database of flavor molecules | Garg | 2018
+tuwani2019 | BitterSweet: building machine learning models for predicting the bitter and sweet taste of small molecules | Tuwani | 2019
+elnaggar2022 | ProtTrans: toward understanding the language of life through self-supervised learning | Elnaggar | 2022
+rives2021 | Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences | Rives | 2021
+kapoor2023 | Leakage and the reproducibility crisis in machine-learning-based science | Kapoor | 2023
+walsh2021 | DOME: recommendations for supervised machine learning validation in biology | Walsh | 2021
+bernett2024 | Guiding questions to avoid data leakage in biological machine learning applications | Bernett | 2024
+bernett2024b | Cracking the black box of deep sequence-based protein-protein interaction prediction | Bernett | 2024
+fu2012 | CD-HIT: accelerated for clustering the next-generation sequencing data | Fu | 2012
+steinegger2017 | MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets | Steinegger | 2017
+lei2018 | Distribution-free predictive inference for regression | Lei | 2018
+angelopoulos2023 | Conformal prediction: a gentle introduction | Angelopoulos | 2023
+niculescu2005 | Predicting good probabilities with supervised learning | Niculescu-Mizil | 2005
+jumper2021 | Highly accurate protein structure prediction with AlphaFold | Jumper | 2021
+varadi2022 | AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space | Varadi | 2022
+uniprot2023 | UniProt: the Universal Protein Knowledgebase in 2023 | UniProt | 2023
+mcnutt2021 | GNINA 1.0: molecular docking with deep learning | McNutt | 2021
+trott2010 | AutoDock Vina: improving the speed and accuracy of docking with a new scoring function | Trott | 2010
+quiroga2016 | Vinardo: a scoring function based on AutoDock Vina improves scoring, docking, and virtual screening | Quiroga | 2016
+morris2009 | AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility | Morris | 2009
+abramson2024 | Accurate structure prediction of biomolecular interactions with AlphaFold 3 | Abramson | 2024
+pantsar2018 | Binding affinity via docking: fact and fiction | Pantsar | 2018
+sharma2021 | AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes | Sharma | 2021
+olsen2004 | Trypsin cleaves exclusively C-terminal to arginine and lysine residues | Olsen | 2004
+rawlings2018 | The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 | Rawlings | 2018

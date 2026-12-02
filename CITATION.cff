@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SAVOUR: an AI pipeline for screening taste peptides in food protein hydrolysates"
+type: software
+authors:
+  - family-names: "Sathyamoorthy"
+    given-names: "Rajesh"
+    orcid: "https://orcid.org/0000-0002-3524-7228"
+  - family-names: "Ahmad"
+    given-names: "Raise"
+  - family-names: "Kim"
+    given-names: "Jihan"
+  - family-names: "Puri"
+    given-names: "Munish"
+    orcid: "https://orcid.org/0000-0003-2469-3326"
+repository-code: "https://github.com/r-mbio/SAVOUR_2026"
+license: "LicenseRef-PolyForm-Noncommercial-1.0.0"
+abstract: "SAVOUR (Screening with AI of Virtual hydrolysates for Overall flavour: Umami, kokumi and bitterness Ranking) is an in silico pipeline that digests food proteins virtually, scores the released peptides for umami, kokumi and bitterness, filters them and ranks enzymes. It contains no wet-lab data."
+keywords: ["taste peptides", "protein hydrolysates", "umami", "kokumi", "bitterness", "ESM-2", "enzyme selection"]

@@ -1,0 +1,959 @@
+{
+ "meta": {
+  "source": "results/analysis/docking_enrichment.csv",
+  "note": "known actives docked with GNINA (default scoring), pockets as in modules/docking/gnina_wrapper.py"
+ },
+ "receptors": {
+  "casr": {
+   "n": 40,
+   "peptides": {
+    "EEGSK": {
+     "taste": "kokumi",
+     "length": 5,
+     "affinity": -9.10686,
+     "cnn_affinity": 5.2891111374
+    },
+    "EEVK": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -7.97947,
+     "cnn_affinity": 5.3675875664
+    },
+    "ET": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.93661,
+     "cnn_affinity": 4.0040049553
+    },
+    "EVV": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.10943,
+     "cnn_affinity": 5.2662987709
+    },
+    "VM": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.66661,
+     "cnn_affinity": 4.5012168884
+    },
+    "TI": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -7.06641,
+     "cnn_affinity": 3.3641548157
+    },
+    "EY": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -8.11702,
+     "cnn_affinity": 3.4999344349
+    },
+    "IDM": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.28972,
+     "cnn_affinity": 4.0353965759
+    },
+    "LM": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.91178,
+     "cnn_affinity": 4.6869215965
+    },
+    "TEA": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.39035,
+     "cnn_affinity": 4.561103344
+    },
+    "ESE": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.79884,
+     "cnn_affinity": 5.2015032768
+    },
+    "EGF": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.64418,
+     "cnn_affinity": 5.0058560371
+    },
+    "EEEE": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -9.70874,
+     "cnn_affinity": 5.0111823082
+    },
+    "DFE": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -9.39286,
+     "cnn_affinity": 5.1089015007
+    },
+    "VDGR": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -9.06782,
+     "cnn_affinity": 6.3723883629
+    },
+    "CALTP": {
+     "taste": "kokumi",
+     "length": 5,
+     "affinity": -8.48435,
+     "cnn_affinity": 5.5713558197
+    },
+    "NL": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -7.1845,
+     "cnn_affinity": 4.8163738251
+    },
+    "DS": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.97001,
+     "cnn_affinity": 4.2056670189
+    },
+    "GKRID": {
+     "taste": "kokumi",
+     "length": 5,
+     "affinity": -7.90067,
+     "cnn_affinity": 6.5895657539
+    },
+    "ETL": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -7.52641,
+     "cnn_affinity": 4.5096774101
+    },
+    "EVE": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.82224,
+     "cnn_affinity": 5.2554898262
+    },
+    "EVT": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.59567,
+     "cnn_affinity": 4.9668059349
+    },
+    "EPA": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.57411,
+     "cnn_affinity": 4.6995825768
+    },
+    "DL": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -7.48462,
+     "cnn_affinity": 4.4859542847
+    },
+    "FQ": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -7.96755,
+     "cnn_affinity": 5.4099173546
+    },
+    "EVC": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.06761,
+     "cnn_affinity": 5.2906441689
+    },
+    "ELSK": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -8.13811,
+     "cnn_affinity": 5.6807556152
+    },
+    "EVGH": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -8.53612,
+     "cnn_affinity": 5.3883948326
+    },
+    "GL": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.21297,
+     "cnn_affinity": 4.3165335655
+    },
+    "FE": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -8.32389,
+     "cnn_affinity": 4.206510067
+    },
+    "EVD": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -8.73667,
+     "cnn_affinity": 4.9244980812
+    },
+    "SALT": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -8.97011,
+     "cnn_affinity": 4.8788299561
+    },
+    "IQ": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -7.08654,
+     "cnn_affinity": 4.3087077141
+    },
+    "IFTS": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -9.44663,
+     "cnn_affinity": 4.9093699455
+    },
+    "DGFP": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -9.57996,
+     "cnn_affinity": 5.416413784
+    },
+    "ER": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -8.02485,
+     "cnn_affinity": 5.8224873543
+    },
+    "ECG": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -7.5822,
+     "cnn_affinity": 4.6095776558
+    },
+    "EC": {
+     "taste": "kokumi",
+     "length": 2,
+     "affinity": -6.99577,
+     "cnn_affinity": 4.5799164772
+    },
+    "EVH": {
+     "taste": "kokumi",
+     "length": 3,
+     "affinity": -9.08518,
+     "cnn_affinity": 5.4625401497
+    },
+    "EELK": {
+     "taste": "kokumi",
+     "length": 4,
+     "affinity": -7.93291,
+     "cnn_affinity": 6.0391578674
+    }
+   }
+  },
+  "t1r1_t1r3": {
+   "n": 76,
+   "peptides": {
+    "TYNPR": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.75118,
+     "cnn_affinity": 6.6194701195
+    },
+    "FE": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.79002,
+     "cnn_affinity": 4.4986433983
+    },
+    "EGF": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -9.16194,
+     "cnn_affinity": 4.5554542542
+    },
+    "CALTP": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.29362,
+     "cnn_affinity": 5.8284869194
+    },
+    "EEEQ": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -9.47203,
+     "cnn_affinity": 5.7822666168
+    },
+    "SEGR": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -9.06284,
+     "cnn_affinity": 6.4871983528
+    },
+    "QNDF": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.66465,
+     "cnn_affinity": 6.2475085258
+    },
+    "CQ": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.05052,
+     "cnn_affinity": 5.686606884
+    },
+    "EDD": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.47622,
+     "cnn_affinity": 4.6753115654
+    },
+    "NRTF": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.48688,
+     "cnn_affinity": 6.2728486061
+    },
+    "QDF": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.72735,
+     "cnn_affinity": 5.8025221825
+    },
+    "EQE": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.67597,
+     "cnn_affinity": 5.755502224
+    },
+    "IPH": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.26744,
+     "cnn_affinity": 4.6605849266
+    },
+    "DDL": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.04096,
+     "cnn_affinity": 4.322701931
+    },
+    "SD": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.02713,
+     "cnn_affinity": 5.4797663689
+    },
+    "VEL": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.76099,
+     "cnn_affinity": 5.3037304878
+    },
+    "DERF": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -9.49256,
+     "cnn_affinity": 5.8444747925
+    },
+    "ES": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.42125,
+     "cnn_affinity": 4.9949164391
+    },
+    "EQEEL": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.83122,
+     "cnn_affinity": 5.9928741455
+    },
+    "GCG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -6.54452,
+     "cnn_affinity": 6.0342230797
+    },
+    "VES": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.19751,
+     "cnn_affinity": 5.2837247849
+    },
+    "DDLDR": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -8.22046,
+     "cnn_affinity": 5.9335079193
+    },
+    "GEG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.51634,
+     "cnn_affinity": 5.5890069008
+    },
+    "NNP": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.09728,
+     "cnn_affinity": 5.3239517212
+    },
+    "DGG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -6.95443,
+     "cnn_affinity": 4.9280247688
+    },
+    "CN": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -6.84573,
+     "cnn_affinity": 5.9714751244
+    },
+    "EDG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.2602,
+     "cnn_affinity": 4.9261775017
+    },
+    "EDV": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.3507,
+     "cnn_affinity": 5.1718554497
+    },
+    "HV": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.93484,
+     "cnn_affinity": 5.7705292702
+    },
+    "VT": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.60766,
+     "cnn_affinity": 5.0398545265
+    },
+    "DEE": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -9.21251,
+     "cnn_affinity": 5.1214127541
+    },
+    "DN": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.52692,
+     "cnn_affinity": 5.6466026306
+    },
+    "GHGD": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.16603,
+     "cnn_affinity": 6.2399916649
+    },
+    "LDDGR": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -8.86039,
+     "cnn_affinity": 5.9512524605
+    },
+    "QEEK": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.50618,
+     "cnn_affinity": 5.5808959007
+    },
+    "DL": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.94929,
+     "cnn_affinity": 5.5685114861
+    },
+    "QD": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.66064,
+     "cnn_affinity": 5.7383799553
+    },
+    "KGDE": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.41183,
+     "cnn_affinity": 5.35902071
+    },
+    "DGF": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -9.27099,
+     "cnn_affinity": 4.5877084732
+    },
+    "RGG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.34976,
+     "cnn_affinity": 5.5783500671
+    },
+    "VV": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.59946,
+     "cnn_affinity": 5.8535981178
+    },
+    "PEG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.26899,
+     "cnn_affinity": 5.8400073051
+    },
+    "LGLR": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -7.93435,
+     "cnn_affinity": 5.7316117287
+    },
+    "AFDEK": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -6.16684,
+     "cnn_affinity": 6.6624064445
+    },
+    "ADA": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.06635,
+     "cnn_affinity": 5.5462059975
+    },
+    "DR": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.47754,
+     "cnn_affinity": 5.6953964233
+    },
+    "NMKF": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.95265,
+     "cnn_affinity": 6.6861348152
+    },
+    "LPGD": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.57946,
+     "cnn_affinity": 4.7900729179
+    },
+    "FHHGD": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -8.31927,
+     "cnn_affinity": 6.8480262756
+    },
+    "PE": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.3146,
+     "cnn_affinity": 5.0023417473
+    },
+    "QGGDF": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.21203,
+     "cnn_affinity": 6.1027970314
+    },
+    "TD": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.43468,
+     "cnn_affinity": 5.4393515587
+    },
+    "AGCD": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -7.40625,
+     "cnn_affinity": 5.1740188599
+    },
+    "MS": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -6.65908,
+     "cnn_affinity": 5.682598114
+    },
+    "VDV": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.2944,
+     "cnn_affinity": 4.7032198906
+    },
+    "EEGSE": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.48227,
+     "cnn_affinity": 5.2968430519
+    },
+    "LSE": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.2041,
+     "cnn_affinity": 5.6670928001
+    },
+    "SF": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -8.55262,
+     "cnn_affinity": 5.9308819771
+    },
+    "TAY": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.77277,
+     "cnn_affinity": 6.2440662384
+    },
+    "TE": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.4176,
+     "cnn_affinity": 5.4440207481
+    },
+    "GFAE": {
+     "taste": "umami",
+     "length": 4,
+     "affinity": -8.71264,
+     "cnn_affinity": 5.2980122566
+    },
+    "CSQ": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.6578,
+     "cnn_affinity": 5.2543978691
+    },
+    "DP": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -6.55553,
+     "cnn_affinity": 4.0801749229
+    },
+    "SFE": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.43429,
+     "cnn_affinity": 5.5662446022
+    },
+    "AHLRF": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -7.65495,
+     "cnn_affinity": 6.1778006554
+    },
+    "PSG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.15031,
+     "cnn_affinity": 5.4407687187
+    },
+    "LPG": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -6.94736,
+     "cnn_affinity": 3.9997489452
+    },
+    "VAV": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -7.64376,
+     "cnn_affinity": 4.5114197731
+    },
+    "DEL": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.18475,
+     "cnn_affinity": 5.2665309906
+    },
+    "VG": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -6.51013,
+     "cnn_affinity": 4.3293876648
+    },
+    "SAEQK": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -9.61228,
+     "cnn_affinity": 6.7929668427
+    },
+    "PAQ": {
+     "taste": "umami",
+     "length": 3,
+     "affinity": -8.06239,
+     "cnn_affinity": 5.0789432526
+    },
+    "EP": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.08674,
+     "cnn_affinity": 4.2188506126
+    },
+    "EQ": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -7.84463,
+     "cnn_affinity": 5.0397715569
+    },
+    "AD": {
+     "taste": "umami",
+     "length": 2,
+     "affinity": -6.87865,
+     "cnn_affinity": 5.3499770164
+    },
+    "KSAEN": {
+     "taste": "umami",
+     "length": 5,
+     "affinity": -8.04489,
+     "cnn_affinity": 5.7725014687
+    }
+   }
+  },
+  "t2r": {
+   "n": 40,
+   "peptides": {
+    "IP": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.83729,
+     "cnn_affinity": 3.9631576538
+    },
+    "FGGF": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -9.15994,
+     "cnn_affinity": 5.5291810036
+    },
+    "LLLLL": {
+     "taste": "bitter",
+     "length": 5,
+     "affinity": -6.02999,
+     "cnn_affinity": 6.4244236946
+    },
+    "IK": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.83532,
+     "cnn_affinity": 4.4233932495
+    },
+    "LRL": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -8.43334,
+     "cnn_affinity": 5.3684043884
+    },
+    "NALPW": {
+     "taste": "bitter",
+     "length": 5,
+     "affinity": -9.5541,
+     "cnn_affinity": 6.1418833733
+    },
+    "GGGGL": {
+     "taste": "bitter",
+     "length": 5,
+     "affinity": -7.07842,
+     "cnn_affinity": 4.9484190941
+    },
+    "GLGG": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -7.33905,
+     "cnn_affinity": 4.295633316
+    },
+    "LPQE": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -8.59228,
+     "cnn_affinity": 4.3541660309
+    },
+    "FGF": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -10.21741,
+     "cnn_affinity": 5.0405545235
+    },
+    "YGY": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -10.0297,
+     "cnn_affinity": 5.8165898323
+    },
+    "FFFF": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -9.25631,
+     "cnn_affinity": 6.6194548607
+    },
+    "QLQ": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -8.34846,
+     "cnn_affinity": 5.8479385376
+    },
+    "KPK": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -8.07376,
+     "cnn_affinity": 5.400660038
+    },
+    "NALPP": {
+     "taste": "bitter",
+     "length": 5,
+     "affinity": -8.68114,
+     "cnn_affinity": 6.2556929588
+    },
+    "PR": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -7.04433,
+     "cnn_affinity": 4.259747982
+    },
+    "NALPS": {
+     "taste": "bitter",
+     "length": 5,
+     "affinity": -7.30131,
+     "cnn_affinity": 5.6640410423
+    },
+    "LY": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -8.40233,
+     "cnn_affinity": 5.3125629425
+    },
+    "LMSL": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -7.81694,
+     "cnn_affinity": 5.5114612579
+    },
+    "LEL": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -8.50551,
+     "cnn_affinity": 4.6063323021
+    },
+    "FP": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -8.09123,
+     "cnn_affinity": 4.8746204376
+    },
+    "GID": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -7.35752,
+     "cnn_affinity": 4.2030711174
+    },
+    "PP": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.95609,
+     "cnn_affinity": 3.7000370026
+    },
+    "RPFF": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -9.23903,
+     "cnn_affinity": 6.8519339561
+    },
+    "GL": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -5.97771,
+     "cnn_affinity": 3.5626628399
+    },
+    "DR": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.56994,
+     "cnn_affinity": 4.496486187
+    },
+    "KF": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -7.59306,
+     "cnn_affinity": 5.259159565
+    },
+    "VA": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.26017,
+     "cnn_affinity": 3.6055781841
+    },
+    "RPGF": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -7.94364,
+     "cnn_affinity": 6.3874893188
+    },
+    "FW": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -11.44612,
+     "cnn_affinity": 5.6457085609
+    },
+    "GLY": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -7.98076,
+     "cnn_affinity": 5.9551410675
+    },
+    "LA": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.40268,
+     "cnn_affinity": 3.6871602535
+    },
+    "RG": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.21537,
+     "cnn_affinity": 4.0458946228
+    },
+    "IVD": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -8.27318,
+     "cnn_affinity": 4.6608281136
+    },
+    "IT": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.70251,
+     "cnn_affinity": 3.9143877029
+    },
+    "AV": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -5.93523,
+     "cnn_affinity": 3.9741573334
+    },
+    "VIF": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -9.82533,
+     "cnn_affinity": 5.838634491
+    },
+    "LRF": {
+     "taste": "bitter",
+     "length": 3,
+     "affinity": -9.18897,
+     "cnn_affinity": 5.7704157829
+    },
+    "KP": {
+     "taste": "bitter",
+     "length": 2,
+     "affinity": -6.519,
+     "cnn_affinity": 4.3928275108
+    },
+    "LLLL": {
+     "taste": "bitter",
+     "length": 4,
+     "affinity": -8.40819,
+     "cnn_affinity": 5.626783371
+    }
+   }
+  }
+ }
+}

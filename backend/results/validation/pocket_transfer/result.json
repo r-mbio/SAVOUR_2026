@@ -1,0 +1,384 @@
+{
+ "pairs": [
+  {
+   "target": "TAS1R2",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 2.9046652276624685,
+   "identity": 0.3653061224489796,
+   "rmsd": 1.4299944639205933,
+   "kept": 0.9125
+  },
+  {
+   "target": "TAS1R2",
+   "template": "GRM4",
+   "family": "classC_VFT",
+   "distance_A": 2.821904924691207,
+   "identity": 0.34698275862068967,
+   "rmsd": 1.316554307937622,
+   "kept": 0.9493670886075949
+  },
+  {
+   "target": "TAS1R2",
+   "template": "CASR",
+   "family": "classC_VFT",
+   "distance_A": 2.926174848062505,
+   "identity": 0.34331337325349304,
+   "rmsd": 1.519148588180542,
+   "kept": 0.9620253164556962
+  },
+  {
+   "target": "GRM1",
+   "template": "TAS1R2",
+   "family": "classC_VFT",
+   "distance_A": 14.313502852709373,
+   "identity": 0.3653061224489796,
+   "rmsd": 2.2781832218170166,
+   "kept": 0.5694444444444444
+  },
+  {
+   "target": "GRM1",
+   "template": "GRM4",
+   "family": "classC_VFT",
+   "distance_A": 0.5866741141409639,
+   "identity": 0.4743935309973046,
+   "rmsd": 0.7987619638442993,
+   "kept": 1.0
+  },
+  {
+   "target": "GRM1",
+   "template": "CASR",
+   "family": "classC_VFT",
+   "distance_A": 1.2443951552024994,
+   "identity": 0.3581757508342603,
+   "rmsd": 1.0051867961883545,
+   "kept": 0.9746835443037974
+  },
+  {
+   "target": "GRM4",
+   "template": "TAS1R2",
+   "family": "classC_VFT",
+   "distance_A": 2.824791792769254,
+   "identity": 0.34698275862068967,
+   "rmsd": 1.2934552431106567,
+   "kept": 0.9722222222222222
+  },
+  {
+   "target": "GRM4",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 0.48679736724859474,
+   "identity": 0.4743935309973046,
+   "rmsd": 0.775209367275238,
+   "kept": 0.9875
+  },
+  {
+   "target": "GRM4",
+   "template": "CASR",
+   "family": "classC_VFT",
+   "distance_A": 1.0373571829354118,
+   "identity": 0.3112313937753721,
+   "rmsd": 1.0942391157150269,
+   "kept": 0.9493670886075949
+  },
+  {
+   "target": "CASR",
+   "template": "TAS1R2",
+   "family": "classC_VFT",
+   "distance_A": 3.027959950950966,
+   "identity": 0.34331337325349304,
+   "rmsd": 1.522704005241394,
+   "kept": 0.9722222222222222
+  },
+  {
+   "target": "CASR",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 1.2242371579336249,
+   "identity": 0.3581757508342603,
+   "rmsd": 0.909773051738739,
+   "kept": 0.9625
+  },
+  {
+   "target": "CASR",
+   "template": "GRM4",
+   "family": "classC_VFT",
+   "distance_A": 1.0380002994795388,
+   "identity": 0.3112313937753721,
+   "rmsd": 1.0477197170257568,
+   "kept": 0.9493670886075949
+  },
+  {
+   "target": "TAS2R14",
+   "template": "TAS2R16",
+   "family": "bitter",
+   "distance_A": 3.8515333393259152,
+   "identity": 0.2788844621513944,
+   "rmsd": 2.0416440963745117,
+   "kept": 0.71875
+  },
+  {
+   "target": "TAS2R14",
+   "template": "TAS2R43",
+   "family": "bitter",
+   "distance_A": 3.508444794314983,
+   "identity": 0.49429657794676807,
+   "rmsd": 1.7919435501098633,
+   "kept": 0.8
+  },
+  {
+   "target": "TAS2R14",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 2.863941676058448,
+   "identity": 0.5039370078740157,
+   "rmsd": 1.6221011877059937,
+   "kept": 0.8301886792452831
+  },
+  {
+   "target": "TAS2R16",
+   "template": "TAS2R14",
+   "family": "bitter",
+   "distance_A": 3.3849449173696375,
+   "identity": 0.2788844621513944,
+   "rmsd": 2.0463764667510986,
+   "kept": 0.5789473684210527
+  },
+  {
+   "target": "TAS2R16",
+   "template": "TAS2R43",
+   "family": "bitter",
+   "distance_A": 2.280555740791565,
+   "identity": 0.2744360902255639,
+   "rmsd": 1.6849514245986938,
+   "kept": 0.8857142857142857
+  },
+  {
+   "target": "TAS2R16",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 1.9833879774360617,
+   "identity": 0.2896825396825397,
+   "rmsd": 1.635502815246582,
+   "kept": 0.6981132075471698
+  },
+  {
+   "target": "TAS2R43",
+   "template": "TAS2R14",
+   "family": "bitter",
+   "distance_A": 1.1953527537539679,
+   "identity": 0.49429657794676807,
+   "rmsd": 2.201491594314575,
+   "kept": 0.7894736842105263
+  },
+  {
+   "target": "TAS2R43",
+   "template": "TAS2R16",
+   "family": "bitter",
+   "distance_A": 2.295897340346088,
+   "identity": 0.2744360902255639,
+   "rmsd": 1.578425407409668,
+   "kept": 0.859375
+  },
+  {
+   "target": "TAS2R43",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 1.7937797975919239,
+   "identity": 0.8880597014925373,
+   "rmsd": 1.6981273889541626,
+   "kept": 0.7735849056603774
+  },
+  {
+   "target": "TAS2R46",
+   "template": "TAS2R14",
+   "family": "bitter",
+   "distance_A": 2.9187025434316882,
+   "identity": 0.5039370078740157,
+   "rmsd": 1.801856517791748,
+   "kept": 0.7192982456140351
+  },
+  {
+   "target": "TAS2R46",
+   "template": "TAS2R16",
+   "family": "bitter",
+   "distance_A": 1.701565484559485,
+   "identity": 0.2896825396825397,
+   "rmsd": 1.7447575330734253,
+   "kept": 0.6875
+  },
+  {
+   "target": "TAS2R46",
+   "template": "TAS2R43",
+   "family": "bitter",
+   "distance_A": 1.9983510424760602,
+   "identity": 0.8880597014925373,
+   "rmsd": 1.9560097455978394,
+   "kept": 0.7428571428571429
+  }
+ ],
+ "by_family": {
+  "bitter": {
+   "n_pairs": 12,
+   "median_distance_A": 2.2882265405688265,
+   "share_within_4A": 1.0,
+   "share_within_6A": 1.0
+  },
+  "classC_VFT": {
+   "n_pairs": 12,
+   "median_distance_A": 2.0331500399468534,
+   "share_within_4A": 0.9166666666666666,
+   "share_within_6A": 0.9166666666666666
+  }
+ },
+ "best_template_per_target": {
+  "TAS1R2": {
+   "target": "TAS1R2",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 2.9046652276624685,
+   "identity": 0.3653061224489796,
+   "rmsd": 1.4299944639205933,
+   "kept": 0.9125
+  },
+  "GRM1": {
+   "target": "GRM1",
+   "template": "GRM4",
+   "family": "classC_VFT",
+   "distance_A": 0.5866741141409639,
+   "identity": 0.4743935309973046,
+   "rmsd": 0.7987619638442993,
+   "kept": 1.0
+  },
+  "GRM4": {
+   "target": "GRM4",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 0.48679736724859474,
+   "identity": 0.4743935309973046,
+   "rmsd": 0.775209367275238,
+   "kept": 0.9875
+  },
+  "CASR": {
+   "target": "CASR",
+   "template": "GRM1",
+   "family": "classC_VFT",
+   "distance_A": 1.2242371579336249,
+   "identity": 0.3581757508342603,
+   "rmsd": 0.909773051738739,
+   "kept": 0.9625
+  },
+  "TAS2R14": {
+   "target": "TAS2R14",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 2.863941676058448,
+   "identity": 0.5039370078740157,
+   "rmsd": 1.6221011877059937,
+   "kept": 0.8301886792452831
+  },
+  "TAS2R16": {
+   "target": "TAS2R16",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 1.9833879774360617,
+   "identity": 0.2896825396825397,
+   "rmsd": 1.635502815246582,
+   "kept": 0.6981132075471698
+  },
+  "TAS2R43": {
+   "target": "TAS2R43",
+   "template": "TAS2R46",
+   "family": "bitter",
+   "distance_A": 1.7937797975919239,
+   "identity": 0.8880597014925373,
+   "rmsd": 1.6981273889541626,
+   "kept": 0.7735849056603774
+  },
+  "TAS2R46": {
+   "target": "TAS2R46",
+   "template": "TAS2R43",
+   "family": "bitter",
+   "distance_A": 1.9983510424760602,
+   "identity": 0.8880597014925373,
+   "rmsd": 1.9560097455978394,
+   "kept": 0.7428571428571429
+  }
+ },
+ "best_template_overall": {
+  "n": 8,
+  "median_distance_A": 1.8885838875139926,
+  "share_within_4A": 1.0
+ },
+ "geometric_finder": {
+  "targets": [
+   {
+    "target": "TAS1R2",
+    "top1_distance_A": 5.485675676374895,
+    "best_of_top3_A": 5.485675676374895
+   },
+   {
+    "target": "GRM1",
+    "top1_distance_A": 16.17771167568947,
+    "best_of_top3_A": 16.17771167568947
+   },
+   {
+    "target": "GRM4",
+    "top1_distance_A": 4.079470228572311,
+    "best_of_top3_A": 4.079470228572311
+   },
+   {
+    "target": "CASR",
+    "top1_distance_A": 35.46476351763779,
+    "best_of_top3_A": 13.563667495411934
+   },
+   {
+    "target": "TAS2R14",
+    "top1_distance_A": 16.783323151700788,
+    "best_of_top3_A": 9.731330026112369
+   },
+   {
+    "target": "TAS2R16",
+    "top1_distance_A": 14.414123826630114,
+    "best_of_top3_A": 9.019677190099738
+   },
+   {
+    "target": "TAS2R43",
+    "top1_distance_A": 14.229148635661012,
+    "best_of_top3_A": 9.418521661622416
+   },
+   {
+    "target": "TAS2R46",
+    "top1_distance_A": 10.9367266593781,
+    "best_of_top3_A": 9.390159692918438
+   },
+   {
+    "target": "FFAR4",
+    "top1_distance_A": 9.32259552541239,
+    "best_of_top3_A": 4.803429344417152
+   },
+   {
+    "target": "FFAR1",
+    "top1_distance_A": 14.771391871613645,
+    "best_of_top3_A": 9.07717394479534
+   },
+   {
+    "target": "TRPV1",
+    "top1_distance_A": 55.19802805794673,
+    "best_of_top3_A": 37.43881442264042
+   },
+   {
+    "target": "TRPA1",
+    "top1_distance_A": 58.68838895408708,
+    "best_of_top3_A": 50.19456833708107
+   },
+   {
+    "target": "TRPM8",
+    "top1_distance_A": 2.6135969205065464,
+    "best_of_top3_A": 2.6135969205065464
+   }
+  ],
+  "share_top1_within_8A": 0.23076923076923078,
+  "share_top3_within_8A": 0.3076923076923077
+ }
+}

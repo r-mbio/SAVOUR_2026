@@ -1,0 +1,202 @@
+{
+ "brier1950": {
+  "issue": "1",
+  "DOI": "10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+  "type": "journal-article",
+  "page": "1-3",
+  "title": [
+   "VERIFICATION OF FORECASTS EXPRESSED IN TERMS OF PROBABILITY"
+  ],
+  "volume": "78",
+  "author": [
+   {
+    "given": "GLENN W.",
+    "family": "BRIER",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Monthly Weather Review"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1950,
+     1
+    ]
+   ]
+  }
+ },
+ "eberhardt2021": {
+  "DOI": "10.26434/chemrxiv.14774223.v1",
+  "title": [
+   "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-2974-7541",
+    "authenticated-orcid": false,
+    "given": "Jerome",
+    "family": "Eberhardt",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4622-3747",
+    "authenticated-orcid": false,
+    "given": "Diogo",
+    "family": "Santos-Martins",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1832-3030",
+    "authenticated-orcid": false,
+    "given": "Andreas",
+    "family": "Tillack",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5964-7111",
+    "authenticated-orcid": false,
+    "given": "Stefano",
+    "family": "Forli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Scripps Research",
+      "place": [
+       "United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     14
+    ]
+   ]
+  },
+  "type": "posted-content"
+ },
+ "mcnutt2025": {
+  "issue": "1",
+  "DOI": "10.1186/s13321-025-00973-x",
+  "type": "journal-article",
+  "title": [
+   "GNINA 1.3: the next increment in molecular docking with deep learning"
+  ],
+  "volume": "17",
+  "author": [
+   {
+    "given": "Andrew T.",
+    "family": "McNutt",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanjing",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rocco",
+    "family": "Meli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rishal",
+    "family": "Aggarwal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David Ryan",
+    "family": "Koes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Cheminformatics"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     2
+    ]
+   ]
+  },
+  "article-number": "28"
+ }
+}

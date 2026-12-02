@@ -1,0 +1,7 @@
+Test,Model,Compounds,Meat-like,AUC [95 % CI],Average precision [95 % CI]
+"Internal, similarity-clustered 5-fold CV",fingerprint random forest,"3,400",235 (6.9 %),0.942 [0.929–0.955],0.519 [0.458–0.590]
+"Internal, similarity-clustered 5-fold CV",'contains sulfur' rule,"3,400",235 (6.9 %),0.878 [0.857–0.900],0.332 [0.294–0.372]
+External (Good Scents compounds not in training),fingerprint random forest,"1,723",33 (1.9 %),0.898 [0.839–0.950],0.206 [0.123–0.348]
+External (Good Scents compounds not in training),'contains sulfur' rule,"1,723",33 (1.9 %),0.832 [0.757–0.906],0.109 [0.062–0.164]
+"External, dissimilar (Tanimoto < 0.5)",fingerprint random forest,785,17 (2.2 %),0.875 [0.753–0.958],0.235 [0.095–0.436]
+"External, dissimilar (Tanimoto < 0.5)",'contains sulfur' rule,785,17 (2.2 %),0.801 [0.684–0.909],0.098 [0.040–0.172]

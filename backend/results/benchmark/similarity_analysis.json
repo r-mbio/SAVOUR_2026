@@ -1,0 +1,786 @@
+{
+ "protocol": "Is a high score on an official test file explained by near-duplicates of training peptides?\n\nFor each test peptide: its highest sequence identity to any training peptide of the same file (1 - normalised Levenshtein distance; 1.0 = identical).\nTest peptides are split into three equal-size bins of that identity (low, middle, high) and, separately, into subsets that share no 3-mer, 4-mer or 5-mer with the training peptides.\nEach model's AUC (95 % bootstrap interval) is reported per bin. A leaky benchmark shows a steep fall of AUC from the high-identity bin to the low-identity bin; a model that\ngeneralises stays flat. A nearest-neighbour baseline (predict the label of the most similar training peptide; no learning) shows how much of the file is explained by similarity alone.\n\n  python scripts/similarity_analysis.py\nReads results/benchmark/official_matched.json (BTP640 test; xBitterT5-640, iBitter-GRE and our models) and btp720_replication.json (BTP720 test; xBitterT5-720 and our models).\nWrites results/benchmark/similarity_analysis.json and .md",
+ "BTP640 test": {
+  "n_test": 128,
+  "identity_bin_edges": [
+   0.6666666666666667,
+   0.75
+  ],
+  "median_max_identity": 0.6666666666666667,
+  "bins": {
+   "low identity": {
+    "n": 67,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.91016333938294,
+      "ci": [
+       0.8380212355212355,
+       0.9647692012288785
+      ],
+      "n": 67,
+      "n_pos": 29
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9509981851179674,
+      "ci": [
+       0.8963009907989701,
+       0.9927427486030613
+      ],
+      "n": 67,
+      "n_pos": 29
+     },
+     "Composition random forest": {
+      "auc": 0.9319419237749547,
+      "ci": [
+       0.866304192131398,
+       0.9767045890937021
+      ],
+      "n": 67,
+      "n_pos": 29
+     },
+     "xBitterT5-640": {
+      "auc": 0.9519056261343013,
+      "ci": [
+       0.8971296154825568,
+       0.9918929816913689
+      ],
+      "n": 67,
+      "n_pos": 29
+     },
+     "iBitter-GRE": {
+      "auc": 0.9673321234119782,
+      "ci": [
+       0.917403962492438,
+       0.9972776769509982
+      ],
+      "n": 67,
+      "n_pos": 29
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.6320326678765881,
+      "ci": [
+       0.5040089858058607,
+       0.7481856871507654
+      ],
+      "n": 67,
+      "n_pos": 29
+     }
+    }
+   },
+   "middle": {
+    "n": 21,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9807692307692308,
+      "ci": [
+       0.9090909090909092,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.951923076923077,
+      "ci": [
+       0.8220748299319728,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     },
+     "Composition random forest": {
+      "auc": 0.951923076923077,
+      "ci": [
+       0.8220748299319728,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     },
+     "xBitterT5-640": {
+      "auc": 0.9615384615384616,
+      "ci": [
+       0.8544781144781144,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     },
+     "iBitter-GRE": {
+      "auc": 0.9615384615384616,
+      "ci": [
+       0.8469387755102041,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.9375,
+      "ci": [
+       0.781743881118881,
+       1.0
+      ],
+      "n": 21,
+      "n_pos": 13
+     }
+    }
+   },
+   "high identity": {
+    "n": 40,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9823232323232323,
+      "ci": [
+       0.9449965538847118,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9924242424242424,
+      "ci": [
+       0.969295476342711,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     },
+     "Composition random forest": {
+      "auc": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     },
+     "xBitterT5-640": {
+      "auc": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     },
+     "iBitter-GRE": {
+      "auc": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.9962121212121212,
+      "ci": [
+       0.9804519807449495,
+       1.0
+      ],
+      "n": 40,
+      "n_pos": 22
+     }
+    }
+   },
+   "no shared 3-mer": {
+    "n": 38,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9166666666666666,
+      "ci": [
+       0.8094494047619046,
+       0.9834399002140519
+      ],
+      "n": 38,
+      "n_pos": 20
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9638888888888889,
+      "ci": [
+       0.897205459770115,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 20
+     },
+     "Composition random forest": {
+      "auc": 0.9111111111111111,
+      "ci": [
+       0.8068157944996179,
+       0.9833795013850415
+      ],
+      "n": 38,
+      "n_pos": 20
+     },
+     "xBitterT5-640": {
+      "auc": 0.9583333333333335,
+      "ci": [
+       0.8769187675070028,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 20
+     },
+     "iBitter-GRE": {
+      "auc": 0.95,
+      "ci": [
+       0.8559556786703602,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 20
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.6458333333333333,
+      "ci": [
+       0.4891875,
+       0.8109282491405652
+      ],
+      "n": 38,
+      "n_pos": 20
+     }
+    }
+   },
+   "no shared 4-mer": {
+    "n": 74,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.933481152993348,
+      "ci": [
+       0.8776879938186302,
+       0.9757626748251749
+      ],
+      "n": 74,
+      "n_pos": 33
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9741315594974131,
+      "ci": [
+       0.9360289740896358,
+       0.9978207781985344
+      ],
+      "n": 74,
+      "n_pos": 33
+     },
+     "Composition random forest": {
+      "auc": 0.9526977087952697,
+      "ci": [
+       0.9044852938984212,
+       0.9866071428571428
+      ],
+      "n": 74,
+      "n_pos": 33
+     },
+     "xBitterT5-640": {
+      "auc": 0.9704360679970436,
+      "ci": [
+       0.9291351183429469,
+       0.9963240669074648
+      ],
+      "n": 74,
+      "n_pos": 33
+     },
+     "iBitter-GRE": {
+      "auc": 0.9726533628972653,
+      "ci": [
+       0.9308225732600732,
+       0.997821778002699
+      ],
+      "n": 74,
+      "n_pos": 33
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.713229859571323,
+      "ci": [
+       0.607426785782938,
+       0.8154811198203963
+      ],
+      "n": 74,
+      "n_pos": 33
+     }
+    }
+   },
+   "no shared 5-mer": {
+    "n": 84,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9361823361823363,
+      "ci": [
+       0.888288770053476,
+       0.97527366978994
+      ],
+      "n": 84,
+      "n_pos": 39
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9652421652421652,
+      "ci": [
+       0.9233201151336162,
+       0.9943279306428565
+      ],
+      "n": 84,
+      "n_pos": 39
+     },
+     "Composition random forest": {
+      "auc": 0.9566951566951567,
+      "ci": [
+       0.9164678352401566,
+       0.9874163329519451
+      ],
+      "n": 84,
+      "n_pos": 39
+     },
+     "xBitterT5-640": {
+      "auc": 0.9612535612535613,
+      "ci": [
+       0.9171629312894203,
+       0.9931623931623932
+      ],
+      "n": 84,
+      "n_pos": 39
+     },
+     "iBitter-GRE": {
+      "auc": 0.9777777777777779,
+      "ci": [
+       0.9456364482689211,
+       0.9982356799862803
+      ],
+      "n": 84,
+      "n_pos": 39
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.7484330484330485,
+      "ci": [
+       0.654551360349095,
+       0.8362510676619133
+      ],
+      "n": 84,
+      "n_pos": 39
+     }
+    }
+   },
+   "all": {
+    "n": 128,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9482421875,
+      "ci": [
+       0.9112877851906762,
+       0.9775364073411236
+      ],
+      "n": 128,
+      "n_pos": 64
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.96630859375,
+      "ci": [
+       0.9372423328305681,
+       0.9906410263391308
+      ],
+      "n": 128,
+      "n_pos": 64
+     },
+     "Composition random forest": {
+      "auc": 0.967041015625,
+      "ci": [
+       0.9374847374847375,
+       0.9889366112092202
+      ],
+      "n": 128,
+      "n_pos": 64
+     },
+     "xBitterT5-640": {
+      "auc": 0.9677734375,
+      "ci": [
+       0.9355218637491699,
+       0.9947925646551725
+      ],
+      "n": 128,
+      "n_pos": 64
+     },
+     "iBitter-GRE": {
+      "auc": 0.975341796875,
+      "ci": [
+       0.9481895462914856,
+       0.996046454163578
+      ],
+      "n": 128,
+      "n_pos": 64
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.857666015625,
+      "ci": [
+       0.79411076933832,
+       0.9152770935960591
+      ],
+      "n": 128,
+      "n_pos": 64
+     }
+    }
+   }
+  }
+ },
+ "BTP720 test": {
+  "n_test": 144,
+  "identity_bin_edges": [
+   0.6666666666666667,
+   0.75
+  ],
+  "median_max_identity": 0.6666666666666667,
+  "bins": {
+   "low identity": {
+    "n": 86,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9207175925925926,
+      "ci": [
+       0.8505140110865619,
+       0.9766994996873046
+      ],
+      "n": 86,
+      "n_pos": 32
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9207175925925927,
+      "ci": [
+       0.8518501984126983,
+       0.9682107204546114
+      ],
+      "n": 86,
+      "n_pos": 32
+     },
+     "Composition random forest": {
+      "auc": 0.9160879629629629,
+      "ci": [
+       0.8413459476843912,
+       0.968343837535014
+      ],
+      "n": 86,
+      "n_pos": 32
+     },
+     "xBitterT5-720": {
+      "auc": 0.9502314814814815,
+      "ci": [
+       0.8975564481324544,
+       0.9866898148148148
+      ],
+      "n": 86,
+      "n_pos": 32
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.7939814814814815,
+      "ci": [
+       0.6960523364404413,
+       0.8815899933022211
+      ],
+      "n": 86,
+      "n_pos": 32
+     }
+    }
+   },
+   "middle": {
+    "n": 20,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9642857142857143,
+      "ci": [
+       0.84375,
+       1.0
+      ],
+      "n": 20,
+      "n_pos": 14
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9761904761904763,
+      "ci": [
+       0.8927884615384615,
+       1.0
+      ],
+      "n": 20,
+      "n_pos": 14
+     },
+     "Composition random forest": {
+      "auc": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "n": 20,
+      "n_pos": 14
+     },
+     "xBitterT5-720": {
+      "auc": 1.0,
+      "ci": [
+       0.9999999999999999,
+       1.0
+      ],
+      "n": 20,
+      "n_pos": 14
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.886904761904762,
+      "ci": [
+       0.625,
+       1.0
+      ],
+      "n": 20,
+      "n_pos": 14
+     }
+    }
+   },
+   "high identity": {
+    "n": 38,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9871794871794871,
+      "ci": [
+       0.951923076923077,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 26
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9871794871794871,
+      "ci": [
+       0.9499107142857143,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 26
+     },
+     "Composition random forest": {
+      "auc": 1.0,
+      "ci": [
+       0.9999999999999999,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 26
+     },
+     "xBitterT5-720": {
+      "auc": 1.0,
+      "ci": [
+       0.9999999999999999,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 26
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "n": 38,
+      "n_pos": 26
+     }
+    }
+   },
+   "no shared 3-mer": {
+    "n": 54,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9567099567099567,
+      "ci": [
+       0.878189130915524,
+       1.0
+      ],
+      "n": 54,
+      "n_pos": 21
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9523809523809523,
+      "ci": [
+       0.8831900352733686,
+       0.9938344226579521
+      ],
+      "n": 54,
+      "n_pos": 21
+     },
+     "Composition random forest": {
+      "auc": 0.9494949494949495,
+      "ci": [
+       0.8806818181818182,
+       0.99018639067563
+      ],
+      "n": 54,
+      "n_pos": 21
+     },
+     "xBitterT5-720": {
+      "auc": 0.961038961038961,
+      "ci": [
+       0.8951591748768473,
+       0.9984983232228297
+      ],
+      "n": 54,
+      "n_pos": 21
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.8181818181818181,
+      "ci": [
+       0.7067755427841635,
+       0.9141568575423044
+      ],
+      "n": 54,
+      "n_pos": 21
+     }
+    }
+   },
+   "no shared 4-mer": {
+    "n": 100,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9428804569563444,
+      "ci": [
+       0.8841954447243395,
+       0.9858339646464646
+      ],
+      "n": 100,
+      "n_pos": 43
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9469604243166054,
+      "ci": [
+       0.8985357073312245,
+       0.9814399585921325
+      ],
+      "n": 100,
+      "n_pos": 43
+     },
+     "Composition random forest": {
+      "auc": 0.9528763769889841,
+      "ci": [
+       0.9080386778535866,
+       0.9826019934101693
+      ],
+      "n": 100,
+      "n_pos": 43
+     },
+     "xBitterT5-720": {
+      "auc": 0.9649122807017543,
+      "ci": [
+       0.9252825065325065,
+       0.9917321207110376
+      ],
+      "n": 100,
+      "n_pos": 43
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.839249286005712,
+      "ci": [
+       0.7556776484178578,
+       0.9093163991480961
+      ],
+      "n": 100,
+      "n_pos": 43
+     }
+    }
+   },
+   "no shared 5-mer": {
+    "n": 113,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9452877925363694,
+      "ci": [
+       0.9006206288967199,
+       0.9841269841269841
+      ],
+      "n": 113,
+      "n_pos": 51
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9459203036053131,
+      "ci": [
+       0.9044430512016718,
+       0.9786975772765245
+      ],
+      "n": 113,
+      "n_pos": 51
+     },
+     "Composition random forest": {
+      "auc": 0.9478178368121442,
+      "ci": [
+       0.9005827263471179,
+       0.9791310655846083
+      ],
+      "n": 113,
+      "n_pos": 51
+     },
+     "xBitterT5-720": {
+      "auc": 0.9677419354838709,
+      "ci": [
+       0.934107253325085,
+       0.9907103747566516
+      ],
+      "n": 113,
+      "n_pos": 51
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.8703352308665402,
+      "ci": [
+       0.7977977788549979,
+       0.929413040348015
+      ],
+      "n": 113,
+      "n_pos": 51
+     }
+    }
+   },
+   "all": {
+    "n": 144,
+    "models": {
+     "Our recipe (ESM-2 + 15 features, LR; layer 16/22/33)": {
+      "auc": 0.9562114197530863,
+      "ci": [
+       0.9198367445924773,
+       0.9873778067923638
+      ],
+      "n": 144,
+      "n_pos": 72
+     },
+     "Tuned A: ESM-2 only, LR (layer 8-33)": {
+      "auc": 0.9558256172839507,
+      "ci": [
+       0.9216656819357244,
+       0.9821307111361292
+      ],
+      "n": 144,
+      "n_pos": 72
+     },
+     "Composition random forest": {
+      "auc": 0.9656635802469137,
+      "ci": [
+       0.934129107285803,
+       0.9884062444949626
+      ],
+      "n": 144,
+      "n_pos": 72
+     },
+     "xBitterT5-720": {
+      "auc": 0.9797453703703703,
+      "ci": [
+       0.9583009496066179,
+       0.9949375171454324
+      ],
+      "n": 144,
+      "n_pos": 72
+     },
+     "Nearest-neighbour (no learning)": {
+      "auc": 0.919849537037037,
+      "ci": [
+       0.8736087155619662,
+       0.9588429951690822
+      ],
+      "n": 144,
+      "n_pos": 72
+     }
+    }
+   }
+  }
+ }
+}

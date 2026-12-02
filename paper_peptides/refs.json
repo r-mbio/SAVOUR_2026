@@ -1,0 +1,23 @@
+{
+ "pepbenchmark": {
+  "fmt": "Zhang J, Wang R, Zhou K, Xiao T, et al. PepBenchmark: A Standardized Benchmark for Peptide Machine Learning. arXiv:2604.10531. 2026.",
+  "id": "arXiv:2604.10531",
+  "title": "PepBenchmark: A Standardized Benchmark for Peptide Machine Learning",
+  "year": 2026,
+  "check": "arXiv record"
+ },
+ "saltymeta": {
+  "fmt": "Chen W, Li W, He Y, Yang Y. SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction. arXiv:2609.16809. 2026.",
+  "id": "arXiv:2609.16809",
+  "title": "SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction",
+  "year": 2026,
+  "check": "arXiv record"
+ },
+ "guo2017": {
+  "fmt": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. arXiv:1706.04599. 2017.",
+  "id": "arXiv:1706.04599",
+  "title": "On Calibration of Modern Neural Networks",
+  "year": 2017,
+  "check": "arXiv record"
+ }
+}

@@ -1,0 +1,168 @@
+sequence,label,kokumi,umami,bitter,sweet,source,reference
+EV,sweet,0,1,1,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI1:10.1271/bbb1961.52.91 DOI2:10.1271/bbb1961.52.871 DOI3:10.1080/00021369.1988.10868747 DOI4:10.3390/ijms20235978
+NNP,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2018.11.114
+EAGIQ,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI1:10.1016/j.foodchem.2016.03.058 DOI2:10.1038/s41598-022-25935-3
+LPEEV,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2016.03.058
+KSAEN,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2020.128522
+VADLMR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2021.130249
+STELFK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2021.130249
+DALKKK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2021.130249
+AQALQAQA,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2016.03.058
+RPNPFENR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2019.126053
+GRVSNCAA,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2020.128522
+GLLPDGTPR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2019.126053
+LLLPGELAF,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2022.134812
+GPAGPAGPR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2020.128522
+MAASGDVGK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2022.134812
+ANPGPVRDLR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2019.126053
+QVAIAHRDAK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2019.126053
+AGFAGDDAPR,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2020.127204
+GFSFTTTAER,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2022.134812
+DAGVIAGLNVLR,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2020.127204
+NALKSVECYDAR,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1002/jsfa.10943
+YLASCLSSVKEEK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1002/jsfa.10943
+LYER,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2016.11.133
+VRSY,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2016.11.133
+KGRYER,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.1016/j.foodchem.2016.11.133
+NWDDMEK,sweet,0,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.7506/spkx1002-6630-20200917-231
+ASLDGEFKG,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.7506/spkx1002-6630-20200917-231
+ALASLDGEFKG,sweet,1,1,0,1,SynchronyML/Auto_Taste_ML; TastePepMap,All_Taste_Peptides_with_single_taste.csv; DOI:10.7506/spkx1002-6630-20200917-231
+K,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=15aaa
+AA,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1271/bbb1961.52.91
+AGG,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+GAG,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+GGA,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+AAG,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+AGA,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+GAA,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=16aaa; DOI:10.1016/j.foodchem.2022.134812
+AAA,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=17aaa; DOI:10.1271/bbb1961.54.1401
+V,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=17aaa
+VGV,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=17aaa; DOI:10.1271/bbb1961.52.91
+G,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=17aaa
+P,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=18aaa
+KGD,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=19aaa; DOI:10.1080/00021369.1989.10869317
+KGSLADEE,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=19aaa; DOI:10.1271/bbb.59.689
+KGDEE,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=20aaa; DOI1:10.1271/bbb.59.689 DOI2:10.1016/j.foodchem.2022.134812
+EEDGK,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=20aaa; DOI:10.1271/bbb.59.689
+A,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=20aaa
+ADE,sweet,0,1,1,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=20aaa; DOI1:10.3390/ijms20235978 DOI2:10.1016/j.foodchem.2022.134935
+ED,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=24aaa
+EE,sweet,0,0,0,1,BIOPEP-UWM,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=24aaa
+LLLPGELAK,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=34aaa; DOI:10.1016/j.foodchem.2020.127204
+GYSFTTTAER,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=34aaa; DOI:10.1016/j.foodchem.2020.127204
+DTYNPR,sweet,0,1,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=37aaa; DOI:10.3390/foods12183398
+VP,sweet,0,0,0,1,BIOPEP-UWM; TastePepMap,https://biochemia.uwm.edu.pl/biopep/sensory_data.php?pageNum_result1=39aaa; DOI1:10.3390/ijms20235978 DOI2:10.7506/spkx1002-6630-20221103-030 DOI3:10.1021/acs.jafc.3c04479
+EL,sweet,0,1,1,1,TastePepMap,DOI1:10.1080/00021369.1988.10868747 DOI2:10.3390/ijms20235978 DOI3:10.1016/j.foodchem.2022.134812
+CPR,sweet,0,0,0,1,TastePepMap,DOI:10.1111/ijfs.13893
+SGVQ,sweet,0,0,0,1,TastePepMap,DOI:10.1111/ijfs.13893
+PC,sweet,0,0,0,1,TastePepMap,DOI:10.1111/ijfs.13893
+DEESLA,sweet,0,0,1,1,TastePepMap,DOI:10.1016/j.foodchem.2018.11.114
+PAATIPE,sweet,0,1,1,1,TastePepMap,DOI:10.1016/j.foodchem.2020.128522
+ADGLWL,sweet,0,1,1,1,TastePepMap,DOI:10.1007/s00217-021-03734-w
+AGDDAPR,sweet,0,1,1,1,TastePepMap,DOI:10.1007/s00217-021-03734-w
+KDGGGGK,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-021-03734-w
+FAGDDAPR,sweet,0,1,0,1,TastePepMap,DOI1:10.1007/s00217-021-03734-w DOI2:10.1016/j.foodchem.2022.132455 DOI3:10.1016/j.foodchem.2022.132870
+YYGSNSA,sweet,0,1,0,1,TastePepMap,DOI1:10.1016/j.chroma.2019.03.003 DOI2:10.1016/j.foodchem.2022.134935
+SADETPR,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.2c09178
+SDRKIPEK,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.2c09178
+VENQQLAL,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-022-04061-4
+MDAIKKMQ,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodres.2023.113211
+RKYEEVAR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodres.2023.113211
+YVGDEAQSKRG,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodres.2023.113211
+VNVDEVGGEALGR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodres.2023.113211
+CN,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137386
+CRD,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137386
+GESMTDGF,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137386
+DGC,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137386
+TETKTFTLK,sweet,0,1,1,1,TastePepMap,DOI:10.1002/jsfa.12319
+LKYPLE,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c05395
+DWDPHGL,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.jfca.2023.105822
+DERF,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.lwt.2024.115780
+EKNRLNFLK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.lwt.2024.115780
+GKEKVNELSK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.lwt.2024.115780
+NAVPIPTPTLNREQ,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.lwt.2024.115780
+NMAINPSKENL,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.lwt.2024.115780
+EWVPVTK,sweet,0,1,0,1,TastePepMap,DOI:10.1039/d3fo05406c
+ME,sweet,0,1,1,1,TastePepMap,DOI:10.1016/j.fbio.2024.103661
+EA,sweet,0,1,1,1,TastePepMap,DOI1:10.1016/j.fbio.2024.103661 DOI2:10.1038/s41598-022-25935-3
+KF,sweet,0,0,1,1,TastePepMap,DOI:10.1080/00021369.1987.10868574
+GFP,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodres.2018.02.047
+VPY,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodres.2018.02.047
+PG,sweet,0,0,1,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+IPIPATKT,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-021-03734-w
+VVLNPVARVE,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2021.130249
+LLDAFFFDNK,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.10943
+AKLTSLEEECQR,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.10943
+SGVVAAVNDAAKDFHG,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.10943
+VLSLNSGTEAVEAAIK,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.10943
+IKDPHVD,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.132455
+VLPTDQNFILR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2019.126053
+VTADESQQDVLK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2019.126053
+PDVQAAFQK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.132870
+FQKVVA,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.12319
+HVKELE,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.12319
+AEVKKAP,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.12319
+KALSEEL,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.12319
+LLLHALL,sweet,0,0,1,1,TastePepMap,DOI:10.1021/acs.jafc.2c06237
+ATQ,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+ECH,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+NQS,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+KSQAKEVK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134562
+KTGLSPDQF,sweet,0,1,0,1,TastePepMap,DOI:10.7506/spkx1002-6630-20200917-231
+VDFDDLHR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+KEPNRQWTPR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+PFGNTHNNFK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+YDSTHGRFKGEVK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+TGESGAGKTVNTKR,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+AGKNTNGSQF,sweet,0,1,1,1,TastePepMap,DOI:10.1021/acs.jafc.3c04608
+DEAVARGATF,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04608
+REESDFQSSF,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04608
+SEETTTGVHH,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04608
+WNNDAFQSSTN,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04608
+HEGEQGQEG,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+AAPHENATLH,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+ESHQQTLDD,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+LPG,sweet,0,1,1,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+LPGD,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+DAP,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+EDAP,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+LSE,sweet,0,1,1,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+AT,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+DAT,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+AEINKILGN,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c01251
+GSAQA,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-022-04061-4
+ISKEK,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-022-04061-4
+LPKERLYV,sweet,0,1,0,1,TastePepMap,DOI:10.1007/s00217-022-04061-4
+DQEDDLDESLIGVK,sweet,0,1,0,1,TastePepMap,DOI:10.1111/jfpp.15255
+FNEIIKETST,sweet,0,1,0,1,TastePepMap,DOI:10.1111/jfpp.15255
+TIGHVDHGKTTLT,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.136807
+YVDPNVLPE,sweet,0,1,1,1,TastePepMap,DOI:10.1016/j.foodchem.2023.136807
+MNLHLSF,sweet,0,1,1,1,TastePepMap,DOI:10.1021/acs.jafc.3c02471
+EAF,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137057
+SNGNE,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137057
+MGPENGV,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2023.137057
+AEDLSTLR,sweet,0,1,1,1,TastePepMap,DOI1:10.1016/j.foodchem.2022.134137 DOI2:10.1016/j.foodchem.2022.134812
+KVDVDSLK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+AVLEEAQKVELK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134137
+FEGGSIE,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2021.130647
+KDFPEAHSQAT,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2021.130647
+GSQPAEGAK,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2021.130647
+KALSEELDN,sweet,0,1,0,1,TastePepMap,DOI:10.1002/jsfa.12319
+MKIEKENAL,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+GALEQILQ,sweet,0,1,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04943
+AM,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134812
+VGYDAE,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2024.138570
+GATGRDGAR,sweet,0,0,0,1,TastePepMap,DOI:10.1016/j.foodchem.2024.138570
+GETGEAGER,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2024.138570
+YGGTPPFV,sweet,0,1,0,1,TastePepMap,DOI1:10.1038/s41598-022-25935-3 DOI2:10.1021/acs.jafc.3c04479
+EG,sweet,0,1,1,1,TastePepMap,DOI1:10.1271/bbb.60.1637 DOI2:10.1038/s41598-022-25935-3 DOI3:10.1021/acs.jafc.3c04479
+PK,sweet,0,0,1,1,TastePepMap,DOI1:10.1080/00021369.1988.10868632 DOI2:10.1021/acs.jafc.3c04479
+TF,sweet,0,0,0,1,TastePepMap,DOI:10.1271/bbb1961.51.3309
+LQ,sweet,0,0,1,1,TastePepMap,DOI1:10.1021/acs.jafc.3c04479 DOI2:10.1016/j.foodchem.2022.134812
+IE,sweet,0,1,1,1,TastePepMap,DOI1:10.1021/acs.jafc.3c04479 DOI2:10.1016/j.foodchem.2022.134812
+YGGTPFV,sweet,0,0,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04479
+LLPGELAK,sweet,0,0,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04479
+GYSFLLAER,sweet,0,0,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04479
+AGFAGRRAPR,sweet,0,0,0,1,TastePepMap,DOI:10.1021/acs.jafc.3c04479
+GFSSEFLA,sweet,0,0,0,1,TastePepMap,DOI:10.1039/d2fo01389d
+LLEEKLK,sweet,0,1,0,1,TastePepMap,DOI:10.1016/j.foodchem.2022.134562

@@ -1,0 +1,12 @@
+juen2025 | doi:10.1016/j.cell.2025.04.021 | Juen | 2025
+qi2022 | doi:10.1111/1541-4337.12916 | Qi | 2022
+liu2024bitter | doi:10.3390/ijms25189844 | Liu | 2024
+shen2025 | doi:10.1016/j.fochx.2025.102544 | Shen | 2025
+yamasaki1978 | A peptide with delicious taste | Yamasaki | 1978
+tamura1989 | The relationship between taste and primary structure of delicious peptide (Lys-Gly-Asp-Glu-Glu-Ser-Leu-Ala) from beef soup | Tamura | 1989
+dipizio2024 | bitter peptides graph convolutional network protein language model design Journal of Cheminformatics | Di Pizio | 2024
+butre2015 | Towards predicting protein hydrolysis by bovine trypsin | Butré | 2014
+song2012 | PROSPER: an integrated feature-based tool for predicting protease substrate cleavage sites | Song | 2012
+yang2021 | DeepDigest: prediction of protein proteolytic digestion with deep learning | Yang | 2021
+struct2023 | Predicting structural susceptibility of proteins to proteolytic processing | Kuenzel OR Garcia OR Baudry | 2023
+soysauce2022 | sensoproteomics soy sauce umami kokumi salt-enhancing peptides LC-DMS-MS/MS | Schmidt OR Hofmann OR Dawid | 2022

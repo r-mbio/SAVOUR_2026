@@ -1,0 +1,43 @@
+{
+  "eps": 0.1,
+  "n_candidates": 357,
+  "tasks": {
+    "umami": {
+      "layer": 16,
+      "ad_threshold_cosine_dist": 0.4475230574607849,
+      "share_test_out_of_domain": 0.034408602150537634,
+      "share_candidates_out_of_domain": 0.04481792717086835,
+      "n_val_pos": 123,
+      "n_val_neg": 553,
+      "coverage_test_positives": 0.9280575539568345,
+      "coverage_test_negatives": 0.8976377952755905,
+      "nominal_coverage": 0.9,
+      "share_candidates_confident_positive": 0.7507002801120448
+    },
+    "kokumi": {
+      "layer": 33,
+      "ad_threshold_cosine_dist": 0.4330909848213196,
+      "share_test_out_of_domain": 0.03118279569892473,
+      "share_candidates_out_of_domain": 0.014005602240896359,
+      "n_val_pos": 32,
+      "n_val_neg": 510,
+      "coverage_test_positives": 0.9473684210526315,
+      "coverage_test_negatives": 0.8686274509803922,
+      "nominal_coverage": 0.9,
+      "share_candidates_confident_positive": 0.680672268907563
+    },
+    "bitter": {
+      "layer": 22,
+      "ad_threshold_cosine_dist": 0.4397593140602112,
+      "share_test_out_of_domain": 0.03870967741935484,
+      "share_candidates_out_of_domain": 0.06722689075630252,
+      "n_val_pos": 68,
+      "n_val_neg": 602,
+      "coverage_test_positives": 0.94,
+      "coverage_test_negatives": 0.8719611021069692,
+      "nominal_coverage": 0.9,
+      "share_candidates_confident_positive": 0.0056022408963585435
+    }
+  },
+  "share_candidates_out_of_domain_any_task": 0.08123249299719888
+}

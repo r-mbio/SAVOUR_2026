@@ -1,0 +1,625 @@
+{
+ "charoenkwan2020umami": {
+  "fmt": "Charoenkwan P, Yana J, Nantasenamat C, Hasan MM, Shoombuatong W. iUmami-SCM: A Novel Sequence-Based Predictor for Prediction and Analysis of Umami Peptides Using a Scoring Card Method with Propensity Scores of Dipeptides. Journal of Chemical Information and Modeling. 2020;60(12):6666-6678. doi:10.1021/acs.jcim.0c00707",
+  "id": "doi:10.1021/acs.jcim.0c00707",
+  "title": "iUmami-SCM: A Novel Sequence-Based Predictor for Prediction\nand Analysis of Umami Peptides Using a Scoring Card Method with Propensity\nScores of Dipeptides",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "charoenkwan2020bitter": {
+  "fmt": "Charoenkwan P, Yana J, Schaduangrat N, Nantasenamat C, Hasan MM, Shoombuatong W. iBitter-SCM: Identification and characterization of bitter peptides using a scoring card method with propensity scores of dipeptides. Genomics. 2020;112(4):2813-2822. doi:10.1016/j.ygeno.2020.03.019",
+  "id": "doi:10.1016/j.ygeno.2020.03.019",
+  "title": "iBitter-SCM: Identification and characterization of bitter peptides using a scoring card method with propensity scores of dipeptides",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "charoenkwan2021bert": {
+  "fmt": "Charoenkwan P, Nantasenamat C, Hasan MM, Manavalan B, Shoombuatong W. BERT4Bitter: a bidirectional encoder representations from transformers (BERT)-based model for improving the prediction of bitter peptides. Bioinformatics. 2021;37(17):2556-2562. doi:10.1093/bioinformatics/btab133",
+  "id": "doi:10.1093/bioinformatics/btab133",
+  "title": "BERT4Bitter: a bidirectional encoder representations from transformers (BERT)-based model for improving the prediction of bitter peptides",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "he2024kokumi": {
+  "fmt": "He Y, Liu K, Yu X, Yang H, Han W. Building a Kokumi Database and Machine Learning-Based Prediction: A Systematic Computational Study on Kokumi Analysis. Journal of Chemical Information and Modeling. 2024;64(7):2670-2680. doi:10.1021/acs.jcim.3c01728",
+  "id": "doi:10.1021/acs.jcim.3c01728",
+  "title": "Building a Kokumi Database and Machine Learning-Based Prediction: A Systematic Computational Study on Kokumi Analysis",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "lin2023": {
+  "fmt": "Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science. 2023;379(6637):1123-1130. doi:10.1126/science.ade2574",
+  "id": "doi:10.1126/science.ade2574",
+  "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "ibrahem2024": {
+  "fmt": "Ibrahem E, Osman A, Taha H, Abo El-Maati MF, Sitohy B, Sitohy M. Anticarcinogenic cationic peptides derived from tryptic hydrolysis of β-lactoglobulin. Frontiers in Molecular Biosciences. 2025;11:1444457. doi:10.3389/fmolb.2024.1444457",
+  "id": "doi:10.3389/fmolb.2024.1444457",
+  "title": "Anticarcinogenic cationic peptides derived from tryptic hydrolysis of β-lactoglobulin",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "jiang2022": {
+  "fmt": "Jiang L, Jiang J, Wang X, Zhang Y, Zheng B, Liu S, et al. IUP-BERT: Identification of Umami Peptides Based on BERT Features. Foods. 2022;11(22):3742. doi:10.3390/foods11223742",
+  "id": "doi:10.3390/foods11223742",
+  "title": "IUP-BERT: Identification of Umami Peptides Based on BERT Features",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "jiang2023": {
+  "fmt": "Jiang J, Li J, Li J, Pei H, Li M, Zou Q, et al. A Machine Learning Method to Identify Umami Peptide Sequences by Using Multiplicative LSTM Embedded Features. Foods. 2023;12(7):1498. doi:10.3390/foods12071498",
+  "id": "doi:10.3390/foods12071498",
+  "title": "A Machine Learning Method to Identify Umami Peptide Sequences by Using Multiplicative LSTM Embedded Features",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "lv2025": {
+  "fmt": "Lv J, Geng A, Pan Z, Wei L, Zou Q, Zhang Z, et al. iBitter-GRE: A Novel Stacked Bitter Peptide Predictor with ESM-2 and Multi-View Features. Journal of Molecular Biology. 2025;437(8):169005. doi:10.1016/j.jmb.2025.169005",
+  "id": "doi:10.1016/j.jmb.2025.169005",
+  "title": "iBitter-GRE: A Novel Stacked Bitter Peptide Predictor with ESM-2 and Multi-View Features",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "mei2025": {
+  "fmt": "Mei Y, Wu X, Xie R, Wu Y, Du H, Chen W, et al. Identification of Novel Umami Peptides from Yak Bone Collagen and Mechanism Exploration Through In Silico Discovery, Molecular Docking, and Electronic Tongue. Foods. 2025;14(23):4057. doi:10.3390/foods14234057",
+  "id": "doi:10.3390/foods14234057",
+  "title": "Identification of Novel Umami Peptides from Yak Bone Collagen and Mechanism Exploration Through In Silico Discovery, Molecular Docking, and Electronic Tongue",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "nguyen2025": {
+  "fmt": "Nguyen NDH, Pham NT, Tran DT, Wei L, Malik A, Manavalan B. xBitterT5: an explainable transformer-based framework with multimodal inputs for identifying bitter-taste peptides. Journal of Cheminformatics. 2025;17(1):127. doi:10.1186/s13321-025-01078-1",
+  "id": "doi:10.1186/s13321-025-01078-1",
+  "title": "xBitterT5: an explainable transformer-based framework with multimodal inputs for identifying bitter-taste peptides",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "yu2024": {
+  "fmt": "Yu Y, Liu S, Zhang X, Yu W, Pei X, Liu L, et al. Identification and prediction of milk-derived bitter taste peptides based on peptidomics technology and machine learning method. Food Chemistry. 2024;433:137288. doi:10.1016/j.foodchem.2023.137288",
+  "id": "doi:10.1016/j.foodchem.2023.137288",
+  "title": "Identification and prediction of milk-derived bitter taste peptides based on peptidomics technology and machine learning method",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "pei2024": {
+  "fmt": "Pei Q, Wu L, Gao K, Liang X, Fang Y, Zhu J, et al. BioT5+: Towards Generalized Biological Understanding with IUPAC Integration and Multi-task Tuning. Findings of the Association for Computational Linguistics ACL 2024. 2024:1216-1240. doi:10.18653/v1/2024.findings-acl.71",
+  "id": "doi:10.18653/v1/2024.findings-acl.71",
+  "title": "BioT5+: Towards Generalized Biological Understanding with IUPAC Integration and Multi-task Tuning",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "francoeur2020": {
+  "fmt": "Francoeur PG, Masuda T, Sunseri J, Jia A, Iovanisci RB, Snyder I, et al. Three-Dimensional Convolutional Neural Networks and a Cross-Docked Data Set for Structure-Based Drug Design. Journal of Chemical Information and Modeling. 2020;60(9):4200-4215. doi:10.1021/acs.jcim.0c00411",
+  "id": "doi:10.1021/acs.jcim.0c00411",
+  "title": "Three-Dimensional Convolutional Neural Networks and a Cross-Docked Data Set for Structure-Based Drug Design",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "passaro2025": {
+  "fmt": "Passaro S, Corso G, Wohlwend J, Reveiz M, Thaler S, Somnath VR, et al. Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction. 2025. doi:10.1101/2025.06.14.659707",
+  "id": "doi:10.1101/2025.06.14.659707",
+  "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "ohsu2010": {
+  "fmt": "Ohsu T, Amino Y, Nagasaki H, Yamanaka T, Takeshita S, Hatanaka T, et al. Involvement of the Calcium-sensing Receptor in Human Taste Perception. Journal of Biological Chemistry. 2010;285(2):1016-1022. doi:10.1074/jbc.m109.029165",
+  "id": "doi:10.1074/jbc.m109.029165",
+  "title": "Involvement of the Calcium-sensing Receptor in Human Taste Perception",
+  "year": 2010,
+  "check": "Crossref record"
+ },
+ "nelson2002": {
+  "fmt": "Nelson G, Chandrashekar J, Hoon MA, Feng L, Zhao G, Ryba NJP, et al. An amino-acid taste receptor. Nature. 2002;416(6877):199-202. doi:10.1038/nature726",
+  "id": "doi:10.1038/nature726",
+  "title": "An amino-acid taste receptor",
+  "year": 2002,
+  "check": "Crossref record"
+ },
+ "rathore2024": {
+  "fmt": "Rathore AS, Choudhury S, Arora A, Tijare P, Raghava GP. ToxinPred 3.0: An improved method for predicting the toxicity of peptides. Computers in Biology and Medicine. 2024;179:108926. doi:10.1016/j.compbiomed.2024.108926",
+  "id": "doi:10.1016/j.compbiomed.2024.108926",
+  "title": "ToxinPred 3.0: An improved method for predicting the toxicity of peptides",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "zhang2008": {
+  "fmt": "Zhang F, Klebansky B, Fine RM, Xu H, Pronin A, Liu H, et al. Molecular mechanism for the umami taste synergism. Proceedings of the National Academy of Sciences. 2008;105(52):20930-20934. doi:10.1073/pnas.0810174106",
+  "id": "doi:10.1073/pnas.0810174106",
+  "title": "Molecular mechanism for the umami taste synergism",
+  "year": 2008,
+  "check": "Crossref record"
+ },
+ "maruyama2012": {
+  "fmt": "Maruyama Y, Yasuda R, Kuroda M, Eto Y. Kokumi Substances, Enhancers of Basic Tastes, Induce Responses in Calcium-Sensing Receptor Expressing Taste Cells. PLoS ONE. 2012;7(4):e34489. doi:10.1371/journal.pone.0034489",
+  "id": "doi:10.1371/journal.pone.0034489",
+  "title": "Kokumi Substances, Enhancers of Basic Tastes, Induce Responses in Calcium-Sensing Receptor Expressing Taste Cells",
+  "year": 2012,
+  "check": "Crossref record"
+ },
+ "meyerhof2010": {
+  "fmt": "Meyerhof W, Batram C, Kuhn C, Brockhoff A, Chudoba E, Bufe B, et al. The Molecular Receptive Ranges of Human TAS2R Bitter Taste Receptors. Chemical Senses. 2009;35(2):157-170. doi:10.1093/chemse/bjp092",
+  "id": "doi:10.1093/chemse/bjp092",
+  "title": "The Molecular Receptive Ranges of Human TAS2R Bitter Taste Receptors",
+  "year": 2009,
+  "check": "Crossref record"
+ },
+ "toelstede2008": {
+  "fmt": "Toelstede S, Hofmann T. Kokumi-Active Glutamyl Peptides in Cheeses and Their Biogeneration by Penicillium roquefortii. Journal of Agricultural and Food Chemistry. 2009;57(9):3738-3748. doi:10.1021/jf900280j",
+  "id": "doi:10.1021/jf900280j",
+  "title": "Kokumi-Active Glutamyl Peptides in Cheeses and Their Biogeneration by Penicillium roquefortii",
+  "year": 2009,
+  "check": "Crossref record"
+ },
+ "dunkel2007": {
+  "fmt": "Dunkel A, Köster J, Hofmann T. Molecular and Sensory Characterization of γ-Glutamyl Peptides as Key Contributors to the Kokumi Taste of Edible Beans ( Phaseolus vulgaris L.). Journal of Agricultural and Food Chemistry. 2007;55(16):6712-6719. doi:10.1021/jf071276u",
+  "id": "doi:10.1021/jf071276u",
+  "title": "Molecular and Sensory Characterization of γ-Glutamyl Peptides as Key Contributors to the Kokumi Taste of Edible Beans (\n                    <i>Phaseolus vulgaris</i>\n                    L.)",
+  "year": 2007,
+  "check": "Crossref record"
+ },
+ "maehashi2008": {
+  "fmt": "Maehashi K, Matano M, Wang H, Vo LA, Yamamoto Y, Huang L. Bitter peptides activate hTAS2Rs, the human bitter receptors. Biochemical and Biophysical Research Communications. 2008;365(4):851-855. doi:10.1016/j.bbrc.2007.11.070",
+  "id": "doi:10.1016/j.bbrc.2007.11.070",
+  "title": "Bitter peptides activate hTAS2Rs, the human bitter receptors",
+  "year": 2008,
+  "check": "Crossref record"
+ },
+ "nuemket2017": {
+  "fmt": "Nuemket N, Yasui N, Kusakabe Y, Nomura Y, Atsumi N, Akiyama S, et al. Structural basis for perception of diverse chemical substances by T1r taste receptors. Nature Communications. 2017;8(1):15530. doi:10.1038/ncomms15530",
+  "id": "doi:10.1038/ncomms15530",
+  "title": "Structural basis for perception of diverse chemical substances by T1r taste receptors",
+  "year": 2017,
+  "check": "Crossref record"
+ },
+ "geng2016": {
+  "fmt": "Geng Y, Mosyak L, Kurinov I, Zuo H, Sturchler E, Cheng TC, et al. Structural mechanism of ligand activation in human calcium-sensing receptor. eLife. 2016;5:e13662. doi:10.7554/elife.13662",
+  "id": "doi:10.7554/elife.13662",
+  "title": "Structural mechanism of ligand activation in human calcium-sensing receptor",
+  "year": 2016,
+  "check": "Crossref record"
+ },
+ "clemente2000": {
+  "fmt": "Clemente A. Enzymatic protein hydrolysates in human nutrition. Trends in Food Science &amp; Technology. 2000;11(7):254-262. doi:10.1016/s0924-2244(01)00007-3",
+  "id": "doi:10.1016/s0924-2244(01)00007-3",
+  "title": "Enzymatic protein hydrolysates in human nutrition",
+  "year": 2000,
+  "check": "Crossref record"
+ },
+ "tavano2013": {
+  "fmt": "Tavano OL. Protein hydrolysis using proteases: An important tool for food biotechnology. Journal of Molecular Catalysis B: Enzymatic. 2013;90:1-11. doi:10.1016/j.molcatb.2013.01.011",
+  "id": "doi:10.1016/j.molcatb.2013.01.011",
+  "title": "Protein hydrolysis using proteases: An important tool for food biotechnology",
+  "year": 2013,
+  "check": "Crossref record"
+ },
+ "saha2001": {
+  "fmt": "Saha BC, Hayashi K. Debittering of protein hydrolyzates. Biotechnology Advances. 2001;19(5):355-370. doi:10.1016/s0734-9750(01)00070-2",
+  "id": "doi:10.1016/s0734-9750(01)00070-2",
+  "title": "Debittering of protein hydrolyzates",
+  "year": 2001,
+  "check": "Crossref record"
+ },
+ "minkiewicz2019": {
+  "fmt": "Minkiewicz P, Iwaniak A, Darewicz M. BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities. International Journal of Molecular Sciences. 2019;20(23):5978. doi:10.3390/ijms20235978",
+  "id": "doi:10.3390/ijms20235978",
+  "title": "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities",
+  "year": 2019,
+  "check": "Crossref record"
+ },
+ "dagan2019": {
+  "fmt": "Dagan-Wiener A, Di Pizio A, Nissim I, Bahia MS, Dubovski N, Margulis E, et al. BitterDB: taste ligands and receptors database in 2019. Nucleic Acids Research. 2018;47(D1):D1179-D1185. doi:10.1093/nar/gky974",
+  "id": "doi:10.1093/nar/gky974",
+  "title": "BitterDB: taste ligands and receptors database in 2019",
+  "year": 2018,
+  "check": "Crossref record"
+ },
+ "garg2018": {
+  "fmt": "Garg N, Sethupathy A, Tuwani R, NK R, Dokania S, Iyer A, et al. FlavorDB: a database of flavor molecules. Nucleic Acids Research. 2017;46(D1):D1210-D1216. doi:10.1093/nar/gkx957",
+  "id": "doi:10.1093/nar/gkx957",
+  "title": "FlavorDB: a database of flavor molecules",
+  "year": 2017,
+  "check": "Crossref record"
+ },
+ "tuwani2019": {
+  "fmt": "Tuwani R, Wadhwa S, Bagler G. BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules. Scientific Reports. 2019;9(1):7155. doi:10.1038/s41598-019-43664-y",
+  "id": "doi:10.1038/s41598-019-43664-y",
+  "title": "BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules",
+  "year": 2019,
+  "check": "Crossref record"
+ },
+ "elnaggar2022": {
+  "fmt": "Elnaggar A, Heinzinger M, Dallago C, Rehawi G, Wang Y, Jones L, et al. ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning. IEEE Transactions on Pattern Analysis and Machine Intelligence. 2022;44(10):7112-7127. doi:10.1109/tpami.2021.3095381",
+  "id": "doi:10.1109/tpami.2021.3095381",
+  "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "rives2021": {
+  "fmt": "Rives A, Meier J, Sercu T, Goyal S, Lin Z, Liu J, et al. Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences. Proceedings of the National Academy of Sciences. 2021;118(15):e2016239118. doi:10.1073/pnas.2016239118",
+  "id": "doi:10.1073/pnas.2016239118",
+  "title": "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "kapoor2023": {
+  "fmt": "Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. Patterns. 2023;4(9):100804. doi:10.1016/j.patter.2023.100804",
+  "id": "doi:10.1016/j.patter.2023.100804",
+  "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "bernett2024": {
+  "fmt": "Bernett J, Blumenthal DB, Grimm DG, Haselbeck F, Joeres R, Kalinina OV, et al. Guiding questions to avoid data leakage in biological machine learning applications. Nature Methods. 2024;21(8):1444-1453. doi:10.1038/s41592-024-02362-y",
+  "id": "doi:10.1038/s41592-024-02362-y",
+  "title": "Guiding questions to avoid data leakage in biological machine learning applications",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "bernett2024b": {
+  "fmt": "Bernett J, Blumenthal DB, List M. Cracking the black box of deep sequence-based protein–protein interaction prediction. Briefings in Bioinformatics. 2024;25(2):bbae076. doi:10.1093/bib/bbae076",
+  "id": "doi:10.1093/bib/bbae076",
+  "title": "Cracking the black box of deep sequence-based protein–protein interaction prediction",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "fu2012": {
+  "fmt": "Fu L, Niu B, Zhu Z, Wu S, Li W. CD-HIT: accelerated for clustering the next-generation sequencing data. Bioinformatics. 2012;28(23):3150-3152. doi:10.1093/bioinformatics/bts565",
+  "id": "doi:10.1093/bioinformatics/bts565",
+  "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+  "year": 2012,
+  "check": "Crossref record"
+ },
+ "steinegger2017": {
+  "fmt": "Steinegger M, Söding J. MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nature Biotechnology. 2017;35(11):1026-1028. doi:10.1038/nbt.3988",
+  "id": "doi:10.1038/nbt.3988",
+  "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+  "year": 2017,
+  "check": "Crossref record"
+ },
+ "angelopoulos2023": {
+  "fmt": "Angelopoulos AN, Bates S. Conformal Prediction: A Gentle Introduction. 2023. doi:10.1561/9781638281597",
+  "id": "doi:10.1561/9781638281597",
+  "title": "Conformal Prediction: A Gentle Introduction",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "niculescu2005": {
+  "fmt": "Niculescu-Mizil A, Caruana R. Predicting good probabilities with supervised learning. Proceedings of the 22nd international conference on Machine learning  - ICML '05. 2005:625-632. doi:10.1145/1102351.1102430",
+  "id": "doi:10.1145/1102351.1102430",
+  "title": "Predicting good probabilities with supervised learning",
+  "year": 2005,
+  "check": "Crossref record"
+ },
+ "varadi2022": {
+  "fmt": "Varadi M, Anyango S, Deshpande M, Nair S, Natassia C, Yordanova G, et al. AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models. Nucleic Acids Research. 2021;50(D1):D439-D444. doi:10.1093/nar/gkab1061",
+  "id": "doi:10.1093/nar/gkab1061",
+  "title": "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "mcnutt2021": {
+  "fmt": "McNutt AT, Francoeur P, Aggarwal R, Masuda T, Meli R, Ragoza M, et al. GNINA 1.0: molecular docking with deep learning. Journal of Cheminformatics. 2021;13(1):43. doi:10.1186/s13321-021-00522-2",
+  "id": "doi:10.1186/s13321-021-00522-2",
+  "title": "GNINA 1.0: molecular docking with deep learning",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "trott2010": {
+  "fmt": "Trott O, Olson AJ. AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. Journal of Computational Chemistry. 2009;31(2):455-461. doi:10.1002/jcc.21334",
+  "id": "doi:10.1002/jcc.21334",
+  "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+  "year": 2009,
+  "check": "Crossref record"
+ },
+ "quiroga2016": {
+  "fmt": "Quiroga R, Villarreal MA. Vinardo: A Scoring Function Based on Autodock Vina Improves Scoring, Docking, and Virtual Screening. PLOS ONE. 2016;11(5):e0155183. doi:10.1371/journal.pone.0155183",
+  "id": "doi:10.1371/journal.pone.0155183",
+  "title": "Vinardo: A Scoring Function Based on Autodock Vina Improves Scoring, Docking, and Virtual Screening",
+  "year": 2016,
+  "check": "Crossref record"
+ },
+ "morris2009": {
+  "fmt": "Morris GM, Huey R, Lindstrom W, Sanner MF, Belew RK, Goodsell DS, et al. AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility. Journal of Computational Chemistry. 2009;30(16):2785-2791. doi:10.1002/jcc.21256",
+  "id": "doi:10.1002/jcc.21256",
+  "title": "AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility",
+  "year": 2009,
+  "check": "Crossref record"
+ },
+ "pantsar2018": {
+  "fmt": "Pantsar T, Poso A. Binding Affinity via Docking: Fact and Fiction. Molecules. 2018;23(8):1899. doi:10.3390/molecules23081899",
+  "id": "doi:10.3390/molecules23081899",
+  "title": "Binding Affinity via Docking: Fact and Fiction",
+  "year": 2018,
+  "check": "Crossref record"
+ },
+ "sharma2021": {
+  "fmt": "Sharma N, Patiyal S, Dhall A, Pande A, Arora C, Raghava GPS. AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes. Briefings in Bioinformatics. 2020;22(4):bbaa294. doi:10.1093/bib/bbaa294",
+  "id": "doi:10.1093/bib/bbaa294",
+  "title": "AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "olsen2004": {
+  "fmt": "Olsen JV, Ong SE, Mann M. Trypsin Cleaves Exclusively C-terminal to Arginine and Lysine Residues. Molecular &amp; Cellular Proteomics. 2004;3(6):608-614. doi:10.1074/mcp.t400003-mcp200",
+  "id": "doi:10.1074/mcp.t400003-mcp200",
+  "title": "Trypsin Cleaves Exclusively C-terminal to Arginine and Lysine Residues",
+  "year": 2004,
+  "check": "Crossref record"
+ },
+ "rawlings2018": {
+  "fmt": "Rawlings ND, Barrett AJ, Thomas PD, Huang X, Bateman A, Finn RD. The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 and a comparison with peptidases in the PANTHER database. Nucleic Acids Research. 2017;46(D1):D624-D632. doi:10.1093/nar/gkx1134",
+  "id": "doi:10.1093/nar/gkx1134",
+  "title": "The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 and a comparison with peptidases in the PANTHER database",
+  "year": 2017,
+  "check": "Crossref record"
+ },
+ "gao2021": {
+  "fmt": "Gao Y, Robertson MJ, Rahman SN, Seven AB, Zhang C, Meyerowitz JG, et al. Asymmetric activation of the calcium-sensing receptor homodimer. Nature. 2021;595(7867):455-459. doi:10.1038/s41586-021-03691-0",
+  "id": "doi:10.1038/s41586-021-03691-0",
+  "title": "Asymmetric activation of the calcium-sensing receptor homodimer",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "walsh2021": {
+  "fmt": "Walsh I, Fishman D, Garcia-Gasulla D, Titma T, Pollastri G, ELIXIR Machine Learning Focus Group, et al. DOME: recommendations for supervised machine learning validation in biology. Nature Methods. 2021;18(10):1122-1127. doi:10.1038/s41592-021-01205-4",
+  "id": "doi:10.1038/s41592-021-01205-4",
+  "title": "DOME: recommendations for supervised machine learning validation in biology",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "lei2018": {
+  "fmt": "Lei J, G’Sell M, Rinaldo A, Tibshirani RJ, Wasserman L. Distribution-Free Predictive Inference for Regression. Journal of the American Statistical Association. 2018;113(523):1094-1111. doi:10.1080/01621459.2017.1307116",
+  "id": "doi:10.1080/01621459.2017.1307116",
+  "title": "Distribution-Free Predictive Inference for Regression",
+  "year": 2018,
+  "check": "Crossref record"
+ },
+ "jumper2021": {
+  "fmt": "Jumper J, Evans R, Pritzel A, Green T, Figurnov M, Ronneberger O, et al. Highly accurate protein structure prediction with AlphaFold. Nature. 2021;596(7873):583-589. doi:10.1038/s41586-021-03819-2",
+  "id": "doi:10.1038/s41586-021-03819-2",
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "abramson2024": {
+  "fmt": "Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature. 2024;630(8016):493-500. doi:10.1038/s41586-024-07487-w",
+  "id": "doi:10.1038/s41586-024-07487-w",
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "li2002": {
+  "fmt": "Li X, Staszewski L, Xu H, Durick K, Zoller M, Adler E. Human receptors for sweet and umami taste. Proceedings of the National Academy of Sciences. 2002;99(7):4692-4696. doi:10.1073/pnas.072090199",
+  "id": "doi:10.1073/pnas.072090199",
+  "title": "Human receptors for sweet and umami taste",
+  "year": 2002,
+  "check": "Crossref record"
+ },
+ "uniprot2023": {
+  "fmt": "The UniProt Consortium, Bateman A, Martin MJ, Orchard S, Magrane M, Ahmad S, et al. UniProt: the Universal Protein Knowledgebase in 2023. Nucleic Acids Research. 2022;51(D1):D523-D531. doi:10.1093/nar/gkac1052",
+  "id": "doi:10.1093/nar/gkac1052",
+  "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "dagan2017": {
+  "fmt": "Dagan-Wiener A, Nissim I, Ben Abu N, Borgonovo G, Bassoli A, Niv MY. Bitter or not? BitterPredict, a tool for predicting taste from chemical structure. Scientific Reports. 2017;7(1):12074. doi:10.1038/s41598-017-12359-7",
+  "id": "doi:10.1038/s41598-017-12359-7",
+  "title": "Bitter or not? BitterPredict, a tool for predicting taste from chemical structure",
+  "year": 2017,
+  "check": "Crossref record"
+ },
+ "umpred2021": {
+  "fmt": "Charoenkwan P, Nantasenamat C, Hasan MM, Moni MA, Manavalan B, Shoombuatong W. UMPred-FRL: A New Approach for Accurate Prediction of Umami Peptides Using Feature Representation Learning. International Journal of Molecular Sciences. 2021;22(23):13124. doi:10.3390/ijms222313124",
+  "id": "doi:10.3390/ijms222313124",
+  "title": "UMPred-FRL: A New Approach for Accurate Prediction of Umami Peptides Using Feature Representation Learning",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "ibitterfuse": {
+  "fmt": "Charoenkwan P, Nantasenamat C, Hasan MM, Moni MA, Lio’ P, Shoombuatong W. iBitter-Fuse: A Novel Sequence-Based Bitter Peptide Predictor by Fusing Multi-View Features. International Journal of Molecular Sciences. 2021;22(16):8958. doi:10.3390/ijms22168958",
+  "id": "doi:10.3390/ijms22168958",
+  "title": "iBitter-Fuse: A Novel Sequence-Based Bitter Peptide Predictor by Fusing Multi-View Features",
+  "year": 2021,
+  "check": "Crossref record"
+ },
+ "bertumami": {
+  "fmt": "Jiang L, Jiang J, Wang X, Zhang Y, Zheng B, Liu S, et al. IUP-BERT: Identification of Umami Peptides Based on BERT Features. Foods. 2022;11(22):3742. doi:10.3390/foods11223742",
+  "id": "doi:10.3390/foods11223742",
+  "title": "IUP-BERT: Identification of Umami Peptides Based on BERT Features",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "zhang2017umami": {
+  "fmt": "Zhang Y, Venkitasamy C, Pan Z, Liu W, Zhao L. Novel Umami Ingredients: Umami Peptides and Their Taste. Journal of Food Science. 2016;82(1):16-23. doi:10.1111/1750-3841.13576",
+  "id": "doi:10.1111/1750-3841.13576",
+  "title": "Novel Umami Ingredients: Umami Peptides and Their Taste",
+  "year": 2016,
+  "check": "Crossref record"
+ },
+ "kimlichan2006": {
+  "fmt": "Kim HO, Li-Chan ECY. Quantitative Structure−Activity Relationship Study of Bitter Peptides. Journal of Agricultural and Food Chemistry. 2006;54(26):10102-10111. doi:10.1021/jf062422j",
+  "id": "doi:10.1021/jf062422j",
+  "title": "Quantitative Structure−Activity Relationship Study of Bitter Peptides",
+  "year": 2006,
+  "check": "Crossref record"
+ },
+ "ney1979": {
+  "fmt": "NEY KH. Bitterness of Peptides: Amino Acid Composition and Chain Length. ACS Symposium Series. 1979:149-173. doi:10.1021/bk-1979-0115.ch006",
+  "id": "doi:10.1021/bk-1979-0115.ch006",
+  "title": "Bitterness of Peptides: Amino Acid Composition and Chain Length",
+  "year": 1979,
+  "check": "Crossref record"
+ },
+ "lacroix2012": {
+  "fmt": "Lacroix IM, Li-Chan EC. Evaluation of the potential of dietary proteins as precursors of dipeptidyl peptidase (DPP)-IV inhibitors by an in silico approach. Journal of Functional Foods. 2012;4(2):403-422. doi:10.1016/j.jff.2012.01.008",
+  "id": "doi:10.1016/j.jff.2012.01.008",
+  "title": "Evaluation of the potential of dietary proteins as precursors of dipeptidyl peptidase (DPP)-IV inhibitors by an in silico approach",
+  "year": 2012,
+  "check": "Crossref record"
+ },
+ "gasteiger2005": {
+  "fmt": "Gasteiger E, Hoogland C, Gattiker A, Duvaud S, Wilkins MR, Appel RD, et al. Protein Identification and Analysis Tools on the ExPASy Server. The Proteomics Protocols Handbook. 2005:571-607. doi:10.1385/1-59259-890-0:571",
+  "id": "doi:10.1385/1-59259-890-0:571",
+  "title": "Protein Identification and Analysis Tools on the ExPASy Server",
+  "year": 2005,
+  "check": "Crossref record"
+ },
+ "shewry1995": {
+  "fmt": "Shewry PR, Napier JA, Tatham AS. Seed Storage Proteins: Structures and Biosynthesis. The Plant Cell. 1995;7(7):945. doi:10.2307/3870049",
+  "id": "doi:10.2307/3870049",
+  "title": "Seed Storage Proteins: Structures and Biosynthesis",
+  "year": 1995,
+  "check": "Crossref record"
+ },
+ "mottram1998": {
+  "fmt": "Mottram DS. Flavour formation in meat and meat products: a review. Food Chemistry. 1998;62(4):415-424. doi:10.1016/s0308-8146(98)00076-4",
+  "id": "doi:10.1016/s0308-8146(98)00076-4",
+  "title": "Flavour formation in meat and meat products: a review",
+  "year": 1998,
+  "check": "Crossref record"
+ },
+ "lee2023": {
+  "fmt": "Lee BK, Mayhew EJ, Sanchez-Lengeling B, Wei JN, Qian WW, Little KA, et al. A principal odor map unifies diverse tasks in olfactory perception. Science. 2023;381(6661):999-1006. doi:10.1126/science.ade4401",
+  "id": "doi:10.1126/science.ade4401",
+  "title": "A principal odor map unifies diverse tasks in olfactory perception",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "tastepepai": {
+  "fmt": "Yue J, Li T, Ouyang J, Xu J, Tan H, Chen Z, et al. TastepepAI: An artificial intelligence platform for taste peptide de novo design. PLOS Computational Biology. 2025;21(10):e1013602. doi:10.1371/journal.pcbi.1013602",
+  "id": "doi:10.1371/journal.pcbi.1013602",
+  "title": "TastepepAI: An artificial intelligence platform for taste peptide de novo design",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "shi2025": {
+  "fmt": "Shi Z, Xu W, Wu L, Yue X, Liu S, Ding W, et al. Structural and functional characterization of human sweet taste receptor. Nature. 2025;645(8081):801-808. doi:10.1038/s41586-025-09302-6",
+  "id": "doi:10.1038/s41586-025-09302-6",
+  "title": "Structural and functional characterization of human sweet taste receptor",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "kim2024": {
+  "fmt": "Kim Y, Gumpper RH, Liu Y, Kocak DD, Xiong Y, Cao C, et al. Bitter taste receptor activation by cholesterol and an intracellular tastant. Nature. 2024;628(8008):664-671. doi:10.1038/s41586-024-07253-y",
+  "id": "doi:10.1038/s41586-024-07253-y",
+  "title": "Bitter taste receptor activation by cholesterol and an intracellular tastant",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "mirzapour2023": {
+  "fmt": "Mirzapour-Kouhdasht A, McClements DJ, Taghizadeh MS, Niazi A, Garcia-Vaquero M. Strategies for oral delivery of bioactive peptides with focus on debittering and masking. npj Science of Food. 2023;7(1):22. doi:10.1038/s41538-023-00198-y",
+  "id": "doi:10.1038/s41538-023-00198-y",
+  "title": "Strategies for oral delivery of bioactive peptides with focus on debittering and masking",
+  "year": 2023,
+  "check": "Crossref record"
+ },
+ "xia2022": {
+  "fmt": "Xia Y, Zhu L, Wu G, Liu T, Li X, Wang X, et al. Comparative study of various methods used for bitterness reduction from pea (Pisum sativum L.) protein hydrolysates. LWT. 2022;159:113228. doi:10.1016/j.lwt.2022.113228",
+  "id": "doi:10.1016/j.lwt.2022.113228",
+  "title": "Comparative study of various methods used for bitterness reduction from pea (Pisum sativum L.) protein hydrolysates",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "gunning2025": {
+  "fmt": "Gunning M, Tagkopoulos I. A systematic review of data and models for predicting food flavor and texture. Current Research in Food Science. 2025;11:101127. doi:10.1016/j.crfs.2025.101127",
+  "id": "doi:10.1016/j.crfs.2025.101127",
+  "title": "A systematic review of data and models for predicting food flavor and texture",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "kokumirev2020": {
+  "fmt": "Li Q, Zhang L, Lametsch R. Current progress in kokumi-active peptides, evaluation and preparation methods: a review. Critical Reviews in Food Science and Nutrition. 2020;62(5):1230-1241. doi:10.1080/10408398.2020.1837726",
+  "id": "doi:10.1080/10408398.2020.1837726",
+  "title": "Current progress in kokumi-active peptides, evaluation and preparation methods: a review",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "umamigen": {
+  "fmt": "Pallante L, Korfiati A, Androutsos L, Stojceski F, Bompotas A, Giannikos I, et al. Toward a general and interpretable umami taste predictor using a multi-objective machine learning approach. Scientific Reports. 2022;12(1):21735. doi:10.1038/s41598-022-25935-3",
+  "id": "doi:10.1038/s41598-022-25935-3",
+  "title": "Toward a general and interpretable umami taste predictor using a multi-objective machine learning approach",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "juen2025": {
+  "fmt": "Juen Z, Lu Z, Yu R, Chang AN, Wang B, Fitzpatrick AW, et al. The structure of human sweetness. Cell. 2025;188(15):4141-4153.e18. doi:10.1016/j.cell.2025.04.021",
+  "id": "doi:10.1016/j.cell.2025.04.021",
+  "title": "The structure of human sweetness",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "qi2022": {
+  "fmt": "Qi L, Gao X, Pan D, Sun Y, Cai Z, Xiong Y, et al. Research progress in the screening and evaluation of umami peptides. Comprehensive Reviews in Food Science and Food Safety. 2022;21(2):1462-1490. doi:10.1111/1541-4337.12916",
+  "id": "doi:10.1111/1541-4337.12916",
+  "title": "Research progress in the screening and evaluation of umami peptides",
+  "year": 2022,
+  "check": "Crossref record"
+ },
+ "liu2024bitter": {
+  "fmt": "Liu S, Shi T, Yu J, Li R, Lin H, Deng K. Research on Bitter Peptides in the Field of Bioinformatics: A Comprehensive Review. International Journal of Molecular Sciences. 2024;25(18):9844. doi:10.3390/ijms25189844",
+  "id": "doi:10.3390/ijms25189844",
+  "title": "Research on Bitter Peptides in the Field of Bioinformatics: A Comprehensive Review",
+  "year": 2024,
+  "check": "Crossref record"
+ },
+ "shen2025": {
+  "fmt": "Shen X, Zhang H, Zhang P, Niu X, Zhao X, Zhu L, et al. In silico analysis of soybean-derived umami peptides: Discovery and interaction mechanisms with T1R1/T1R3 receptor. Food Chemistry: X. 2025;28:102544. doi:10.1016/j.fochx.2025.102544",
+  "id": "doi:10.1016/j.fochx.2025.102544",
+  "title": "In silico analysis of soybean-derived umami peptides: Discovery and interaction mechanisms with T1R1/T1R3 receptor",
+  "year": 2025,
+  "check": "Crossref record"
+ },
+ "yamasaki1978": {
+  "fmt": "Yamasaki Y, Maekawa K. A Peptide with Delicious Taste. Agricultural and Biological Chemistry. 1978;42(9):1761-1765. doi:10.1080/00021369.1978.10863242",
+  "id": "doi:10.1080/00021369.1978.10863242",
+  "title": "A Peptide with Delicious Taste",
+  "year": 1978,
+  "check": "Crossref record"
+ },
+ "tamura1989": {
+  "fmt": "Tamura M, Nakatsuka T, Tada M, Kawasaki Y, Kikuchi E, Okai H. The Relationship between Taste and Primary Structure of “Delicious Peptide” (Lys-Gly-Asp-Glu-Glu-Ser-Leu-Ala) from Beef Soup. Agricultural and Biological Chemistry. 1989;53(2):319-325. doi:10.1080/00021369.1989.10869317",
+  "id": "doi:10.1080/00021369.1989.10869317",
+  "title": "The Relationship between Taste and Primary Structure of “Delicious Peptide” (Lys-Gly-Asp-Glu-Glu-Ser-Leu-Ala) from Beef Soup",
+  "year": 1989,
+  "check": "Crossref record"
+ },
+ "song2012": {
+  "fmt": "Song J, Tan H, Perry AJ, Akutsu T, Webb GI, Whisstock JC, et al. PROSPER: An Integrated Feature-Based Tool for Predicting Protease Substrate Cleavage Sites. PLoS ONE. 2012;7(11):e50300. doi:10.1371/journal.pone.0050300",
+  "id": "doi:10.1371/journal.pone.0050300",
+  "title": "PROSPER: An Integrated Feature-Based Tool for Predicting Protease Substrate Cleavage Sites",
+  "year": 2012,
+  "check": "Crossref record"
+ },
+ "yang2021": {
+  "fmt": "Yang J, Gao Z, Ren X, Sheng J, Xu P, Chang C, et al. DeepDigest: prediction of protein proteolytic digestion with deep learning. 2020. doi:10.1101/2020.03.13.990200",
+  "id": "doi:10.1101/2020.03.13.990200",
+  "title": "DeepDigest: prediction of protein proteolytic digestion with deep learning",
+  "year": 2020,
+  "check": "Crossref record"
+ },
+ "pepbenchmark": {
+  "fmt": "Zhang J, Wang R, Zhou K, Xiao T, et al.. PepBenchmark: A Standardized Benchmark for Peptide Machine Learning. arXiv:2604.10531. 2026.",
+  "id": "arXiv:2604.10531",
+  "title": "PepBenchmark: A Standardized Benchmark for Peptide Machine Learning",
+  "year": 2026,
+  "check": "arXiv record"
+ },
+ "saltymeta": {
+  "fmt": "Chen W, Li W, He Y, Yang Y. SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction. arXiv:2609.16809. 2026.",
+  "id": "arXiv:2609.16809",
+  "title": "SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction",
+  "year": 2026,
+  "check": "arXiv record"
+ },
+ "guo2017": {
+  "fmt": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. arXiv:1706.04599. 2017.",
+  "id": "arXiv:1706.04599",
+  "title": "On Calibration of Modern Neural Networks",
+  "year": 2017,
+  "check": "arXiv record"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "n": 32,
+ "spearman_score_vs_pActivity": -0.2430095284061261,
+ "ci95": [
+  -0.577449116039562,
+  0.14038638647054563
+ ],
+ "partial_spearman_controlling_size": -0.07848891706798339,
+ "spearman_size_vs_pActivity": -0.2701101044810382,
+ "spearman_size_vs_score": 0.900306421604352,
+ "auc_potent_vs_weak": 0.32142857142857145,
+ "auc_smallness_alone": 0.6830357142857143,
+ "n_potent": 8,
+ "n_weak": 14,
+ "tracks_activity": false,
+ "exploratory": {
+  "charged ligands, exhaustiveness 8": {
+   "n": 32,
+   "spearman": -0.25006943825278727,
+   "ci95": [
+    -0.5802542337219321,
+    0.11339383352414535
+   ],
+   "partial_size": -0.07647167854520812,
+   "auc_potent_vs_weak": 0.3125,
+   "size_corr": 0.9390826320469972
+  },
+  "charged ligands, exhaustiveness 32": {
+   "n": 32,
+   "spearman": -0.23353438624350192,
+   "ci95": [
+    -0.5650904453197011,
+    0.1226887521523565
+   ],
+   "partial_size": 0.0698698070161254,
+   "auc_potent_vs_weak": 0.32142857142857145,
+   "size_corr": 0.906370947408178
+  },
+  "charged, exhaustiveness 32, CNN affinity": {
+   "n": 32,
+   "spearman": -0.3037619105076576,
+   "ci95": [
+    -0.5830788113550549,
+    0.024792666643214542
+   ],
+   "partial_size": -0.1648634029068156,
+   "auc_potent_vs_weak": 0.3392857142857143,
+   "size_corr": 0.4746869742812903
+  }
+ }
+}

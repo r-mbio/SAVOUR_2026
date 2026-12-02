@@ -1,0 +1,32 @@
+{
+  "esm_model": "esm2_t33_650M_UR50D",
+  "tasks": {
+    "kokumi": {
+      "file": "kokumi.joblib",
+      "threshold": 0.7678790286145011,
+      "name": "L33_logreg_C0.001",
+      "layer": 33
+    },
+    "umami": {
+      "file": "umami.joblib",
+      "threshold": 0.7578941012151801,
+      "name": "L16_logreg_C0.0003",
+      "layer": 16
+    },
+    "bitter": {
+      "file": "bitter.joblib",
+      "threshold": 0.7432895302062275,
+      "name": "L22_logreg_C0.001",
+      "layer": 22
+    },
+    "sweet": {
+      "file": "sweet.joblib",
+      "threshold": 0.7590057677455754,
+      "name": "L22_logreg_C0.0003",
+      "layer": 22
+    }
+  },
+  "built": "2026-10-27",
+  "features": "esm_mean + 15 literature features",
+  "split_seed": 13
+}

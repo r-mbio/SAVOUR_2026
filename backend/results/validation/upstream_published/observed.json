@@ -1,0 +1,23 @@
+{
+ "status_note": "These three values are headline numbers read from search-result text on 2026-11-22; the full papers could not be opened (publisher returned HTTP 403), so the control arms, replicates and variability are not checked. They were seen before the predictions were computed (the model code and priors were not changed afterwards). Treat as a preliminary check, not a validation.",
+ "observations": {
+  "pea_slurry_heat_90C": {
+   "observed_ratio": 0.0235,
+   "basis": "hexanal -97.65 % with heating of defatted pea slurry at 90 C for 30 min during alkaline extraction (ratio = 1 - 0.9765)",
+   "source": "Effects of heating defatted pea (Pisum sativum) slurry during alkaline extraction on flavor and functional properties of pea protein isolate, ScienceDirect PII S266683352600242X (2026)",
+   "circular": false
+  },
+  "soy_moist_heat_90C": {
+   "observed_ratio": 0.0173,
+   "basis": "hexanal peak area (x10^7) 589.00 -> 10.20 as the enzyme-deactivation temperature rose to 90 C (ratio = 10.20/589.00)",
+   "source": "Preparation of Soy Protein Isolate with Reduced Residual Volatile Compounds by Combined Moist-Heat Treatment and Ethanol Washing, Molecules 2026;31(22):4159, https://www.mdpi.com/1420-3049/31/22/4159",
+   "circular": false
+  },
+  "soy_ethanol_wash_x1": {
+   "observed_ratio": 0.185,
+   "basis": "hexanal peak area (x10^7) 589.00 unwashed -> 109.00 after one ethanol wash (ratio = 109.00/589.00); 50.00 after two and 2.85 after three washes are not representable",
+   "source": "same Molecules 2026;31(22):4159",
+   "circular": true
+  }
+ }
+}

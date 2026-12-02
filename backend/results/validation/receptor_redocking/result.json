@@ -1,0 +1,160 @@
+{
+ "summary": {
+  "n_ligand_pockets": 13,
+  "n_docked_with_reference": 12,
+  "top1_within_2A": 4,
+  "best_within_2A": 7,
+  "median_rmsd_top1": 2.972064099802627
+ },
+ "rows": [
+  {
+   "gene": "TAS1R2",
+   "pdb": "9OQ3",
+   "ligand": "A1CD7",
+   "name": "advantame",
+   "heavy_atoms": 33,
+   "docked": true,
+   "affinity": -8.77201,
+   "cnn_score": 0.5781412125,
+   "rmsd_top1": 5.7591133130127945,
+   "rmsd_best": 1.3874665019161365
+  },
+  {
+   "gene": "GRM1",
+   "pdb": "9WQO",
+   "ligand": "GGL",
+   "name": "GAMMA-L-GLUTAMIC ACID",
+   "heavy_atoms": 10,
+   "docked": true,
+   "affinity": -6.7419,
+   "cnn_score": 0.7589923739,
+   "rmsd_top1": 1.1608429480338869,
+   "rmsd_best": 1.1608429480338869
+  },
+  {
+   "gene": "GRM4",
+   "pdb": "8JD4",
+   "ligand": "GLU",
+   "name": "GLUTAMIC ACID",
+   "heavy_atoms": 10,
+   "docked": true,
+   "affinity": -6.49204,
+   "cnn_score": 0.9823031425,
+   "rmsd_top1": 0.62646047042092,
+   "rmsd_best": 0.62646047042092
+  },
+  {
+   "gene": "CASR",
+   "pdb": "5FBK",
+   "ligand": "TCR",
+   "name": "CYCLOMETHYLTRYPTOPHAN",
+   "heavy_atoms": 16,
+   "docked": true,
+   "affinity": -8.49392,
+   "cnn_score": 0.7985483408,
+   "rmsd_top1": 2.7246013686638637,
+   "rmsd_best": 0.41037854856826966
+  },
+  {
+   "gene": "TAS2R14",
+   "pdb": "9W0Q",
+   "ligand": "A1EUI",
+   "name": "5,6,7,8-tetramethoxy-2-(4-methoxyphenyl)chromen-4-one",
+   "heavy_atoms": 27,
+   "docked": true,
+   "affinity": -7.35633,
+   "cnn_score": 0.5537463427,
+   "rmsd_top1": 7.78206672220747,
+   "rmsd_best": 3.4888427876111967
+  },
+  {
+   "gene": "TAS2R16",
+   "pdb": "9K6L",
+   "ligand": "SA0",
+   "name": "2-(hydroxymethyl)phenyl beta-D-glucopyranoside",
+   "heavy_atoms": 20,
+   "docked": true,
+   "affinity": -7.69417,
+   "cnn_score": 0.9093627334,
+   "rmsd_top1": 2.376417706654283,
+   "rmsd_best": 1.1104150300675868
+  },
+  {
+   "gene": "TAS2R43",
+   "pdb": "9OXA",
+   "ligand": "GOQ",
+   "name": "8-methoxy-6-nitro-naphtho[1,2-e][1,3]benzodioxole-5-carboxylic acid",
+   "heavy_atoms": 25,
+   "docked": true,
+   "affinity": -12.41165,
+   "cnn_score": 0.9312301278,
+   "rmsd_top1": 0.46047949965226465,
+   "rmsd_best": 0.46047949965226465
+  },
+  {
+   "gene": "TAS2R46",
+   "pdb": "9W0U",
+   "ligand": "A1EUI",
+   "name": "5,6,7,8-tetramethoxy-2-(4-methoxyphenyl)chromen-4-one",
+   "heavy_atoms": 27,
+   "docked": true,
+   "affinity": -7.40088,
+   "cnn_score": 0.4358028173,
+   "rmsd_top1": 8.088353564093111,
+   "rmsd_best": 3.6076239427387935
+  },
+  {
+   "gene": "FFAR4",
+   "pdb": "8G59",
+   "ligand": "YN9",
+   "name": "3-{4-[(4-fluoro-4'-methyl[1,1'-biphenyl]-2-yl)methoxy]phenyl}propanoic acid",
+   "heavy_atoms": 27,
+   "docked": true,
+   "affinity": -12.44439,
+   "cnn_score": 0.9697483182,
+   "rmsd_top1": 0.893337893230486,
+   "rmsd_best": 0.877825787997865
+  },
+  {
+   "gene": "FFAR1",
+   "ligand": "HXA",
+   "status": "reference pose could not be rebuilt (missing atoms or bond-order assignment failed)"
+  },
+  {
+   "gene": "TRPV1",
+   "pdb": "11CL",
+   "ligand": "A1C8J",
+   "name": "(2E)-N-{(1R)-1-[3,5-difluoro-4-(methanesulfonamido)phenyl]ethyl}-3-[2-propyl-6-(trifluoromethyl)pyridin-3-yl]prop-2-enamide",
+   "heavy_atoms": 33,
+   "docked": true,
+   "affinity": -9.80296,
+   "cnn_score": 0.6661013961,
+   "rmsd_top1": 3.219526830941391,
+   "rmsd_best": 3.139075639371722
+  },
+  {
+   "gene": "TRPA1",
+   "pdb": "9VU1",
+   "ligand": "A1ETS",
+   "name": "Liquiritin apioside",
+   "heavy_atoms": 39,
+   "docked": true,
+   "affinity": -8.89216,
+   "cnn_score": 0.3914445639,
+   "rmsd_top1": 9.557667448944613,
+   "rmsd_best": 8.224645884528856
+  },
+  {
+   "gene": "TRPM8",
+   "pdb": "9PB5",
+   "ligand": "XUQ",
+   "name": "(1R,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",
+   "heavy_atoms": 11,
+   "docked": true,
+   "affinity": -6.5977,
+   "cnn_score": 0.7254375815,
+   "rmsd_top1": 4.56425136438307,
+   "rmsd_best": 2.0156986900553715
+  }
+ ]
+}

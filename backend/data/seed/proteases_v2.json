@@ -1,0 +1,589 @@
+{
+  "proteases": [
+    {
+      "id": "alcalase",
+      "name": "Alcalase (Subtilisin Carlsberg)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "E",
+        "D",
+        "K",
+        "R",
+        "A",
+        "L",
+        "Y",
+        "F"
+      ],
+      "preferred_cleavage": [
+        "E",
+        "D",
+        "K",
+        "R"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 8.0,
+      "ph_range": [
+        7.0,
+        9.5
+      ],
+      "temp_optimum_c": 55.0,
+      "temp_range_c": [
+        40.0,
+        70.0
+      ],
+      "specificity": "broad",
+      "bitterness_risk": "moderate",
+      "dh_speed": "fast",
+      "food_grade": true,
+      "notes": "Serine endoprotease. Broad specificity. Primary hydrolysis enzyme.",
+      "cost_tier": 1,
+      "cost_note": "commodity microbial food enzyme (Bacillus subtilisin); widely sold in bulk"
+    },
+    {
+      "id": "trypsin",
+      "name": "Trypsin (Serine Protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "K",
+        "R"
+      ],
+      "preferred_cleavage": [
+        "K",
+        "R"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 8.0,
+      "ph_range": [
+        7.0,
+        9.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        50.0
+      ],
+      "specificity": "narrow_basic",
+      "bitterness_risk": "low",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Cleaves after K/R. Generates peptides with basic C-termini. Low bitterness. Good for umami.",
+      "cost_tier": 2,
+      "cost_note": "porcine/bovine pancreatic; food-grade grades exist but cost more per activity unit than microbial proteases"
+    },
+    {
+      "id": "chymotrypsin",
+      "name": "Chymotrypsin (Serine Protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "F",
+        "Y",
+        "W",
+        "L"
+      ],
+      "preferred_cleavage": [
+        "F",
+        "Y",
+        "W"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 8.0,
+      "ph_range": [
+        7.0,
+        9.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        50.0
+      ],
+      "specificity": "aromatic",
+      "bitterness_risk": "high",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Cleaves at aromatics. High bitterness risk. Use cautiously.",
+      "cost_tier": 2,
+      "cost_note": "pancreatic; food-grade grades are less common"
+    },
+    {
+      "id": "papain",
+      "name": "Papain (Cysteine Protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "R",
+        "K",
+        "F",
+        "Y",
+        "L",
+        "V",
+        "A"
+      ],
+      "preferred_cleavage": [
+        "R",
+        "K",
+        "F",
+        "Y"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 6.5,
+      "ph_range": [
+        4.0,
+        8.0
+      ],
+      "temp_optimum_c": 60.0,
+      "temp_range_c": [
+        40.0,
+        70.0
+      ],
+      "specificity": "broad",
+      "bitterness_risk": "moderate_high",
+      "dh_speed": "fast",
+      "food_grade": true,
+      "notes": "Cysteine protease. Broad specificity. Moderate-high bitterness.",
+      "cost_tier": 1,
+      "cost_note": "commodity plant protease, bulk food grade"
+    },
+    {
+      "id": "pepsin",
+      "name": "Pepsin (Aspartyl Protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "F",
+        "Y",
+        "W",
+        "L"
+      ],
+      "preferred_cleavage": [
+        "F",
+        "Y",
+        "W"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 2.0,
+      "ph_range": [
+        1.5,
+        4.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        45.0
+      ],
+      "specificity": "aromatic",
+      "bitterness_risk": "high",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Acidic pH only. High bitterness. Use for initial large-scale hydrolysis.",
+      "cost_tier": 2,
+      "cost_note": "porcine gastric; food grade available (acidic pH only)"
+    },
+    {
+      "id": "neutrase",
+      "name": "Neutrase (Bacillus subtilis neutral protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "L",
+        "F",
+        "V",
+        "I",
+        "A",
+        "M"
+      ],
+      "preferred_cleavage": [
+        "L",
+        "F",
+        "V",
+        "I"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "cleave_position": "P1_prime",
+      "ph_optimum": 7.0,
+      "ph_range": [
+        5.5,
+        9.0
+      ],
+      "temp_optimum_c": 45.0,
+      "temp_range_c": [
+        30.0,
+        65.0
+      ],
+      "specificity": "moderate",
+      "bitterness_risk": "moderate",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Thermolysin-family metalloprotease. P1'-specific: cleaves the bond N-terminal to (i.e. before) bulky hydrophobic residues, not after. Generates peptides with hydrophobic character. Useful for brothy/meaty flavour development. ph_range/temp_range widened to match supplier-documented working range (working pH 6-9, working temp 30-65C; ph_optimum/temp_optimum unchanged at the narrower literature optimum).",
+      "references": [
+        "Matsubara & Feder 1971 (MEROPS family M4)",
+        "Novonesis Neutrase product sheet"
+      ],
+      "cost_tier": 1,
+      "cost_note": "commodity microbial food enzyme (Bacillus neutral protease)"
+    },
+    {
+      "id": "aspergillus_oryzae_protease",
+      "name": "Aspergillus oryzae Protease (Oryzin-type fungal protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "K",
+        "R",
+        "F",
+        "Y",
+        "W",
+        "L",
+        "A"
+      ],
+      "preferred_cleavage": [
+        "K",
+        "R",
+        "F",
+        "Y"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 7.5,
+      "ph_range": [
+        5.0,
+        8.5
+      ],
+      "temp_optimum_c": 45.0,
+      "temp_range_c": [
+        35.0,
+        60.0
+      ],
+      "specificity": "broad",
+      "bitterness_risk": "moderate",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Fungal alkaline/neutral serine protease from Aspergillus oryzae (koji mould), used in soy sauce/miso-style fermented savoury hydrolysate production. Public sources disagree on optimum: an Oryzin product dossier reports pH 7-8 / 40C, while a separate A. oryzae protease study reports pH 5.0-5.5 / 55-60C \u2014 ph_range/temp_range here spans both; pin down the exact commercial product before treating ph_optimum/temp_optimum as authoritative.",
+      "references": [
+        "Oryzin product dossier",
+        "A. oryzae protease characterisation study"
+      ],
+      "cost_tier": 1,
+      "cost_note": "commodity fungal protease/peptidase complex (Flavourzyme/Sumizyme type); also supplies food-grade exopeptidase (aminopeptidase, carboxypeptidase) activity"
+    },
+    {
+      "id": "bromelain",
+      "name": "Bromelain (Ananas comosus cysteine protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "K",
+        "R",
+        "A",
+        "Y",
+        "G"
+      ],
+      "preferred_cleavage": [
+        "K",
+        "R",
+        "A"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 7.0,
+      "ph_range": [
+        4.5,
+        9.0
+      ],
+      "temp_optimum_c": 55.0,
+      "temp_range_c": [
+        40.0,
+        65.0
+      ],
+      "specificity": "moderate",
+      "bitterness_risk": "moderate",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "Cysteine protease from pineapple. Moderate specificity. Used in meat tenderisation and protein hydrolysis.",
+      "cost_tier": 1,
+      "cost_note": "commodity plant protease, bulk food grade"
+    },
+    {
+      "id": "ficin",
+      "name": "Ficin (Ficus carica latex cysteine protease)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "E",
+        "L",
+        "F",
+        "Y",
+        "V"
+      ],
+      "preferred_cleavage": [
+        "E",
+        "L",
+        "F"
+      ],
+      "forbidden_before": [
+        "P"
+      ],
+      "ph_optimum": 6.0,
+      "ph_range": [
+        5.0,
+        8.0
+      ],
+      "temp_optimum_c": 62.0,
+      "temp_range_c": [
+        40.0,
+        70.0
+      ],
+      "specificity": "broad",
+      "bitterness_risk": "moderate",
+      "dh_speed": "fast",
+      "food_grade": true,
+      "notes": "Cysteine protease from fig (Ficus carica) latex. Preferentially hydrolyses bonds C-terminal to Glu, Leu, Phe (P1); also cleaves at Tyr/Val. Third major food-grade plant protease alongside papain and bromelain; most thermostable of the three.",
+      "references": [
+        "Devaraj et al. 2008",
+        "Kappel review of plant cysteine proteases"
+      ],
+      "cost_tier": 2,
+      "cost_note": "plant protease; food grade but a smaller market than papain/bromelain"
+    },
+    {
+      "id": "prolyl_endopeptidase",
+      "name": "Prolyl Endopeptidase / AN-PEP (Aspergillus niger)",
+      "type": "endoprotease",
+      "cleavage_sites": [
+        "P"
+      ],
+      "preferred_cleavage": [
+        "P"
+      ],
+      "forbidden_before": [],
+      "ph_optimum": 4.5,
+      "ph_range": [
+        2.5,
+        7.0
+      ],
+      "temp_optimum_c": 50.0,
+      "temp_range_c": [
+        30.0,
+        60.0
+      ],
+      "specificity": "post_proline",
+      "bitterness_risk": "low",
+      "dh_speed": "moderate",
+      "food_grade": true,
+      "notes": "EC 3.4.21.26. Cleaves specifically on the C-terminal side of internal proline residues. Every other endoprotease in this registry has forbidden_before=['P'] and cannot touch Pro-adjacent bonds, leaving proline-rich substrates (gluten/gliadin/glutenin repetitive domains, e.g. ...QPGQGQQ...) largely undigested without it. Commercially sold food-grade (e.g. DSM Brewers Clarex / AN-PEP) for gluten reduction in beer and food processing.",
+      "references": [
+        "Edens et al. 2005",
+        "Polgar 2002 (prolyl oligopeptidase family review)"
+      ],
+      "cost_tier": 2,
+      "cost_note": "Aspergillus niger enzyme sold as a food/brewing enzyme; specialty"
+    },
+    {
+      "id": "aminopeptidase_n",
+      "name": "Aminopeptidase N (APN)",
+      "type": "exopeptidase",
+      "cleavage_sites": [
+        "exo_n"
+      ],
+      "preferred_cleavage": [
+        "N_terminal"
+      ],
+      "forbidden_before": [],
+      "ph_optimum": 7.5,
+      "ph_range": [
+        6.5,
+        8.5
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        45.0
+      ],
+      "specificity": "n_terminal_exo",
+      "bitterness_risk": "low",
+      "dh_speed": "slow",
+      "food_grade": false,
+      "notes": "Removes N-terminal residues. Excellent for debittering by trimming hydrophobic N-termini. Pure exopeptidase.",
+      "cost_tier": 3,
+      "cost_note": "mammalian research reagent, not a commodity food enzyme; use the aminopeptidase activity of A. oryzae protease complexes (tier 1) instead"
+    },
+    {
+      "id": "carboxypeptidase_a",
+      "name": "Carboxypeptidase A (CPA)",
+      "type": "exopeptidase",
+      "cleavage_sites": [
+        "exo_c"
+      ],
+      "preferred_cleavage": [
+        "C_terminal_hydrophobic"
+      ],
+      "forbidden_before": [],
+      "ph_optimum": 8.0,
+      "ph_range": [
+        7.0,
+        9.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        50.0
+      ],
+      "specificity": "c_terminal_exo",
+      "bitterness_risk": "low",
+      "dh_speed": "slow",
+      "food_grade": false,
+      "notes": "Removes C-terminal hydrophobic residues (F, Y, L, W). Key debittering enzyme. Pure exopeptidase.",
+      "cost_tier": 3,
+      "cost_note": "bovine pancreatic research reagent, not a commodity food enzyme; use the carboxypeptidase activity of A. oryzae complexes (tier 1) instead"
+    },
+    {
+      "id": "carboxypeptidase_b",
+      "name": "Carboxypeptidase B (CPB)",
+      "type": "exopeptidase",
+      "cleavage_sites": [
+        "exo_c"
+      ],
+      "preferred_cleavage": [
+        "C_terminal_basic"
+      ],
+      "forbidden_before": [],
+      "ph_optimum": 8.0,
+      "ph_range": [
+        7.0,
+        9.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        50.0
+      ],
+      "specificity": "c_terminal_basic_exo",
+      "bitterness_risk": "low",
+      "dh_speed": "slow",
+      "food_grade": false,
+      "notes": "Removes C-terminal K/R residues. Complements CPA for complete C-terminal trimming.",
+      "cost_tier": 3,
+      "cost_note": "porcine pancreatic research reagent, not a commodity food enzyme"
+    },
+    {
+      "id": "dipeptidase",
+      "name": "Dipeptidase",
+      "type": "exopeptidase",
+      "cleavage_sites": [
+        "dipeptide"
+      ],
+      "preferred_cleavage": [
+        "dipeptide_to_aa"
+      ],
+      "forbidden_before": [],
+      "ph_optimum": 7.0,
+      "ph_range": [
+        6.0,
+        8.0
+      ],
+      "temp_optimum_c": 37.0,
+      "temp_range_c": [
+        30.0,
+        45.0
+      ],
+      "specificity": "dipeptide",
+      "bitterness_risk": "low",
+      "dh_speed": "slow",
+      "food_grade": false,
+      "notes": "Cleaves dipeptides to free amino acids. Releases free Glu for umami enhancement.",
+      "cost_tier": 3,
+      "cost_note": "research reagent"
+    },
+    {
+      "id": "glutaminase",
+      "name": "L-Glutaminase (L-Glutamine Amidohydrolase, e.g. Amano Glutaminase SD-C100S)",
+      "type": "modifier",
+      "cleavage_sites": [],
+      "preferred_cleavage": [],
+      "forbidden_before": [],
+      "ph_optimum": 6.0,
+      "ph_range": [
+        5.0,
+        9.0
+      ],
+      "temp_optimum_c": 47.0,
+      "temp_range_c": [
+        30.0,
+        50.0
+      ],
+      "specificity": "deamidation",
+      "bitterness_risk": "none",
+      "dh_speed": "na",
+      "food_grade": true,
+      "notes": "Acts on free/peptide-bound glutamine released by proteolysis: converts Gln to free glutamate + ammonia, directly boosting umami. Apply AFTER proteolysis. Distinct from protein-glutaminase (EC 3.5.1.44), which targets glutamine within an intact, undigested protein. NOT a protease \u2014 no peptide bond cleavage.",
+      "references": [
+        "Amano Enzyme Glutaminase SD-C100S product literature"
+      ],
+      "cost_tier": 2,
+      "cost_note": "microbial glutaminase, food-grade specialty enzyme"
+    },
+    {
+      "id": "protein_glutaminase",
+      "name": "Protein-Glutaminase (Amano Protein-Glutaminase)",
+      "type": "modifier",
+      "cleavage_sites": [],
+      "preferred_cleavage": [],
+      "forbidden_before": [],
+      "ph_optimum": 6.0,
+      "ph_range": [
+        3.0,
+        10.0
+      ],
+      "temp_optimum_c": 55.0,
+      "temp_range_c": [
+        20.0,
+        70.0
+      ],
+      "specificity": "protein_bound_deamidation",
+      "bitterness_risk": "none",
+      "dh_speed": "na",
+      "food_grade": true,
+      "notes": "EC 3.5.1.44, source organism Chryseobacterium proteolyticum. Deamidates glutamine residues WITHIN an intact, undigested protein (no peptide-bond cleavage) to improve solubility/emulsification and reduce off-flavour binding. Apply BEFORE proteolysis as a functional pre-treatment step \u2014 distinct from L-glutaminase, which acts after hydrolysis on free/peptide-bound glutamine to boost umami.",
+      "references": [
+        "Amano Enzyme Protein-Glutaminase product literature"
+      ],
+      "cost_tier": 3,
+      "cost_note": "specialty food enzyme, high price per unit"
+    },
+    {
+      "id": "ggt",
+      "name": "Gamma-Glutamyl Transferase (GGT)",
+      "type": "modifier",
+      "cleavage_sites": [],
+      "preferred_cleavage": [],
+      "forbidden_before": [],
+      "ph_optimum": 8.5,
+      "ph_range": [
+        7.0,
+        10.0
+      ],
+      "temp_optimum_c": 45.0,
+      "temp_range_c": [
+        30.0,
+        55.0
+      ],
+      "specificity": "gamma_glutamyl_transfer",
+      "bitterness_risk": "none",
+      "dh_speed": "na",
+      "food_grade": false,
+      "notes": "Generates gamma-glutamyl peptides (kokumi-active, e.g. gamma-Glu-Val-Gly). NOT a protease. Apply AFTER proteolysis/glutamate enrichment as a separate post-treatment step. B. subtilis GGT reported optimum as high as pH 10 in some studies; ph_range widened accordingly. Limited food-grade commercial availability.",
+      "references": [
+        "B. subtilis GGT kokumi peptide studies"
+      ],
+      "cost_tier": 3,
+      "cost_note": "gamma-glutamyltransferase; no commodity food-grade supply"
+    }
+  ]
+}

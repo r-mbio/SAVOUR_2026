@@ -1,0 +1,5553 @@
+{
+ "charoenkwan2020umami": {
+  "authors": [
+   {
+    "family": "Charoenkwan",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Yana",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Nantasenamat",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hasan",
+    "ini": "MM",
+    "org": false
+   },
+   {
+    "family": "Shoombuatong",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "iUmami-SCM: A Novel Sequence-Based Predictor for Prediction and Analysis of Umami Peptides Using a Scoring Card Method with Propensity Scores of Dipeptides",
+  "journal": "Journal of Chemical Information and Modeling",
+  "volume": "60",
+  "issue": "12",
+  "pages": "6666-6678",
+  "id": "doi:10.1021/acs.jcim.0c00707",
+  "check": "Crossref record",
+  "print_year": 2020
+ },
+ "charoenkwan2020bitter": {
+  "authors": [
+   {
+    "family": "Charoenkwan",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Yana",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Schaduangrat",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Nantasenamat",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hasan",
+    "ini": "MM",
+    "org": false
+   },
+   {
+    "family": "Shoombuatong",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "iBitter-SCM: Identification and characterization of bitter peptides using a scoring card method with propensity scores of dipeptides",
+  "journal": "Genomics",
+  "volume": "112",
+  "issue": "4",
+  "pages": "2813-2822",
+  "id": "doi:10.1016/j.ygeno.2020.03.019",
+  "check": "Crossref record",
+  "print_year": 2020
+ },
+ "charoenkwan2021bert": {
+  "authors": [
+   {
+    "family": "Charoenkwan",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Nantasenamat",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hasan",
+    "ini": "MM",
+    "org": false
+   },
+   {
+    "family": "Manavalan",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Shoombuatong",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "BERT4Bitter: a bidirectional encoder representations from transformers (BERT)-based model for improving the prediction of bitter peptides",
+  "journal": "Bioinformatics",
+  "volume": "37",
+  "issue": "17",
+  "pages": "2556-2562",
+  "id": "doi:10.1093/bioinformatics/btab133",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "he2024kokumi": {
+  "authors": [
+   {
+    "family": "He",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Yu",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Yang",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Han",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Building a Kokumi Database and Machine Learning-Based Prediction: A Systematic Computational Study on Kokumi Analysis",
+  "journal": "Journal of Chemical Information and Modeling",
+  "volume": "64",
+  "issue": "7",
+  "pages": "2670-2680",
+  "id": "doi:10.1021/acs.jcim.3c01728",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "lin2023": {
+  "authors": [
+   {
+    "family": "Lin",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Akin",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Rao",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Hie",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Lu",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Smetanin",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Verkuil",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Kabeli",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Shmueli",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "dos Santos Costa",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Fazel-Zarandi",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Sercu",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Candido",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Rives",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "journal": "Science",
+  "volume": "379",
+  "issue": "6637",
+  "pages": "1123-1130",
+  "id": "doi:10.1126/science.ade2574",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "ibrahem2024": {
+  "authors": [
+   {
+    "family": "Ibrahem",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Osman",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Taha",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Abo El-Maati",
+    "ini": "MF",
+    "org": false
+   },
+   {
+    "family": "Sitohy",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Sitohy",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Anticarcinogenic cationic peptides derived from tryptic hydrolysis of β-lactoglobulin",
+  "journal": "Frontiers in Molecular Biosciences",
+  "volume": "11",
+  "issue": "",
+  "pages": "1444457",
+  "id": "doi:10.3389/fmolb.2024.1444457",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "jiang2022": {
+  "authors": [
+   {
+    "family": "Jiang",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Jiang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Zheng",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Wan",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Xiang",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Lv",
+    "ini": "Z",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "IUP-BERT: Identification of Umami Peptides Based on BERT Features",
+  "journal": "Foods",
+  "volume": "11",
+  "issue": "22",
+  "pages": "3742",
+  "id": "doi:10.3390/foods11223742",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "jiang2023": {
+  "authors": [
+   {
+    "family": "Jiang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Pei",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Zou",
+    "ini": "Q",
+    "org": false
+   },
+   {
+    "family": "Lv",
+    "ini": "Z",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "A Machine Learning Method to Identify Umami Peptide Sequences by Using Multiplicative LSTM Embedded Features",
+  "journal": "Foods",
+  "volume": "12",
+  "issue": "7",
+  "pages": "1498",
+  "id": "doi:10.3390/foods12071498",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "lv2025": {
+  "authors": [
+   {
+    "family": "Lv",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Geng",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Pan",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Wei",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Zou",
+    "ini": "Q",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Cui",
+    "ini": "F",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "iBitter-GRE: A Novel Stacked Bitter Peptide Predictor with ESM-2 and Multi-View Features",
+  "journal": "Journal of Molecular Biology",
+  "volume": "437",
+  "issue": "8",
+  "pages": "169005",
+  "id": "doi:10.1016/j.jmb.2025.169005",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "mei2025": {
+  "authors": [
+   {
+    "family": "Mei",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Xie",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Du",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Chen",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Hu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Zhao",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Guo",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "J",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Identification of Novel Umami Peptides from Yak Bone Collagen and Mechanism Exploration Through In Silico Discovery, Molecular Docking, and Electronic Tongue",
+  "journal": "Foods",
+  "volume": "14",
+  "issue": "23",
+  "pages": "4057",
+  "id": "doi:10.3390/foods14234057",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "nguyen2025": {
+  "authors": [
+   {
+    "family": "Nguyen",
+    "ini": "NDH",
+    "org": false
+   },
+   {
+    "family": "Pham",
+    "ini": "NT",
+    "org": false
+   },
+   {
+    "family": "Tran",
+    "ini": "DT",
+    "org": false
+   },
+   {
+    "family": "Wei",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Malik",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Manavalan",
+    "ini": "B",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "xBitterT5: an explainable transformer-based framework with multimodal inputs for identifying bitter-taste peptides",
+  "journal": "Journal of Cheminformatics",
+  "volume": "17",
+  "issue": "1",
+  "pages": "127",
+  "id": "doi:10.1186/s13321-025-01078-1",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "yu2024": {
+  "authors": [
+   {
+    "family": "Yu",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Yu",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Pei",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Jin",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Identification and prediction of milk-derived bitter taste peptides based on peptidomics technology and machine learning method",
+  "journal": "Food Chemistry",
+  "volume": "433",
+  "issue": "",
+  "pages": "137288",
+  "id": "doi:10.1016/j.foodchem.2023.137288",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "pei2024": {
+  "authors": [
+   {
+    "family": "Pei",
+    "ini": "Q",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Gao",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Liang",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Fang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Xie",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Qin",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Yan",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "BioT5+: Towards Generalized Biological Understanding with IUPAC Integration and Multi-task Tuning",
+  "journal": "Findings of the Association for Computational Linguistics ACL 2024",
+  "volume": "",
+  "issue": "",
+  "pages": "1216-1240",
+  "id": "doi:10.18653/v1/2024.findings-acl.71",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "francoeur2020": {
+  "authors": [
+   {
+    "family": "Francoeur",
+    "ini": "PG",
+    "org": false
+   },
+   {
+    "family": "Masuda",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Sunseri",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Jia",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Iovanisci",
+    "ini": "RB",
+    "org": false
+   },
+   {
+    "family": "Snyder",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Koes",
+    "ini": "DR",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "Three-Dimensional Convolutional Neural Networks and a Cross-Docked Data Set for Structure-Based Drug Design",
+  "journal": "Journal of Chemical Information and Modeling",
+  "volume": "60",
+  "issue": "9",
+  "pages": "4200-4215",
+  "id": "doi:10.1021/acs.jcim.0c00411",
+  "check": "Crossref record",
+  "print_year": 2020
+ },
+ "passaro2025": {
+  "authors": [
+   {
+    "family": "Passaro",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Corso",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Wohlwend",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Reveiz",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Thaler",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Somnath",
+    "ini": "VR",
+    "org": false
+   },
+   {
+    "family": "Getz",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Portnoi",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Roy",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Stark",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Kwabi-Addo",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Beaini",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Jaakkola",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Barzilay",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "doi:10.1101/2025.06.14.659707",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "ohsu2010": {
+  "authors": [
+   {
+    "family": "Ohsu",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Amino",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Nagasaki",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Yamanaka",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Takeshita",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Hatanaka",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Maruyama",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Miyamura",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Eto",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2010,
+  "title": "Involvement of the Calcium-sensing Receptor in Human Taste Perception",
+  "journal": "Journal of Biological Chemistry",
+  "volume": "285",
+  "issue": "2",
+  "pages": "1016-1022",
+  "id": "doi:10.1074/jbc.m109.029165",
+  "check": "Crossref record",
+  "print_year": 2010
+ },
+ "nelson2002": {
+  "authors": [
+   {
+    "family": "Nelson",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Chandrashekar",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Hoon",
+    "ini": "MA",
+    "org": false
+   },
+   {
+    "family": "Feng",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Zhao",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Ryba",
+    "ini": "NJP",
+    "org": false
+   },
+   {
+    "family": "Zuker",
+    "ini": "CS",
+    "org": false
+   }
+  ],
+  "year": 2002,
+  "title": "An amino-acid taste receptor",
+  "journal": "Nature",
+  "volume": "416",
+  "issue": "6877",
+  "pages": "199-202",
+  "id": "doi:10.1038/nature726",
+  "check": "Crossref record",
+  "print_year": 2002
+ },
+ "rathore2024": {
+  "authors": [
+   {
+    "family": "Rathore",
+    "ini": "AS",
+    "org": false
+   },
+   {
+    "family": "Choudhury",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Arora",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Tijare",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Raghava",
+    "ini": "GPS",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "ToxinPred 3.0: An improved method for predicting the toxicity of peptides",
+  "journal": "Computers in Biology and Medicine",
+  "volume": "179",
+  "issue": "",
+  "pages": "108926",
+  "id": "doi:10.1016/j.compbiomed.2024.108926",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "zhang2008": {
+  "authors": [
+   {
+    "family": "Zhang",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Klebansky",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Fine",
+    "ini": "RM",
+    "org": false
+   },
+   {
+    "family": "Xu",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Pronin",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Tachdjian",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "X",
+    "org": false
+   }
+  ],
+  "year": 2008,
+  "title": "Molecular mechanism for the umami taste synergism",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "105",
+  "issue": "52",
+  "pages": "20930-20934",
+  "id": "doi:10.1073/pnas.0810174106",
+  "check": "Crossref record",
+  "print_year": 2008
+ },
+ "maruyama2012": {
+  "authors": [
+   {
+    "family": "Maruyama",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Yasuda",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Kuroda",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Eto",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2012,
+  "title": "Kokumi Substances, Enhancers of Basic Tastes, Induce Responses in Calcium-Sensing Receptor Expressing Taste Cells",
+  "journal": "PLoS ONE",
+  "volume": "7",
+  "issue": "4",
+  "pages": "e34489",
+  "id": "doi:10.1371/journal.pone.0034489",
+  "check": "Crossref record",
+  "print_year": 2012
+ },
+ "meyerhof2010": {
+  "authors": [
+   {
+    "family": "Meyerhof",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Batram",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Kuhn",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Brockhoff",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Chudoba",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Bufe",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Appendino",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Behrens",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2009,
+  "title": "The Molecular Receptive Ranges of Human TAS2R Bitter Taste Receptors",
+  "journal": "Chemical Senses",
+  "volume": "35",
+  "issue": "2",
+  "pages": "157-170",
+  "id": "doi:10.1093/chemse/bjp092",
+  "check": "Crossref record",
+  "print_year": 2010
+ },
+ "toelstede2008": {
+  "authors": [
+   {
+    "family": "Toelstede",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Hofmann",
+    "ini": "T",
+    "org": false
+   }
+  ],
+  "year": 2009,
+  "title": "Kokumi-Active Glutamyl Peptides in Cheeses and Their Biogeneration by Penicillium roquefortii",
+  "journal": "Journal of Agricultural and Food Chemistry",
+  "volume": "57",
+  "issue": "9",
+  "pages": "3738-3748",
+  "id": "doi:10.1021/jf900280j",
+  "check": "Crossref record",
+  "print_year": 2009
+ },
+ "dunkel2007": {
+  "authors": [
+   {
+    "family": "Dunkel",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Köster",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Hofmann",
+    "ini": "T",
+    "org": false
+   }
+  ],
+  "year": 2007,
+  "title": "Molecular and Sensory Characterization of γ-Glutamyl Peptides as Key Contributors to the Kokumi Taste of Edible Beans ( Phaseolus vulgaris L.)",
+  "journal": "Journal of Agricultural and Food Chemistry",
+  "volume": "55",
+  "issue": "16",
+  "pages": "6712-6719",
+  "id": "doi:10.1021/jf071276u",
+  "check": "Crossref record",
+  "print_year": 2007
+ },
+ "maehashi2008": {
+  "authors": [
+   {
+    "family": "Maehashi",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Matano",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Vo",
+    "ini": "LA",
+    "org": false
+   },
+   {
+    "family": "Yamamoto",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Huang",
+    "ini": "L",
+    "org": false
+   }
+  ],
+  "year": 2008,
+  "title": "Bitter peptides activate hTAS2Rs, the human bitter receptors",
+  "journal": "Biochemical and Biophysical Research Communications",
+  "volume": "365",
+  "issue": "4",
+  "pages": "851-855",
+  "id": "doi:10.1016/j.bbrc.2007.11.070",
+  "check": "Crossref record",
+  "print_year": 2008
+ },
+ "nuemket2017": {
+  "authors": [
+   {
+    "family": "Nuemket",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Yasui",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Kusakabe",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Nomura",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Atsumi",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Akiyama",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Nango",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Kato",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Kaneko",
+    "ini": "MK",
+    "org": false
+   },
+   {
+    "family": "Takagi",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Hosotani",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Yamashita",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "Structural basis for perception of diverse chemical substances by T1r taste receptors",
+  "journal": "Nature Communications",
+  "volume": "8",
+  "issue": "1",
+  "pages": "15530",
+  "id": "doi:10.1038/ncomms15530",
+  "check": "Crossref record",
+  "print_year": 2017
+ },
+ "geng2016": {
+  "authors": [
+   {
+    "family": "Geng",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Mosyak",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Kurinov",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Zuo",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Sturchler",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Cheng",
+    "ini": "TC",
+    "org": false
+   },
+   {
+    "family": "Subramanyam",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Brown",
+    "ini": "AP",
+    "org": false
+   },
+   {
+    "family": "Brennan",
+    "ini": "SC",
+    "org": false
+   },
+   {
+    "family": "Mun",
+    "ini": "HC",
+    "org": false
+   },
+   {
+    "family": "Bush",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Chen",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Nguyen",
+    "ini": "TX",
+    "org": false
+   },
+   {
+    "family": "Cao",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Chang",
+    "ini": "DD",
+    "org": false
+   },
+   {
+    "family": "Quick",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Conigrave",
+    "ini": "AD",
+    "org": false
+   },
+   {
+    "family": "Colecraft",
+    "ini": "HM",
+    "org": false
+   },
+   {
+    "family": "McDonald",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Fan",
+    "ini": "QR",
+    "org": false
+   }
+  ],
+  "year": 2016,
+  "title": "Structural mechanism of ligand activation in human calcium-sensing receptor",
+  "journal": "eLife",
+  "volume": "5",
+  "issue": "",
+  "pages": "e13662",
+  "id": "doi:10.7554/elife.13662",
+  "check": "Crossref record",
+  "print_year": 2016
+ },
+ "clemente2000": {
+  "authors": [
+   {
+    "family": "Clemente",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2000,
+  "title": "Enzymatic protein hydrolysates in human nutrition",
+  "journal": "Trends in Food Science &amp; Technology",
+  "volume": "11",
+  "issue": "7",
+  "pages": "254-262",
+  "id": "doi:10.1016/s0924-2244(01)00007-3",
+  "check": "Crossref record",
+  "print_year": 2000
+ },
+ "tavano2013": {
+  "authors": [
+   {
+    "family": "Tavano",
+    "ini": "OL",
+    "org": false
+   }
+  ],
+  "year": 2013,
+  "title": "Protein hydrolysis using proteases: An important tool for food biotechnology",
+  "journal": "Journal of Molecular Catalysis B: Enzymatic",
+  "volume": "90",
+  "issue": "",
+  "pages": "1-11",
+  "id": "doi:10.1016/j.molcatb.2013.01.011",
+  "check": "Crossref record",
+  "print_year": 2013
+ },
+ "saha2001": {
+  "authors": [
+   {
+    "family": "Saha",
+    "ini": "BC",
+    "org": false
+   },
+   {
+    "family": "Hayashi",
+    "ini": "K",
+    "org": false
+   }
+  ],
+  "year": 2001,
+  "title": "Debittering of protein hydrolyzates",
+  "journal": "Biotechnology Advances",
+  "volume": "19",
+  "issue": "5",
+  "pages": "355-370",
+  "id": "doi:10.1016/s0734-9750(01)00070-2",
+  "check": "Crossref record",
+  "print_year": 2001
+ },
+ "minkiewicz2019": {
+  "authors": [
+   {
+    "family": "Minkiewicz",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Iwaniak",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Darewicz",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2019,
+  "title": "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities",
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "20",
+  "issue": "23",
+  "pages": "5978",
+  "id": "doi:10.3390/ijms20235978",
+  "check": "Crossref record",
+  "print_year": 2019
+ },
+ "dagan2019": {
+  "authors": [
+   {
+    "family": "Dagan-Wiener",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Di Pizio",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Nissim",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Bahia",
+    "ini": "MS",
+    "org": false
+   },
+   {
+    "family": "Dubovski",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Margulis",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Niv",
+    "ini": "MY",
+    "org": false
+   }
+  ],
+  "year": 2018,
+  "title": "BitterDB: taste ligands and receptors database in 2019",
+  "journal": "Nucleic Acids Research",
+  "volume": "47",
+  "issue": "D1",
+  "pages": "D1179-D1185",
+  "id": "doi:10.1093/nar/gky974",
+  "check": "Crossref record",
+  "print_year": 2019
+ },
+ "garg2018": {
+  "authors": [
+   {
+    "family": "Garg",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Sethupathy",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Tuwani",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Nk",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Dokania",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Iyer",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Gupta",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Agrawal",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Singh",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Shukla",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Kathuria",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Badhwar",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Kanji",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Jain",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Kaur",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Nagpal",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Bagler",
+    "ini": "G",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "FlavorDB: a database of flavor molecules",
+  "journal": "Nucleic Acids Research",
+  "volume": "46",
+  "issue": "D1",
+  "pages": "D1210-D1216",
+  "id": "doi:10.1093/nar/gkx957",
+  "check": "Crossref record",
+  "print_year": 2018
+ },
+ "tuwani2019": {
+  "authors": [
+   {
+    "family": "Tuwani",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Wadhwa",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Bagler",
+    "ini": "G",
+    "org": false
+   }
+  ],
+  "year": 2019,
+  "title": "BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules",
+  "journal": "Scientific Reports",
+  "volume": "9",
+  "issue": "1",
+  "pages": "7155",
+  "id": "doi:10.1038/s41598-019-43664-y",
+  "check": "Crossref record",
+  "print_year": 2019
+ },
+ "elnaggar2022": {
+  "authors": [
+   {
+    "family": "Elnaggar",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Heinzinger",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Dallago",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Rehawi",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Jones",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Gibbs",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Feher",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Angerer",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Steinegger",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Bhowmik",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Rost",
+    "ini": "B",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+  "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "volume": "44",
+  "issue": "10",
+  "pages": "7112-7127",
+  "id": "doi:10.1109/tpami.2021.3095381",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "rives2021": {
+  "authors": [
+   {
+    "family": "Rives",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Meier",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Sercu",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Goyal",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Lin",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Guo",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Ott",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Zitnick",
+    "ini": "CL",
+    "org": false
+   },
+   {
+    "family": "Ma",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Fergus",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "118",
+  "issue": "15",
+  "pages": "e2016239118",
+  "id": "doi:10.1073/pnas.2016239118",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "kapoor2023": {
+  "authors": [
+   {
+    "family": "Kapoor",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Narayanan",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "journal": "Patterns",
+  "volume": "4",
+  "issue": "9",
+  "pages": "100804",
+  "id": "doi:10.1016/j.patter.2023.100804",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "bernett2024": {
+  "authors": [
+   {
+    "family": "Bernett",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Blumenthal",
+    "ini": "DB",
+    "org": false
+   },
+   {
+    "family": "Grimm",
+    "ini": "DG",
+    "org": false
+   },
+   {
+    "family": "Haselbeck",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Joeres",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Kalinina",
+    "ini": "OV",
+    "org": false
+   },
+   {
+    "family": "List",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Guiding questions to avoid data leakage in biological machine learning applications",
+  "journal": "Nature Methods",
+  "volume": "21",
+  "issue": "8",
+  "pages": "1444-1453",
+  "id": "doi:10.1038/s41592-024-02362-y",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "bernett2024b": {
+  "authors": [
+   {
+    "family": "Bernett",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Blumenthal",
+    "ini": "DB",
+    "org": false
+   },
+   {
+    "family": "List",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Cracking the black box of deep sequence-based protein–protein interaction prediction",
+  "journal": "Briefings in Bioinformatics",
+  "volume": "25",
+  "issue": "2",
+  "pages": "bbae076",
+  "id": "doi:10.1093/bib/bbae076",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "fu2012": {
+  "authors": [
+   {
+    "family": "Fu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Niu",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2012,
+  "title": "CD-HIT: accelerated for clustering the next-generation sequencing data",
+  "journal": "Bioinformatics",
+  "volume": "28",
+  "issue": "23",
+  "pages": "3150-3152",
+  "id": "doi:10.1093/bioinformatics/bts565",
+  "check": "Crossref record",
+  "print_year": 2012
+ },
+ "steinegger2017": {
+  "authors": [
+   {
+    "family": "Steinegger",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Söding",
+    "ini": "J",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+  "journal": "Nature Biotechnology",
+  "volume": "35",
+  "issue": "11",
+  "pages": "1026-1028",
+  "id": "doi:10.1038/nbt.3988",
+  "check": "Crossref record",
+  "print_year": 2017
+ },
+ "angelopoulos2023": {
+  "authors": [
+   {
+    "family": "Angelopoulos",
+    "ini": "AN",
+    "org": false
+   },
+   {
+    "family": "Bates",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "Conformal Prediction: A Gentle Introduction",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "doi:10.1561/9781638281597",
+  "check": "Crossref record",
+  "print_year": 2023,
+  "publisher": "Now Publishers"
+ },
+ "niculescu2005": {
+  "authors": [
+   {
+    "family": "Niculescu-Mizil",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Caruana",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2005,
+  "title": "Predicting good probabilities with supervised learning",
+  "journal": "Proceedings of the 22nd international conference on Machine learning  - ICML '05",
+  "volume": "",
+  "issue": "",
+  "pages": "625-632",
+  "id": "doi:10.1145/1102351.1102430",
+  "check": "Crossref record",
+  "print_year": 2005
+ },
+ "varadi2022": {
+  "authors": [
+   {
+    "family": "Varadi",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Anyango",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Deshpande",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Nair",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Natassia",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Yordanova",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Yuan",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Stroe",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Wood",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Laydon",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Žídek",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Green",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Tunyasuvunakool",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Petersen",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Jumper",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Clancy",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Green",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Vora",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Lutfi",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Figurnov",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Cowie",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Hobbs",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Kohli",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Kleywegt",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Birney",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Hassabis",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Velankar",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+  "journal": "Nucleic Acids Research",
+  "volume": "50",
+  "issue": "D1",
+  "pages": "D439-D444",
+  "id": "doi:10.1093/nar/gkab1061",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "mcnutt2021": {
+  "authors": [
+   {
+    "family": "McNutt",
+    "ini": "AT",
+    "org": false
+   },
+   {
+    "family": "Francoeur",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Aggarwal",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Masuda",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Meli",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Ragoza",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Sunseri",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Koes",
+    "ini": "DR",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "GNINA 1.0: molecular docking with deep learning",
+  "journal": "Journal of Cheminformatics",
+  "volume": "13",
+  "issue": "1",
+  "pages": "43",
+  "id": "doi:10.1186/s13321-021-00522-2",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "trott2010": {
+  "authors": [
+   {
+    "family": "Trott",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Olson",
+    "ini": "AJ",
+    "org": false
+   }
+  ],
+  "year": 2009,
+  "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+  "journal": "Journal of Computational Chemistry",
+  "volume": "31",
+  "issue": "2",
+  "pages": "455-461",
+  "id": "doi:10.1002/jcc.21334",
+  "check": "Crossref record",
+  "print_year": 2010
+ },
+ "quiroga2016": {
+  "authors": [
+   {
+    "family": "Quiroga",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Villarreal",
+    "ini": "MA",
+    "org": false
+   }
+  ],
+  "year": 2016,
+  "title": "Vinardo: A Scoring Function Based on Autodock Vina Improves Scoring, Docking, and Virtual Screening",
+  "journal": "PLOS ONE",
+  "volume": "11",
+  "issue": "5",
+  "pages": "e0155183",
+  "id": "doi:10.1371/journal.pone.0155183",
+  "check": "Crossref record",
+  "print_year": 2016
+ },
+ "morris2009": {
+  "authors": [
+   {
+    "family": "Morris",
+    "ini": "GM",
+    "org": false
+   },
+   {
+    "family": "Huey",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Lindstrom",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Sanner",
+    "ini": "MF",
+    "org": false
+   },
+   {
+    "family": "Belew",
+    "ini": "RK",
+    "org": false
+   },
+   {
+    "family": "Goodsell",
+    "ini": "DS",
+    "org": false
+   },
+   {
+    "family": "Olson",
+    "ini": "AJ",
+    "org": false
+   }
+  ],
+  "year": 2009,
+  "title": "AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility",
+  "journal": "Journal of Computational Chemistry",
+  "volume": "30",
+  "issue": "16",
+  "pages": "2785-2791",
+  "id": "doi:10.1002/jcc.21256",
+  "check": "Crossref record",
+  "print_year": 2009
+ },
+ "pantsar2018": {
+  "authors": [
+   {
+    "family": "Pantsar",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Poso",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2018,
+  "title": "Binding Affinity via Docking: Fact and Fiction",
+  "journal": "Molecules",
+  "volume": "23",
+  "issue": "8",
+  "pages": "1899",
+  "id": "doi:10.3390/molecules23081899",
+  "check": "Crossref record",
+  "print_year": 2018
+ },
+ "sharma2021": {
+  "authors": [
+   {
+    "family": "Sharma",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Patiyal",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Dhall",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Pande",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Arora",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Raghava",
+    "ini": "GPS",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes",
+  "journal": "Briefings in Bioinformatics",
+  "volume": "22",
+  "issue": "4",
+  "pages": "bbaa294",
+  "id": "doi:10.1093/bib/bbaa294",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "olsen2004": {
+  "authors": [
+   {
+    "family": "Olsen",
+    "ini": "JV",
+    "org": false
+   },
+   {
+    "family": "Ong",
+    "ini": "SE",
+    "org": false
+   },
+   {
+    "family": "Mann",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2004,
+  "title": "Trypsin Cleaves Exclusively C-terminal to Arginine and Lysine Residues",
+  "journal": "Molecular &amp; Cellular Proteomics",
+  "volume": "3",
+  "issue": "6",
+  "pages": "608-614",
+  "id": "doi:10.1074/mcp.t400003-mcp200",
+  "check": "Crossref record",
+  "print_year": 2004
+ },
+ "rawlings2018": {
+  "authors": [
+   {
+    "family": "Rawlings",
+    "ini": "ND",
+    "org": false
+   },
+   {
+    "family": "Barrett",
+    "ini": "AJ",
+    "org": false
+   },
+   {
+    "family": "Thomas",
+    "ini": "PD",
+    "org": false
+   },
+   {
+    "family": "Huang",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Bateman",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Finn",
+    "ini": "RD",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 and a comparison with peptidases in the PANTHER database",
+  "journal": "Nucleic Acids Research",
+  "volume": "46",
+  "issue": "D1",
+  "pages": "D624-D632",
+  "id": "doi:10.1093/nar/gkx1134",
+  "check": "Crossref record",
+  "print_year": 2018
+ },
+ "gao2021": {
+  "authors": [
+   {
+    "family": "Gao",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Robertson",
+    "ini": "MJ",
+    "org": false
+   },
+   {
+    "family": "Rahman",
+    "ini": "SN",
+    "org": false
+   },
+   {
+    "family": "Seven",
+    "ini": "AB",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Meyerowitz",
+    "ini": "JG",
+    "org": false
+   },
+   {
+    "family": "Panova",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Hannan",
+    "ini": "FM",
+    "org": false
+   },
+   {
+    "family": "Thakker",
+    "ini": "RV",
+    "org": false
+   },
+   {
+    "family": "Bräuner-Osborne",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Mathiesen",
+    "ini": "JM",
+    "org": false
+   },
+   {
+    "family": "Skiniotis",
+    "ini": "G",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "Asymmetric activation of the calcium-sensing receptor homodimer",
+  "journal": "Nature",
+  "volume": "595",
+  "issue": "7867",
+  "pages": "455-459",
+  "id": "doi:10.1038/s41586-021-03691-0",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "walsh2021": {
+  "authors": [
+   {
+    "family": "Walsh",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Fishman",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Garcia-Gasulla",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Titma",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Pollastri",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "ELIXIR Machine Learning Focus Group",
+    "ini": "",
+    "org": true
+   },
+   {
+    "family": "Capriotti",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Casadio",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Capella-Gutierrez",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Cirillo",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Del Conte",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Dimopoulos",
+    "ini": "AC",
+    "org": false
+   },
+   {
+    "family": "Del Angel",
+    "ini": "VD",
+    "org": false
+   },
+   {
+    "family": "Dopazo",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Fariselli",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Fernández",
+    "ini": "JM",
+    "org": false
+   },
+   {
+    "family": "Huber",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Kreshuk",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Lenaerts",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Martelli",
+    "ini": "PL",
+    "org": false
+   },
+   {
+    "family": "Navarro",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Broin",
+    "ini": "PÓ",
+    "org": false
+   },
+   {
+    "family": "Piñero",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Piovesan",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Reczko",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Ronzano",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Satagopam",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Savojardo",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Spiwok",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Tangaro",
+    "ini": "MA",
+    "org": false
+   },
+   {
+    "family": "Tartari",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Salgado",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Valencia",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Zambelli",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Harrow",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Psomopoulos",
+    "ini": "FE",
+    "org": false
+   },
+   {
+    "family": "Tosatto",
+    "ini": "SCE",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "DOME: recommendations for supervised machine learning validation in biology",
+  "journal": "Nature Methods",
+  "volume": "18",
+  "issue": "10",
+  "pages": "1122-1127",
+  "id": "doi:10.1038/s41592-021-01205-4",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "lei2018": {
+  "authors": [
+   {
+    "family": "Lei",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "G’Sell",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Rinaldo",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Tibshirani",
+    "ini": "RJ",
+    "org": false
+   },
+   {
+    "family": "Wasserman",
+    "ini": "L",
+    "org": false
+   }
+  ],
+  "year": 2018,
+  "title": "Distribution-Free Predictive Inference for Regression",
+  "journal": "Journal of the American Statistical Association",
+  "volume": "113",
+  "issue": "523",
+  "pages": "1094-1111",
+  "id": "doi:10.1080/01621459.2017.1307116",
+  "check": "Crossref record",
+  "print_year": 2018
+ },
+ "jumper2021": {
+  "authors": [
+   {
+    "family": "Jumper",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Evans",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Pritzel",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Green",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Figurnov",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Ronneberger",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Tunyasuvunakool",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Bates",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Žídek",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Potapenko",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Bridgland",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Meyer",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Kohl",
+    "ini": "SAA",
+    "org": false
+   },
+   {
+    "family": "Ballard",
+    "ini": "AJ",
+    "org": false
+   },
+   {
+    "family": "Cowie",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Romera-Paredes",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Nikolov",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Jain",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Adler",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Back",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Petersen",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Reiman",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Clancy",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Zielinski",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Steinegger",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Pacholska",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Berghammer",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Bodenstein",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Silver",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Vinyals",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Senior",
+    "ini": "AW",
+    "org": false
+   },
+   {
+    "family": "Kavukcuoglu",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Kohli",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Hassabis",
+    "ini": "D",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "journal": "Nature",
+  "volume": "596",
+  "issue": "7873",
+  "pages": "583-589",
+  "id": "doi:10.1038/s41586-021-03819-2",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "abramson2024": {
+  "authors": [
+   {
+    "family": "Abramson",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Adler",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Dunger",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Evans",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Green",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Pritzel",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Ronneberger",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Willmore",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Ballard",
+    "ini": "AJ",
+    "org": false
+   },
+   {
+    "family": "Bambrick",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Bodenstein",
+    "ini": "SW",
+    "org": false
+   },
+   {
+    "family": "Evans",
+    "ini": "DA",
+    "org": false
+   },
+   {
+    "family": "Hung",
+    "ini": "CC",
+    "org": false
+   },
+   {
+    "family": "O’Neill",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Reiman",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Tunyasuvunakool",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Žemgulytė",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Arvaniti",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Beattie",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Bertolli",
+    "ini": "O",
+    "org": false
+   },
+   {
+    "family": "Bridgland",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Cherepanov",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Congreve",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Cowen-Rivers",
+    "ini": "AI",
+    "org": false
+   },
+   {
+    "family": "Cowie",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Figurnov",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Fuchs",
+    "ini": "FB",
+    "org": false
+   },
+   {
+    "family": "Gladman",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Jain",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Khan",
+    "ini": "YA",
+    "org": false
+   },
+   {
+    "family": "Low",
+    "ini": "CMR",
+    "org": false
+   },
+   {
+    "family": "Perlin",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Potapenko",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Savy",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Singh",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Stecula",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Thillaisundaram",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Tong",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Yakneen",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Zhong",
+    "ini": "ED",
+    "org": false
+   },
+   {
+    "family": "Zielinski",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Žídek",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Bapst",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Kohli",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Jaderberg",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Hassabis",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Jumper",
+    "ini": "JM",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "journal": "Nature",
+  "volume": "630",
+  "issue": "8016",
+  "pages": "493-500",
+  "id": "doi:10.1038/s41586-024-07487-w",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "li2002": {
+  "authors": [
+   {
+    "family": "Li",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Staszewski",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Xu",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Durick",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Zoller",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Adler",
+    "ini": "E",
+    "org": false
+   }
+  ],
+  "year": 2002,
+  "title": "Human receptors for sweet and umami taste",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "99",
+  "issue": "7",
+  "pages": "4692-4696",
+  "id": "doi:10.1073/pnas.072090199",
+  "check": "Crossref record",
+  "print_year": 2002
+ },
+ "uniprot2023": {
+  "authors": [
+   {
+    "family": "The UniProt Consortium",
+    "ini": "",
+    "org": true
+   },
+   {
+    "family": "Bateman",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Martin",
+    "ini": "MJ",
+    "org": false
+   },
+   {
+    "family": "Orchard",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Magrane",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Ahmad",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Alpi",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Bowler-Barnett",
+    "ini": "EH",
+    "org": false
+   },
+   {
+    "family": "Britto",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Bye-A-Jee",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Cukura",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Denny",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Dogan",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Ebenezer",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Fan",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Garmiri",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "da Costa Gonzales",
+    "ini": "LJ",
+    "org": false
+   },
+   {
+    "family": "Hatton-Ellis",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Hussein",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Ignatchenko",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Insana",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Ishtiaq",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Joshi",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Jyothi",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Kandasaamy",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Lock",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Luciani",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Lugaric",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Luo",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Lussi",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "MacDougall",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Madeira",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Mahmoudy",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Mishra",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Moulang",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Nightingale",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Pundir",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Qi",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Raj",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Raposo",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Rice",
+    "ini": "DL",
+    "org": false
+   },
+   {
+    "family": "Saidi",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Santos",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Speretta",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Stephenson",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Totoo",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Turner",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Tyagi",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Vasudev",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Warner",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Watkins",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zaru",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Zellner",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Bridge",
+    "ini": "AJ",
+    "org": false
+   },
+   {
+    "family": "Aimo",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Argoud-Puy",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Auchincloss",
+    "ini": "AH",
+    "org": false
+   },
+   {
+    "family": "Axelsen",
+    "ini": "KB",
+    "org": false
+   },
+   {
+    "family": "Bansal",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Baratin",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Batista Neto",
+    "ini": "TM",
+    "org": false
+   },
+   {
+    "family": "Blatter",
+    "ini": "MC",
+    "org": false
+   },
+   {
+    "family": "Bolleman",
+    "ini": "JT",
+    "org": false
+   },
+   {
+    "family": "Boutet",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Breuza",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Gil",
+    "ini": "BC",
+    "org": false
+   },
+   {
+    "family": "Casals-Casas",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Echioukh",
+    "ini": "KC",
+    "org": false
+   },
+   {
+    "family": "Coudert",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Cuche",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "de Castro",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Estreicher",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Famiglietti",
+    "ini": "ML",
+    "org": false
+   },
+   {
+    "family": "Feuermann",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Gasteiger",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Gaudet",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Gehant",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Gerritsen",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Gos",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Gruaz",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Hulo",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hyka-Nouspikel",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Jungo",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Kerhornou",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Le Mercier",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Lieberherr",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Masson",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Morgat",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Muthukrishnan",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Paesano",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Pedruzzi",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Pilbout",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Pourcel",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Poux",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Pozzato",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Pruess",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Redaschi",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Rivoire",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Sigrist",
+    "ini": "CJA",
+    "org": false
+   },
+   {
+    "family": "Sonesson",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Sundaram",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "CH",
+    "org": false
+   },
+   {
+    "family": "Arighi",
+    "ini": "CN",
+    "org": false
+   },
+   {
+    "family": "Arminski",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Chen",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Chen",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Huang",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Laiho",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "McGarvey",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Natale",
+    "ini": "DA",
+    "org": false
+   },
+   {
+    "family": "Ross",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Vinayaka",
+    "ini": "CR",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "Q",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "J",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+  "journal": "Nucleic Acids Research",
+  "volume": "51",
+  "issue": "D1",
+  "pages": "D523-D531",
+  "id": "doi:10.1093/nar/gkac1052",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "dagan2017": {
+  "authors": [
+   {
+    "family": "Dagan-Wiener",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Nissim",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Ben Abu",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Borgonovo",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Bassoli",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Niv",
+    "ini": "MY",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "Bitter or not? BitterPredict, a tool for predicting taste from chemical structure",
+  "journal": "Scientific Reports",
+  "volume": "7",
+  "issue": "1",
+  "pages": "12074",
+  "id": "doi:10.1038/s41598-017-12359-7",
+  "check": "Crossref record",
+  "print_year": 2017
+ },
+ "umpred2021": {
+  "authors": [
+   {
+    "family": "Charoenkwan",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Nantasenamat",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hasan",
+    "ini": "MM",
+    "org": false
+   },
+   {
+    "family": "Moni",
+    "ini": "MA",
+    "org": false
+   },
+   {
+    "family": "Manavalan",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Shoombuatong",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "UMPred-FRL: A New Approach for Accurate Prediction of Umami Peptides Using Feature Representation Learning",
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "22",
+  "issue": "23",
+  "pages": "13124",
+  "id": "doi:10.3390/ijms222313124",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "ibitterfuse": {
+  "authors": [
+   {
+    "family": "Charoenkwan",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Nantasenamat",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Hasan",
+    "ini": "MM",
+    "org": false
+   },
+   {
+    "family": "Moni",
+    "ini": "MA",
+    "org": false
+   },
+   {
+    "family": "Lio’",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Shoombuatong",
+    "ini": "W",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "iBitter-Fuse: A Novel Sequence-Based Bitter Peptide Predictor by Fusing Multi-View Features",
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "22",
+  "issue": "16",
+  "pages": "8958",
+  "id": "doi:10.3390/ijms22168958",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "zhang2017umami": {
+  "authors": [
+   {
+    "family": "Zhang",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Venkitasamy",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Pan",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Zhao",
+    "ini": "L",
+    "org": false
+   }
+  ],
+  "year": 2016,
+  "title": "Novel Umami Ingredients: Umami Peptides and Their Taste",
+  "journal": "Journal of Food Science",
+  "volume": "82",
+  "issue": "1",
+  "pages": "16-23",
+  "id": "doi:10.1111/1750-3841.13576",
+  "check": "Crossref record",
+  "print_year": 2017
+ },
+ "kimlichan2006": {
+  "authors": [
+   {
+    "family": "Kim",
+    "ini": "HO",
+    "org": false
+   },
+   {
+    "family": "Li-Chan",
+    "ini": "ECY",
+    "org": false
+   }
+  ],
+  "year": 2006,
+  "title": "Quantitative Structure−Activity Relationship Study of Bitter Peptides",
+  "journal": "Journal of Agricultural and Food Chemistry",
+  "volume": "54",
+  "issue": "26",
+  "pages": "10102-10111",
+  "id": "doi:10.1021/jf062422j",
+  "check": "Crossref record",
+  "print_year": 2006
+ },
+ "ney1979": {
+  "authors": [
+   {
+    "family": "Ney",
+    "ini": "KH",
+    "org": false
+   }
+  ],
+  "year": 1979,
+  "title": "Bitterness of Peptides: Amino Acid Composition and Chain Length",
+  "journal": "ACS Symposium Series",
+  "volume": "",
+  "issue": "",
+  "pages": "149-173",
+  "id": "doi:10.1021/bk-1979-0115.ch006",
+  "check": "Crossref record",
+  "print_year": 1979
+ },
+ "lacroix2012": {
+  "authors": [
+   {
+    "family": "Lacroix",
+    "ini": "IME",
+    "org": false
+   },
+   {
+    "family": "Li-Chan",
+    "ini": "ECY",
+    "org": false
+   }
+  ],
+  "year": 2012,
+  "title": "Evaluation of the potential of dietary proteins as precursors of dipeptidyl peptidase (DPP)-IV inhibitors by an in silico approach",
+  "journal": "Journal of Functional Foods",
+  "volume": "4",
+  "issue": "2",
+  "pages": "403-422",
+  "id": "doi:10.1016/j.jff.2012.01.008",
+  "check": "Crossref record",
+  "print_year": 2012
+ },
+ "gasteiger2005": {
+  "authors": [
+   {
+    "family": "Gasteiger",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Hoogland",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Gattiker",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Duvaud",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Wilkins",
+    "ini": "MR",
+    "org": false
+   },
+   {
+    "family": "Appel",
+    "ini": "RD",
+    "org": false
+   },
+   {
+    "family": "Bairoch",
+    "ini": "A",
+    "org": false
+   }
+  ],
+  "year": 2005,
+  "title": "Protein Identification and Analysis Tools on the ExPASy Server",
+  "journal": "The Proteomics Protocols Handbook",
+  "volume": "",
+  "issue": "",
+  "pages": "571-607",
+  "id": "doi:10.1385/1-59259-890-0:571",
+  "check": "Crossref record",
+  "print_year": 2005
+ },
+ "shewry1995": {
+  "authors": [
+   {
+    "family": "Shewry",
+    "ini": "PR",
+    "org": false
+   },
+   {
+    "family": "Napier",
+    "ini": "JA",
+    "org": false
+   },
+   {
+    "family": "Tatham",
+    "ini": "AS",
+    "org": false
+   }
+  ],
+  "year": 1995,
+  "title": "Seed Storage Proteins: Structures and Biosynthesis",
+  "journal": "The Plant Cell",
+  "volume": "7",
+  "issue": "7",
+  "pages": "945",
+  "id": "doi:10.2307/3870049",
+  "check": "Crossref record",
+  "print_year": 1995
+ },
+ "mottram1998": {
+  "authors": [
+   {
+    "family": "Mottram",
+    "ini": "DS",
+    "org": false
+   }
+  ],
+  "year": 1998,
+  "title": "Flavour formation in meat and meat products: a review",
+  "journal": "Food Chemistry",
+  "volume": "62",
+  "issue": "4",
+  "pages": "415-424",
+  "id": "doi:10.1016/s0308-8146(98)00076-4",
+  "check": "Crossref record",
+  "print_year": 1998
+ },
+ "lee2023": {
+  "authors": [
+   {
+    "family": "Lee",
+    "ini": "BK",
+    "org": false
+   },
+   {
+    "family": "Mayhew",
+    "ini": "EJ",
+    "org": false
+   },
+   {
+    "family": "Sanchez-Lengeling",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Wei",
+    "ini": "JN",
+    "org": false
+   },
+   {
+    "family": "Qian",
+    "ini": "WW",
+    "org": false
+   },
+   {
+    "family": "Little",
+    "ini": "KA",
+    "org": false
+   },
+   {
+    "family": "Andres",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Nguyen",
+    "ini": "BB",
+    "org": false
+   },
+   {
+    "family": "Moloy",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Yasonik",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Parker",
+    "ini": "JK",
+    "org": false
+   },
+   {
+    "family": "Gerkin",
+    "ini": "RC",
+    "org": false
+   },
+   {
+    "family": "Mainland",
+    "ini": "JD",
+    "org": false
+   },
+   {
+    "family": "Wiltschko",
+    "ini": "AB",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "A principal odor map unifies diverse tasks in olfactory perception",
+  "journal": "Science",
+  "volume": "381",
+  "issue": "6661",
+  "pages": "999-1006",
+  "id": "doi:10.1126/science.ade4401",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "tastepepai": {
+  "authors": [
+   {
+    "family": "Yue",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Ouyang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Xu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Tan",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Chen",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Han",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Liang",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "TastepepAI: An artificial intelligence platform for taste peptide de novo design",
+  "journal": "PLOS Computational Biology",
+  "volume": "21",
+  "issue": "10",
+  "pages": "e1013602",
+  "id": "doi:10.1371/journal.pcbi.1013602",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "shi2025": {
+  "authors": [
+   {
+    "family": "Shi",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Xu",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Yue",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Ding",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Meng",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Zhao",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "ZJ",
+    "org": false
+   },
+   {
+    "family": "Hua",
+    "ini": "T",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Structural and functional characterization of human sweet taste receptor",
+  "journal": "Nature",
+  "volume": "645",
+  "issue": "8081",
+  "pages": "801-808",
+  "id": "doi:10.1038/s41586-025-09302-6",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "kim2024": {
+  "authors": [
+   {
+    "family": "Kim",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Gumpper",
+    "ini": "RH",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Kocak",
+    "ini": "DD",
+    "org": false
+   },
+   {
+    "family": "Xiong",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Cao",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Deng",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Krumm",
+    "ini": "BE",
+    "org": false
+   },
+   {
+    "family": "Jain",
+    "ini": "MK",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Jin",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Roth",
+    "ini": "BL",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Bitter taste receptor activation by cholesterol and an intracellular tastant",
+  "journal": "Nature",
+  "volume": "628",
+  "issue": "8008",
+  "pages": "664-671",
+  "id": "doi:10.1038/s41586-024-07253-y",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "mirzapour2023": {
+  "authors": [
+   {
+    "family": "Mirzapour-Kouhdasht",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "McClements",
+    "ini": "DJ",
+    "org": false
+   },
+   {
+    "family": "Taghizadeh",
+    "ini": "MS",
+    "org": false
+   },
+   {
+    "family": "Niazi",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Garcia-Vaquero",
+    "ini": "M",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "Strategies for oral delivery of bioactive peptides with focus on debittering and masking",
+  "journal": "npj Science of Food",
+  "volume": "7",
+  "issue": "1",
+  "pages": "22",
+  "id": "doi:10.1038/s41538-023-00198-y",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "xia2022": {
+  "authors": [
+   {
+    "family": "Xia",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Wu",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Liu",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "H",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "Comparative study of various methods used for bitterness reduction from pea (Pisum sativum L.) protein hydrolysates",
+  "journal": "LWT",
+  "volume": "159",
+  "issue": "",
+  "pages": "113228",
+  "id": "doi:10.1016/j.lwt.2022.113228",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "gunning2025": {
+  "authors": [
+   {
+    "family": "Gunning",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Tagkopoulos",
+    "ini": "I",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "A systematic review of data and models for predicting food flavor and texture",
+  "journal": "Current Research in Food Science",
+  "volume": "11",
+  "issue": "",
+  "pages": "101127",
+  "id": "doi:10.1016/j.crfs.2025.101127",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "kokumirev2020": {
+  "authors": [
+   {
+    "family": "Li",
+    "ini": "Q",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Lametsch",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "Current progress in kokumi-active peptides, evaluation and preparation methods: a review",
+  "journal": "Critical Reviews in Food Science and Nutrition",
+  "volume": "62",
+  "issue": "5",
+  "pages": "1230-1241",
+  "id": "doi:10.1080/10408398.2020.1837726",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "umamigen": {
+  "authors": [
+   {
+    "family": "Pallante",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Korfiati",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Androutsos",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Stojceski",
+    "ini": "F",
+    "org": false
+   },
+   {
+    "family": "Bompotas",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Giannikos",
+    "ini": "I",
+    "org": false
+   },
+   {
+    "family": "Raftopoulos",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Malavolta",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Grasso",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Mavroudi",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Kalogeras",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Martos",
+    "ini": "V",
+    "org": false
+   },
+   {
+    "family": "Amoroso",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Piga",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Theofilatos",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Deriu",
+    "ini": "MA",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "Toward a general and interpretable umami taste predictor using a multi-objective machine learning approach",
+  "journal": "Scientific Reports",
+  "volume": "12",
+  "issue": "1",
+  "pages": "21735",
+  "id": "doi:10.1038/s41598-022-25935-3",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "juen2025": {
+  "authors": [
+   {
+    "family": "Juen",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Lu",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Yu",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Chang",
+    "ini": "AN",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "B",
+    "org": false
+   },
+   {
+    "family": "Fitzpatrick",
+    "ini": "AWP",
+    "org": false
+   },
+   {
+    "family": "Zuker",
+    "ini": "CS",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "The structure of human sweetness",
+  "journal": "Cell",
+  "volume": "188",
+  "issue": "15",
+  "pages": "4141-4153.e18",
+  "id": "doi:10.1016/j.cell.2025.04.021",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "qi2022": {
+  "authors": [
+   {
+    "family": "Qi",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Gao",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Pan",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Sun",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Cai",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Xiong",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Dang",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "Research progress in the screening and evaluation of umami peptides",
+  "journal": "Comprehensive Reviews in Food Science and Food Safety",
+  "volume": "21",
+  "issue": "2",
+  "pages": "1462-1490",
+  "id": "doi:10.1111/1541-4337.12916",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "liu2024bitter": {
+  "authors": [
+   {
+    "family": "Liu",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Shi",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Yu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Lin",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Deng",
+    "ini": "K",
+    "org": false
+   }
+  ],
+  "year": 2024,
+  "title": "Research on Bitter Peptides in the Field of Bioinformatics: A Comprehensive Review",
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "25",
+  "issue": "18",
+  "pages": "9844",
+  "id": "doi:10.3390/ijms25189844",
+  "check": "Crossref record",
+  "print_year": 2024
+ },
+ "shen2025": {
+  "authors": [
+   {
+    "family": "Shen",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Zhang",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Niu",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zhao",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "In silico analysis of soybean-derived umami peptides: Discovery and interaction mechanisms with T1R1/T1R3 receptor",
+  "journal": "Food Chemistry: X",
+  "volume": "28",
+  "issue": "",
+  "pages": "102544",
+  "id": "doi:10.1016/j.fochx.2025.102544",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "yamasaki1978": {
+  "authors": [
+   {
+    "family": "Yamasaki",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Maekawa",
+    "ini": "K",
+    "org": false
+   }
+  ],
+  "year": 1978,
+  "title": "A Peptide with Delicious Taste",
+  "journal": "Agricultural and Biological Chemistry",
+  "volume": "42",
+  "issue": "9",
+  "pages": "1761-1765",
+  "id": "doi:10.1080/00021369.1978.10863242",
+  "check": "Crossref record",
+  "print_year": 1978
+ },
+ "tamura1989": {
+  "authors": [
+   {
+    "family": "Tamura",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Nakatsuka",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Tada",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Kawasaki",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Kikuchi",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Okai",
+    "ini": "H",
+    "org": false
+   }
+  ],
+  "year": 1989,
+  "title": "The Relationship between Taste and Primary Structure of “Delicious Peptide” (Lys-Gly-Asp-Glu-Glu-Ser-Leu-Ala) from Beef Soup",
+  "journal": "Agricultural and Biological Chemistry",
+  "volume": "53",
+  "issue": "2",
+  "pages": "319-325",
+  "id": "doi:10.1080/00021369.1989.10869317",
+  "check": "Crossref record",
+  "print_year": 1989
+ },
+ "song2012": {
+  "authors": [
+   {
+    "family": "Song",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Tan",
+    "ini": "H",
+    "org": false
+   },
+   {
+    "family": "Perry",
+    "ini": "AJ",
+    "org": false
+   },
+   {
+    "family": "Akutsu",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Webb",
+    "ini": "GI",
+    "org": false
+   },
+   {
+    "family": "Whisstock",
+    "ini": "JC",
+    "org": false
+   },
+   {
+    "family": "Pike",
+    "ini": "RN",
+    "org": false
+   }
+  ],
+  "year": 2012,
+  "title": "PROSPER: An Integrated Feature-Based Tool for Predicting Protease Substrate Cleavage Sites",
+  "journal": "PLoS ONE",
+  "volume": "7",
+  "issue": "11",
+  "pages": "e50300",
+  "id": "doi:10.1371/journal.pone.0050300",
+  "check": "Crossref record",
+  "print_year": 2012
+ },
+ "yang2021": {
+  "authors": [
+   {
+    "family": "Yang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Gao",
+    "ini": "Z",
+    "org": false
+   },
+   {
+    "family": "Ren",
+    "ini": "X",
+    "org": false
+   },
+   {
+    "family": "Sheng",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Xu",
+    "ini": "P",
+    "org": false
+   },
+   {
+    "family": "Chang",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Fu",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "DeepDigest: prediction of protein proteolytic digestion with deep learning",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "doi:10.1101/2020.03.13.990200",
+  "check": "Crossref record",
+  "print_year": 2020
+ },
+ "brier1950": {
+  "authors": [
+   {
+    "family": "Brier",
+    "ini": "GW",
+    "org": false
+   }
+  ],
+  "year": 1950,
+  "title": "VERIFICATION OF FORECASTS EXPRESSED IN TERMS OF PROBABILITY",
+  "journal": "Monthly Weather Review",
+  "volume": "78",
+  "issue": "1",
+  "pages": "1-3",
+  "id": "doi:10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+  "check": "Crossref record",
+  "print_year": 1950
+ },
+ "eberhardt2021": {
+  "authors": [
+   {
+    "family": "Eberhardt",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Santos-Martins",
+    "ini": "D",
+    "org": false
+   },
+   {
+    "family": "Tillack",
+    "ini": "AF",
+    "org": false
+   },
+   {
+    "family": "Forli",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+  "journal": "Journal of Chemical Information and Modeling",
+  "volume": "61",
+  "issue": "8",
+  "pages": "3891-3898",
+  "id": "doi:10.1021/acs.jcim.1c00203",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "mcnutt2025": {
+  "authors": [
+   {
+    "family": "McNutt",
+    "ini": "AT",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Meli",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Aggarwal",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Koes",
+    "ini": "DR",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "GNINA 1.3: the next increment in molecular docking with deep learning",
+  "journal": "Journal of Cheminformatics",
+  "volume": "17",
+  "issue": "1",
+  "pages": "28",
+  "id": "doi:10.1186/s13321-025-00973-x",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "pepbenchmark": {
+  "authors": [
+   {
+    "family": "Zhang",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Zhou",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Xiao",
+    "ini": "T",
+    "org": false
+   },
+   {
+    "family": "Zhu",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Min",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Wang",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2026,
+  "title": "PepBenchmark: A Standardized Benchmark for Peptide Machine Learning",
+  "journal": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "arXiv:2604.10531",
+  "check": "arXiv record"
+ },
+ "saltymeta": {
+  "authors": [
+   {
+    "family": "Chen",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "Li",
+    "ini": "W",
+    "org": false
+   },
+   {
+    "family": "He",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Yang",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2026,
+  "title": "SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction",
+  "journal": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "arXiv:2609.16809",
+  "check": "arXiv record"
+ },
+ "guo2017": {
+  "authors": [
+   {
+    "family": "Guo",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Pleiss",
+    "ini": "G",
+    "org": false
+   },
+   {
+    "family": "Sun",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Weinberger",
+    "ini": "KQ",
+    "org": false
+   }
+  ],
+  "year": 2017,
+  "title": "On Calibration of Modern Neural Networks",
+  "journal": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "arXiv:1706.04599",
+  "check": "arXiv record"
+ },
+ "ahmad2020": {
+  "authors": [
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Dalziel",
+    "ini": "JE",
+    "org": false
+   }
+  ],
+  "year": 2020,
+  "title": "G Protein-Coupled Receptors in Taste Physiology and Pharmacology",
+  "journal": "Frontiers in Pharmacology",
+  "volume": "11",
+  "issue": "",
+  "pages": "587664",
+  "id": "doi:10.3389/fphar.2020.587664",
+  "check": "Crossref record",
+  "print_year": 2020
+ },
+ "ahmad2025": {
+  "authors": [
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Deb-Choudhury",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Subbaraj",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Kim",
+    "ini": "J",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Activation of the Calcium-Sensing Receptor by Glutathione Maillard Products: Implications for Kokumi Sensation",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "id": "doi:10.2139/ssrn.5168726",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "ahmad2023": {
+  "authors": [
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Dalziel",
+    "ini": "JE",
+    "org": false
+   },
+   {
+    "family": "Nguyen",
+    "ini": "HTH",
+    "org": false
+   },
+   {
+    "family": "Rounce",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Day",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Maes",
+    "ini": "E",
+    "org": false
+   }
+  ],
+  "year": 2023,
+  "title": "Investigation of free amino acids in lactic acid bacteria fermented milk and their ability to activate the calcium sensing receptor",
+  "journal": "International Dairy Journal",
+  "volume": "141",
+  "issue": "",
+  "pages": "105568",
+  "id": "doi:10.1016/j.idairyj.2022.105568",
+  "check": "Crossref record",
+  "print_year": 2023
+ },
+ "ito2013": {
+  "authors": [
+   {
+    "family": "Ito",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Koyama",
+    "ini": "Y",
+    "org": false
+   },
+   {
+    "family": "Hanya",
+    "ini": "Y",
+    "org": false
+   }
+  ],
+  "year": 2013,
+  "title": "Identification of the Glutaminase Genes of Aspergillus sojae Involved in Glutamate Production during Soy Sauce Fermentation",
+  "journal": "Bioscience, Biotechnology, and Biochemistry",
+  "volume": "77",
+  "issue": "9",
+  "pages": "1832-1840",
+  "id": "doi:10.1271/bbb.130151",
+  "check": "Crossref record",
+  "print_year": 2013
+ },
+ "kim2021": {
+  "authors": [
+   {
+    "family": "Kim",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Knowles",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Day",
+    "ini": "L",
+    "org": false
+   }
+  ],
+  "year": 2021,
+  "title": "Objective Measurements Associated with the Preferred Eating Qualities of Fermented Salamis",
+  "journal": "Foods",
+  "volume": "10",
+  "issue": "9",
+  "pages": "2003",
+  "id": "doi:10.3390/foods10092003",
+  "check": "Crossref record",
+  "print_year": 2021
+ },
+ "kim2026": {
+  "authors": [
+   {
+    "family": "Kim",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Deb-Choudhury",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Subbaraj",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Protecting kokumi activity of meat hydrolysates: effects of Maillard reaction on calcium-sensing receptor activation during heating",
+  "journal": "International Journal of Food Science and Technology",
+  "volume": "61",
+  "issue": "1",
+  "pages": "vvag112",
+  "id": "doi:10.1093/ijfood/vvag112",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "kim2022": {
+  "authors": [
+   {
+    "family": "Kim",
+    "ini": "J",
+    "org": false
+   },
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Deb-Choudhury",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Subbaraj",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Dalziel",
+    "ini": "JE",
+    "org": false
+   },
+   {
+    "family": "Knowles",
+    "ini": "SO",
+    "org": false
+   }
+  ],
+  "year": 2022,
+  "title": "Generation and identification of kokumi compounds and their validation by taste-receptor assay: An example with dry-cured lamb meat",
+  "journal": "Food Chemistry: X",
+  "volume": "13",
+  "issue": "",
+  "pages": "100218",
+  "id": "doi:10.1016/j.fochx.2022.100218",
+  "check": "Crossref record",
+  "print_year": 2022
+ },
+ "maes2025": {
+  "authors": [
+   {
+    "family": "Maes",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Ahmad",
+    "ini": "R",
+    "org": false
+   },
+   {
+    "family": "Hefer",
+    "ini": "C",
+    "org": false
+   },
+   {
+    "family": "Haines",
+    "ini": "S",
+    "org": false
+   },
+   {
+    "family": "Thomas",
+    "ini": "A",
+    "org": false
+   },
+   {
+    "family": "Lee",
+    "ini": "E",
+    "org": false
+   },
+   {
+    "family": "Nguyen",
+    "ini": "HTH",
+    "org": false
+   },
+   {
+    "family": "Day",
+    "ini": "L",
+    "org": false
+   },
+   {
+    "family": "Dalziel",
+    "ini": "JE",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Peptide profiling to predict bitterness in fermented milk from different bacterial cultures and relationship with human bitter taste receptor activation",
+  "journal": "Journal of Food Composition and Analysis",
+  "volume": "141",
+  "issue": "",
+  "pages": "107386",
+  "id": "doi:10.1016/j.jfca.2025.107386",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "sakai2025a": {
+  "authors": [
+   {
+    "family": "Sakai",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Broches",
+    "ini": "N",
+    "org": false
+   },
+   {
+    "family": "Okuda",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Okada",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Yamaguchi",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Umami and saltiness enhancements of textured pea proteins by combining protease- and glutaminase-catalyzed reactions",
+  "journal": "Current Research in Food Science",
+  "volume": "10",
+  "issue": "",
+  "pages": "101022",
+  "id": "doi:10.1016/j.crfs.2025.101022",
+  "check": "Crossref record",
+  "print_year": 2025
+ },
+ "sakai2025b": {
+  "authors": [
+   {
+    "family": "Sakai",
+    "ini": "K",
+    "org": false
+   },
+   {
+    "family": "Okada",
+    "ini": "M",
+    "org": false
+   },
+   {
+    "family": "Yamaguchi",
+    "ini": "S",
+    "org": false
+   }
+  ],
+  "year": 2025,
+  "title": "Glutamic acid production methods by protease and protein-glutaminase for plant-based meat analog patties",
+  "journal": "Food Science and Technology Research",
+  "volume": "31",
+  "issue": "3",
+  "pages": "261-269",
+  "id": "doi:10.3136/fstr.fstr-d-24-00222",
+  "check": "Crossref record",
+  "print_year": 2025
+ }
+}

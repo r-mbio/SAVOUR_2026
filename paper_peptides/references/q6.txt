@@ -1,0 +1,4 @@
+brier1950 | Verification of forecasts expressed in terms of probability | Brier | 1950
+vovk2005 | Algorithmic learning in a random world | Vovk | 2005
+eberhardt2021 | AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings | Eberhardt | 2021
+mcnutt2025 | GNINA 1.3: the next increment in molecular docking with deep learning | McNutt | 2025

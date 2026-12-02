@@ -1,0 +1,1493 @@
+ID	Taste	Label	Name	Smiles	Type	Sequence	Source	Reference
+SW001	Sweet	3	30950-27-7	C=C(C)C1CC=C(/C=N/O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW002	Sweet	3	Abrusoside A	CC1=CC[C@@H]([C@@H](C)[C@H]2CC[C@@]3(C)[C@@H]4CC[C@H]5[C@](C)(C(=O)O)[C@@H](O[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)CC[C@@]56C[C@@]46CC[C@]23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW003	Sweet	3	ABRUSOSIDE D	CC1=CC[C@@H]([C@@H](C)[C@H]2CC[C@@]3(C)[C@@H]4CC[C@H]5[C@](C)(C(=O)O)[C@@H](O[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O[C@@H]6O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]6O)CC[C@@]56C[C@@]46CC[C@]23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW004	Sweet	3	Abrusoside E	CC1=CC[C@@H]([C@@H](C)[C@H]2CC[C@@]3(C)[C@@H]4CC[C@H]5[C@@](C)(C(=O)O)[C@@H](O[C@@H]6O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]6O[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)CC[C@@]56C[C@@]46CC[C@]23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW005	Sweet	3	Apioglycyrrhizin	CC1(C)[C@@H](O[C@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O[C@@H]2OC[C@](O)(CO)[C@H]2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW006	Sweet	3	Araboglycyrrhizin	CC1(C(=O)O)CCC2(C)CCC3(C)C(=CC(=O)C4C5(C)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OCC(O)C(O)C6O)C(C)(C)C5CCC43C)C2C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW007	Sweet	3	Baiyunoside	CC1=C(CCc2ccoc2)[C@@]2(C)CC[C@H](O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O[C@@H]3OC[C@@H](O)[C@H](O)[C@H]3O)C(C)(C)[C@@H]2CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW008	Sweet	3	Carnosifloside VI	C/C(=C\CC[C@@H](C)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C)CO[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW009	Sweet	3	Cyclocarioside A	CC(=O)OC[C@@H]1O[C@@H](OC2CC[C@]3(C)C4C[C@H](O[C@@H]5O[C@@H](C)[C@H](O)[C@H](O)[C@H]5O)C5C([C@]6(C)CCC(C(C)(C)O)O6)CC[C@]5(C)C4C(C)CC3C2(C)C)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW010	Sweet	3	Ethyl tiglate	C/C=C(\C)C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW011	Sweet	3	Fucoidan	C[C@@H]1O[C@H](C)[C@@H](O)[C@H](O)[C@@H]1OS(=O)(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW012	Sweet	3	Gamma-undecalactone	CCCCCCCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW013	Sweet	3	Mogroside V	C[C@H](CC[C@@H](O[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW014	Sweet	3		CCNC(=O)c1c(C[N+](=O)[O-])sc(-c2ccnc(N)c2)c1C(=O)Nc1ccc(Cl)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW015	Sweet	3	Osladin	C[C@H](C1CC[C@@H](C)[C@@H](O[C@@H]2O[C@@H](C)[C@H](O)[C@@H](O)[C@H]2O)O1)C1CC[C@H]2[C@@H]3CC(=O)[C@H]4C[C@@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O[C@@H]5O[C@@H](C)[C@H](O)[C@@H](O)[C@H]5O)CC[C@]4(C)[C@H]3CC[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW016	Sweet	3	Paradol	CCCCCCCC(=O)CCc1ccc(O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW017	Sweet	3	Periandrin I	CC1(C(=O)O)C=C2C3CCC4C5(C=O)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(C(=O)O)C(O)C(O)C6O)C(C)(C)C5CCC4(C)C3(C)CCC2(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW018	Sweet	3	Periandrin III	CC1(C(=O)O)C=C2C3CCC4C5(CO)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(C(=O)O)C(O)C(O)C6O)C(C)(C)C5CCC4(C)C3(C)CCC2(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW019	Sweet	3	Periandrin V	CC1(C(=O)O)C=C2C3CCC4C5(C=O)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OCC(O)C(O)C6O)C(C)(C)C5CCC4(C)C3(C)CCC2(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW020	Sweet	3	Polypodoside A	C[C@@H]([C@H]1CC[C@@H]2C3=CC(=O)[C@@H]4C[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O[C@@H]5O[C@@H](C)[C@H](O)[C@@H](O)[C@H]5O)CC[C@]4(C)[C@@H]3CC[C@@]21C)[C@H]1CC[C@H](C)[C@@H](O[C@@H]2O[C@@H](C)[C@H](O)[C@@H](O)[C@H]2O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW021	Sweet	3	Polypodoside B	CC1CCC(C(C)C2CCC3C4=CC(=O)C5CC(OC6OC(CO)C(O)C(O)C6O)CCC5(C)C4CCC32C)OC1OC1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW022	Sweet	3	Polypodoside C	COC1C(O)C(C)OC(OC2OC(C(C)C3CCC4C5=CC(=O)C6CC(OC7OC(CO)C(O)C(O)C7O)CCC6(C)C5CCC43C)CCC2C)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW023	Sweet	3	Pterocaryoside A	C=C(C)[C@@H]1CC[C@]2(C)[C@H](C[C@@H](O[C@@H]3O[C@H](C)[C@@H](O)[C@H](O)[C@H]3O)[C@@H]3[C@@H]([C@@](C)(O)C/C=C/C(C)(C)O)CC[C@]32C)[C@@]1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW024	Sweet	3	Pterocaryoside B	C=C(C)[C@@H]1CC[C@]2(C)[C@H](C[C@@H](O[C@@H]3OC[C@H](O)[C@H](O)[C@H]3O)[C@@H]3[C@@H]([C@@](C)(O)C/C=C/C(C)(C)O)CC[C@]32C)[C@@]1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW025	Sweet	3	rebaudioside	C=C1C[C@@]23CCC4C(C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)C2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW026	Sweet	3	Rubusoside	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW027	Sweet	3	Scandenoside R6	C/C(=C/CC[C@@H](C)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C)CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW028	Sweet	3	Selligueain A	Oc1ccc([C@H]2Oc3c4c(cc(O)c3[C@H](c3c(O)cc(O)c5c3O[C@H](c3ccc(O)cc3)[C@@H](O)C5)[C@H]2O)O[C@@]2(c3ccc(O)cc3)Oc3cc(O)cc(O)c3[C@@H]4C2O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW029	Sweet	3	Stevioside	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW030	Sweet	3	Volemitol	OC[C@@H](O)[C@@H](O)C(O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW031	Sweet	3	Ziziphin	CC(=O)O[C@@H]1[C@@H](O)[C@H](C)O[C@@H](O[C@@]2(C)C[C@H](C=C(C)C)O[C@]34C[C@]5(CO3)[C@H](CC[C@@H]3[C@@]6(C)CC[C@H](O[C@@H]7OC[C@H](O[C@@H]8O[C@@H](C)[C@H](O)[C@@H](O)[C@H]8O)[C@H](O)[C@H]7O)C(C)(C)[C@@H]6CC[C@]35C)[C@H]42)[C@@H]1OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW032	Sweet	3	(+)-alpha-Terpineol	CC1=CC[C@H](C(C)(C)O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW033	Sweet	3	(+)-cis-alpha-Irone	CC(=O)/C=C/[C@H]1C(C)=CC[C@@H](C)C1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW034	Sweet	3	(1E)-1-phenyloct-1-en-3-yl acetate	CCCCCC(/C=C/c1ccccc1)OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW035	Sweet	3	(2E,4E)-Octa-2,4-dienal	CCC/C=C/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW036	Sweet	3	(3E)-2-hydroxy-4,8-dimethylnona-3,7-dienal	CC(C)=CCC/C(C)=C/C(O)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW037	Sweet	3	(E)-2-(2-Octenyl)cyclopentanone	CCCCC/C=C/CC1CCCC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW038	Sweet	3	(E)-3-Hexen-1-ol, pentanoate	CC/C=C/CCOC(=O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW039	Sweet	3	(E)-Hept-2-enal	CCCC/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW040	Sweet	3	(Z)-3-hexenyl hexanoate	CC/C=C\CCOC(=O)CCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW041	Sweet	3	(Z)-Hex-2-enyl acetate	CCC/C=C\COC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW042	Sweet	3	(Z)-Hex-3-en-1-ol	CC/C=C\CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW043	Sweet	3	104-09-6	Cc1ccc(CC=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW044	Sweet	3	104-50-7	CCCCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW045	Sweet	3	13679-70-4	Cc1ccc(C=O)s1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW046	Sweet	3	1-HEPTEN-3-OL	C=CC(O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW047	Sweet	3	1-Hexanol	CCCCCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW048	Sweet	3	1-octanol	CCCCCCCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW049	Sweet	3	1-Octen-3-yl acetate	C=CC(CCCCC)OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW050	Sweet	3	1-Pentanol	CCCCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW051	Sweet	3	1-Phenyl-2-pentanol	CCCC(O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW052	Sweet	3	1-Phenylethyl propionate	CCC(=O)OC(C)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW053	Sweet	3	2-(4-methylphenyl)propan-2-ol	Cc1ccc(C(C)(C)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW054	Sweet	3	2-(5-methylfuran-2-yl)butanal	CCC(C=O)c1ccc(C)o1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW055	Sweet	3	2,3-butanedione	CC(=O)C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW056	Sweet	3	2,3-HEXANEDIONE	CCCC(=O)C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW057	Sweet	3	2,3-PENTANEDIONE	CCC(=O)C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW058	Sweet	3	2,4-Decadien-1-ol	CCCCC/C=C/C=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW059	Sweet	3	2,4-Dimethyl-2-pentenoic acid	C/C(=C\C(C)C)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW060	Sweet	3	2,4-HEXADIEN-1-OL	C/C=C/C=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW061	Sweet	3	2,4-HEXADIENAL	C/C=C/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW062	Sweet	3	2,6-DIMETHOXYPHENOL	COc1cccc(OC)c1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW063	Sweet	3	2,8-Epithio-p-menthane	CC1CCC2CC1SC2(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW064	Sweet	3	21835-01-8	CCC1=C(O)C(=O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW065	Sweet	3	2705-87-5	C=CCOC(=O)CCC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW066	Sweet	3	28664-35-9	CC1=C(O)C(=O)OC1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW067	Sweet	3	2-Benzylideneheptanal	CCCCC/C(C=O)=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW068	Sweet	3	2-Butanone	CCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW069	Sweet	3	2-ETHOXYNAPHTHALENE	CCOc1ccc2ccccc2c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW070	Sweet	3	2-Ethyl-4-hydroxy-5-methyl-3(2H)-furanone	CCC1OC(C)=C(O)C1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW071	Sweet	3	2-Ethylbutanal	CCC(C=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW072	Sweet	3	2-ETHYLBUTYRIC ACID	CCC(CC)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW073	Sweet	3	2-HEPTANONE	CCCCCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW074	Sweet	3	2-Hexanoylfuran	CCCCCC(=O)c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW075	Sweet	3	2-Isopropyl-4-methylthiazole	Cc1csc(C(C)C)n1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW076	Sweet	3	2-Isopropyl-5-methyl-2-hexenal	CC(C)C/C=C(/C=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW077	Sweet	3	2-METHYL-2-PENTENAL	CC/C=C(\C)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW078	Sweet	3	2-Methyl-4-phenyl-2-butanol	CC(C)(O)CCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW079	Sweet	3	2-Methylbutanoic acid	CCC(C)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW080	Sweet	3	2-METHYLBUTYL 2-METHYLBUTYRATE	CCC(C)COC(=O)C(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW081	Sweet	3	2-METHYLBUTYL ACETATE	CCC(C)COC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW082	Sweet	3	2-Methylbutyl isovalerate	CCC(C)COC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW083	Sweet	3	2-Methylbutyraldehyde	CCC(C)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW084	Sweet	3	2-Methylpentanal	CCCC(C)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW085	Sweet	3	2-NONANOL	CCCCCCCC(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW086	Sweet	3	2-NONANONE	CCCCCCCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW087	Sweet	3	2-Octen-1-ol, acetate	CCCCC/C=C/COC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW088	Sweet	3	2-Octen-4-one	C/C=C/C(=O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW089	Sweet	3	2-oxobutanoic acid	CCC(=O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW090	Sweet	3	2-PENTADECANONE	CCCCCCCCCCCCCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW091	Sweet	3	2-Pentanone	CCCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW092	Sweet	3	2-Pentyl butyrate	CCCC(=O)OC(C)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW093	Sweet	3	2-Phenoxyethyl isobutyrate	CC(C)C(=O)OCCOc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW094	Sweet	3	2-Phenylethyl hexanoate	CCCCCC(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW095	Sweet	3	2-Phenylethyl octanoate	CCCCCCCC(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW096	Sweet	3	2-Phenylpropionaldehyde dimethyl acetal	COC(OC)C(C)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW097	Sweet	3	2-Undecanone	CCCCCCCCCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW098	Sweet	3	3-(Methylthio)hexyl acetate	CCCC(CCOC(C)=O)SC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW099	Sweet	3	3,4-Dimethoxybenzaldehyde	COc1ccc(C=O)cc1OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW100	Sweet	3	3,4-Dimethyl-1,2-cyclopentanedione	CC1CC(=O)C(=O)C1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW101	Sweet	3	3,4-HEXANEDIONE	CCC(=O)C(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW102	Sweet	3	3,5-Dimethyl-1,2-cyclopentanedione	CC1CC(C)C(=O)C1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW103	Sweet	3	3025-30-7	CCCCC/C=C\C=C\C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW104	Sweet	3	3549-23-3	COC(=O)Cc1ccc(C(C)(C)C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW105	Sweet	3	3658-77-3	CC1=C(O)C(=O)C(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW106	Sweet	3	3-Benzyl-4-heptanone	CCCC(=O)C(CC)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW107	Sweet	3	3-Ethoxy-4-hydroxybenzaldehyde	CCOc1cc(C=O)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW108	Sweet	3	3-Heptyldihydro-5-methyl-2(3H)-furanone	CCCCCCCC1CC(C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW109	Sweet	3	3-HEXANONE	CCCC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW110	Sweet	3	3-Hexenoic acid, methyl ester	CC/C=C/CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW111	Sweet	3	3-mercapto-1-hexanol	CCCC(S)CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW112	Sweet	3	3-Mercaptohexyl acetate	CCCC(S)CCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW113	Sweet	3	3-Methyl-1-butanol	CC(C)CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW114	Sweet	3	3-METHYL-2-BUTEN-1-OL	CC(C)=CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW115	Sweet	3	3-Methyl-2-butenal	CC(C)=CC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW116	Sweet	3	3-Methylbutyl 2-methylbutanoate	CCC(C)C(=O)OCCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW117	Sweet	3	3-METHYLCYCLOHEXANONE	CC1CCCC(=O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW118	Sweet	3	3-Methylcyclopentane-1,2-dione	CC1CCC(=O)C1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW119	Sweet	3	3-Methylvaleric acid	CCC(C)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW120	Sweet	3	3-Octanone	CCCCCC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW121	Sweet	3	3-Phenylpropan-1-ol	OCCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW122	Sweet	3	3-Phenylpropanal	O=CCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW123	Sweet	3	3-PROPYLIDENEPHTHALIDE	CC/C=C1\OC(=O)c2ccccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW124	Sweet	3	4-(4-Hydroxyphenyl)-2-butanone	CC(=O)CCc1ccc(O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW125	Sweet	3	4-(4-Methoxyphenyl)-2-butanone	COc1ccc(CCC(C)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW126	Sweet	3	4-Ethyl-2-methoxyphenol	CCc1ccc(O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW127	Sweet	3	4-Formyl-2-methoxyphenyl acetate	COc1cc(C=O)ccc1OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW128	Sweet	3	4-Heptanone	CCCC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW129	Sweet	3	4-hydroxybenzaldehyde	O=Cc1ccc(O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW130	Sweet	3	4-Methoxybenzyl acetate	COc1ccc(COC(C)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW131	Sweet	3	4-Methoxybenzyl formate	COc1ccc(COC=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW132	Sweet	3	4-Methoxycinnamaldehyde	COc1ccc(/C=C/C=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW133	Sweet	3	4-Methoxyphenylacetone	COc1ccc(CC(C)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW134	Sweet	3	4-Methyl-2-pentanone	CC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW135	Sweet	3	4-Methyl-2-pentene-1-al	CC(C)/C=C\C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW136	Sweet	3	4-Methyl-2-pentyl-1,3-dioxolane	CCCCCC1OCC(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW137	Sweet	3	4-Methyl-2-phenyl-2-pentenal, (E)+(Z)	CC(C)/C=C(/C=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW138	Sweet	3	4'-Methylacetophenone	CC(=O)c1ccc(C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW139	Sweet	3	4-Methylphenyl dodecanoate	CCCCCCCCCCCC(=O)Oc1ccc(C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW140	Sweet	3	4-Propylanisole	CCCc1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW141	Sweet	3	4-Vinylphenol	C=Cc1ccc(O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW142	Sweet	3	53398-85-9	CC/C=C\CCOC(=O)C(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW143	Sweet	3	5-METHYLFURFURAL	Cc1ccc(C=O)o1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW144	Sweet	3	5-Methylhexane-2,3-dione	CC(=O)C(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW145	Sweet	3	68527-76-4	CCOc1cc(C2OCC(C)O2)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW146	Sweet	3	698-10-2	CCC1OC(=O)C(O)=C1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW147	Sweet	3	6-Deoxyhexose	CC(O)C(O)C(O)C(O)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW148	Sweet	3	6-methyl-2-(oxiran-2-yl)hept-5-en-2-ol	CC(C)=CCCC(C)(O)C1CO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW149	Sweet	3	6-Methylhepta-3,5-dien-2-one	CC(=O)/C=C/C=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW150	Sweet	3	6-Pentyl-2H-pyran-2-one	CCCCCc1cccc(=O)o1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW151	Sweet	3	77-83-8	CCOC(=O)C1OC1(C)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW152	Sweet	3	80417-97-6	CC1=C2CCC(C)C=C2OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW153	Sweet	3	AC1O5FOL	CC(C)=CC/C=C(\C)CCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW154	Sweet	3	AC1OCVZS	CC(C)C(=O)OC[C@@H](C)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW155	Sweet	3	acetoin	CC(=O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW156	Sweet	3	acetone	CC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW157	Sweet	3	Acetyl isobutyryl	CC(=O)C(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW158	Sweet	3	Allyl alpha-ionone	C=CCCC(=O)/C=C/C1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW159	Sweet	3	Allyl butyrate	C=CCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW160	Sweet	3	Allyl heptanoate	C=CCOC(=O)CCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW161	Sweet	3	Allyl hexanoate	C=CCOC(=O)CCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW162	Sweet	3	ALLYL ISOVALERATE	C=CCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW163	Sweet	3	ALLYL NONANOATE	C=CCOC(=O)CCCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW164	Sweet	3	Allyl octanoate	C=CCOC(=O)CCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW165	Sweet	3	alpha-Angelica lactone	CC1=CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW166	Sweet	3	alpha-Damascone	C/C=C/C(=O)C1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW167	Sweet	3	alpha-Ethylfurylacrolein	CC/C(C=O)=C\c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW168	Sweet	3	ALPHA-IONONE	CC(=O)/C=C/C1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW169	Sweet	3	alpha-Methyl cinnamaldehyde	C/C(C=O)=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW170	Sweet	3	Benzalacetone	CC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW171	Sweet	3	Benzaldehyde dimethyl acetal	COC(OC)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW172	Sweet	3	benzyl alcohol	OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW173	Sweet	3	BENZYL BENZOATE	O=C(OCc1ccccc1)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW174	Sweet	3	Benzyl butyrate	CCCC(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW175	Sweet	3	BENZYL CINNAMATE	O=C(/C=C/c1ccccc1)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW176	Sweet	3	Benzyl formate	O=COCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW177	Sweet	3	BENZYL HEXANOATE	CCCCCC(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW178	Sweet	3	Benzyl isobutyrate	CC(C)C(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW179	Sweet	3	Benzyl isovalerate	CC(C)CC(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW180	Sweet	3	BENZYL PROPIONATE	CCC(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW181	Sweet	3	Benzyl tiglate	C/C=C(\C)C(=O)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW182	Sweet	3	beta-alanine	NCCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW183	Sweet	3	beta-Ionol	CC1=C(/C=C/C(C)O)C(C)(C)CCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW184	Sweet	3	BETA-IONONE	CC(=O)/C=C/C1=C(C)CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW185	Sweet	3	Bisabolene	CC(C)=CCC/C(C)=C1\CC=C(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW186	Sweet	3	Butyl acetate	CCCCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW187	Sweet	3	BUTYL ANTHRANILATE	CCCCOC(=O)c1ccccc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW188	Sweet	3	Butyl butyrate	CCCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW189	Sweet	3	Butyl ethyl malonate	CCCCOC(=O)CC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW190	Sweet	3	Butyl hexanoate	CCCCCC(=O)OCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW191	Sweet	3	Butyl isobutyrate	CCCCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW192	Sweet	3	BUTYL ISOVALERATE	CCCCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW193	Sweet	3	Butyl pentanoate	CCCCOC(=O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW194	Sweet	3	Butyl phenylacetate	CCCCOC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW195	Sweet	3	butyric acid	CCCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW196	Sweet	3	Buxinol	CCCCC/C(=C\c1ccccc1)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW197	Sweet	3	Cinnamyl acetate	CC(=O)OC/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW198	Sweet	3	Cinnamyl butyrate	CCCC(=O)OC/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW199	Sweet	3	Cinnamyl isobutyrate	CC(C)C(=O)OC/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW200	Sweet	3	Cinnamyl isovalerate	CC(C)CC(=O)OC/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW201	Sweet	3	Cinnamyl propionate	CCC(=O)OC/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW202	Sweet	3	cis-3-Hexenyl acetate	CC/C=C\CCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW203	Sweet	3	cis-3-Hexenyl anthranilate	CC/C=C\CCOC(=O)c1ccccc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW204	Sweet	3	cis-3-Hexenyl benzoate	CC/C=C\CCOC(=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW205	Sweet	3	cis-3-Hexenyl butyrate	CC/C=C\CCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW206	Sweet	3	cis-3-Hexenyl formate	CC/C=C\CCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW207	Sweet	3	cis-3-Hexenyl isobutyrate	CC/C=C\CCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW208	Sweet	3	cis-3-Hexenyl isovalerate	CC/C=C\CCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW209	Sweet	3	cis-3-Hexenyl lactate	CC/C=C\CCOC(=O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW210	Sweet	3	cis-5-Octen-1-ol	CC/C=C\CCCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW211	Sweet	3	cis-Carvyl acetate	C=C(C)[C@@H]1CC=C(C)[C@H](OC(C)=O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW212	Sweet	3	cis-Ethyl crotonate	C/C=C\C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW213	Sweet	3	Citronellic acid	CC(C)=CCCC(C)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW214	Sweet	3	Citronellyl acetate	CC(=O)OCCC(C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW215	Sweet	3	Citronellyl butyrate	CCCC(=O)OCCC(C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW216	Sweet	3	Citronellyl formate	CC(C)=CCCC(C)CCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW217	Sweet	3	Crotonic acid, isobutyl ester	C/C=C\C(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW218	Sweet	3	CYCLOHEXANECARBOXYLIC ACID	O=C(O)C1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW219	Sweet	3	CYCLOHEXYL ACETATE	CC(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW220	Sweet	3	Cyclohexyl butyrate	CCCC(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW221	Sweet	3	CYCLOHEXYL FORMATE	O=COC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW222	Sweet	3	CYCLOHEXYL PROPIONATE	CCC(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW223	Sweet	3	D,D-Neotame	COC(=O)[C@@H](Cc1ccccc1)NC(=O)[C@@H](CC(=O)O)NCCC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW224	Sweet	3	Damascenone	C/C=C/C(=O)C1=C(C)C=CCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW225	Sweet	3	Decanal	CCCCCCCCCC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW226	Sweet	3	Decyl butyrate	CCCCCCCCCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW227	Sweet	3	Dehydrozingerone	COc1cc(/C=C/C(C)=O)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW228	Sweet	3	DELTA-DECALACTONE	CCCCCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW229	Sweet	3	DELTA-NONALACTONE	CCCCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW230	Sweet	3	delta-Octanolactone	CCCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW231	Sweet	3	delta-Tetradecalactone	CCCCCCCCCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW232	Sweet	3	delta-Undecalactone	CCCCCCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW233	Sweet	3	DIETHYL MALONATE	CCOC(=O)CC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW234	Sweet	3	DIETHYL SUCCINATE	CCOC(=O)CCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW235	Sweet	3	Dihydro-alpha-ionone	CC(=O)CCC1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW236	Sweet	3	Dihydrocarveol	C=C(C)C1CCC(C)C(O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW237	Sweet	3	Dihydrojasmone	CCCCCC1=C(C)CCC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW238	Sweet	3	Dihydrojasmone lactone	CCCCCCC1(C)CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW239	Sweet	3	DIMETHYL SUCCINATE	COC(=O)CCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW240	Sweet	3	dimethyl sulfide	CSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW241	Sweet	3	D-Limonene	C=C(C)[C@H]1CC=C(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW242	Sweet	3	DL-Proline	O=C(O)C1CCCN1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW243	Sweet	3	Dmpec isobutyrate	CC(C)C(=O)OC(C)(C)CCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW244	Sweet	3	Estragole	C=CCc1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW245	Sweet	3	Ethyl (4-methylphenoxy)acetate	CCOC(=O)COc1ccc(C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW246	Sweet	3	ethyl (E)-2-methylpent-3-enoate	C/C=C/C(C)C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW247	Sweet	3	Ethyl (E)-hept-4-enoate	CC/C=C/CCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW248	Sweet	3	Ethyl (methylthio)acetate	CCOC(=O)CSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW249	Sweet	3	Ethyl 2-methyl-4-pentenoate	C=CCC(C)C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW250	Sweet	3	Ethyl 2-methylbutyrate	CCOC(=O)C(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW251	Sweet	3	Ethyl 3-(2-furyl)propionate	CCOC(=O)CCc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW252	Sweet	3	Ethyl 3-(methylthio)propionate	CCOC(=O)CCSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW253	Sweet	3	ETHYL 3-HEXENOATE	CC/C=C/CC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW254	Sweet	3	Ethyl 3-hydroxybutyrate	CCOC(=O)CC(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW255	Sweet	3	Ethyl 3-hydroxyhexanoate	CCCC(O)CC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW256	Sweet	3	Ethyl 3-methylpentanoate	CCOC(=O)CC(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW257	Sweet	3	Ethyl 3-oxohexanoate	CCCC(=O)CC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW258	Sweet	3	Ethyl 3-phenylglycidate	CCOC(=O)C1OC1c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW259	Sweet	3	Ethyl 4-methoxybenzoate	CCOC(=O)c1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW260	Sweet	3	ETHYL ACETATE	CCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW261	Sweet	3	ethyl acetoacetate	CCOC(=O)CC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW262	Sweet	3	ETHYL BUTYRATE	CCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW263	Sweet	3	Ethyl caproate	CCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW264	Sweet	3	ETHYL CINNAMATE	CCOC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW265	Sweet	3	ETHYL DECANOATE	CCCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW266	Sweet	3	ETHYL HEPTANOATE	CCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW267	Sweet	3	Ethyl hex-2-enoate	CCC/C=C/C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW268	Sweet	3	ETHYL ISOBUTYRATE	CCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW269	Sweet	3	ETHYL ISOVALERATE	CCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW270	Sweet	3	ETHYL LACTATE	CCOC(=O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW271	Sweet	3	ETHYL LAURATE	CCCCCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW272	Sweet	3	ETHYL LEVULINATE	CCOC(=O)CCC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW273	Sweet	3	Ethyl methyl sulfide	CCSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW274	Sweet	3	Ethyl methyl-p-tolylglycidate	CCOC(=O)C1OC1(C)c1ccc(C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW275	Sweet	3	ETHYL NONANOATE	CCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW276	Sweet	3	Ethyl pentanoate	CCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW277	Sweet	3	ETHYL PROPIONATE	CCOC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW278	Sweet	3	ETHYL PYRUVATE	CCOC(=O)C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW279	Sweet	3	Ethyl salicylate	CCOC(=O)c1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW280	Sweet	3	ETHYL SORBATE	C/C=C/C=C/C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW281	Sweet	3	Ethyl tetradecanoate	CCCCCCCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW282	Sweet	3	Ethyl trans-2-decenoate	CCCCCCC/C=C/C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW283	Sweet	3	ethyl trans-2-octenoate	CCCCC/C=C/C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW284	Sweet	3	ETHYL UNDECANOATE	CCCCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW285	Sweet	3	Ethyl undecylenate	C=CCCCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW286	Sweet	3	Ethylene brassylate	O=C1CCCCCCCCCCCC(=O)OCCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW287	Sweet	3	farnesol	CC(C)=CCC/C(C)=C/CC/C(C)=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW288	Sweet	3	formic acid	O=CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW289	Sweet	3	FURFURAL	O=Cc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW290	Sweet	3	Furfuryl octanoate	CCCCCCCC(=O)OCc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW291	Sweet	3	Furfuryl pentanoate	CCCCC(=O)OCc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW292	Sweet	3	Furfurylideneacetone	CC(=O)/C=C/c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW293	Sweet	3	gamma-Butyrolactone	O=C1CCCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW294	Sweet	3	gamma-Caprolactone	CCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW295	Sweet	3	gamma-Decalactone	CCCCCCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW296	Sweet	3	gamma-Dodecalactone	CCCCCCCCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW297	Sweet	3	gamma-Heptalactone	CCCC1CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW298	Sweet	3	GERANIC ACID	CC(C)=CCC/C(C)=C/C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW299	Sweet	3	GERANIOL	CC(C)=CCC/C(C)=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW300	Sweet	3	Geranyl butyrate	CCCC(=O)OC/C=C(\C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW301	Sweet	3	Geranyl isobutyrate	CC(C)=CCC/C(C)=C/COC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW302	Sweet	3	Geranyl mercaptan	CC(C)=CCC/C(C)=C\CS				https://doi.org/10.1016/j.crfs.2022.11.014
+SW303	Sweet	3	Geranyl phenylacetate	CC(C)=CCC/C(C)=C/COC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW304	Sweet	3	Geranylacetone	CC(=O)CC/C=C(\C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW305	Sweet	3	Guaiacyl phenylacetate	COc1ccccc1OC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW306	Sweet	3	Guaiol acetate	CC(=O)OC(C)(C)[C@@H]1CC[C@H](C)C2=C(C1)[C@@H](C)CC2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW307	Sweet	3	Hedione	CCCCCC1C(=O)CCC1CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW308	Sweet	3	Hept-3-enyl isobutyrate	CCC/C=C/CCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW309	Sweet	3	HEPTANOIC ACID	CCCCCCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW310	Sweet	3	Heptyl formate	CCCCCCCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW311	Sweet	3	HEPTYL OCTANOATE	CCCCCCCOC(=O)CCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW312	Sweet	3	Hexyl 2-furoate	CCCCCCOC(=O)c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW313	Sweet	3	Hexyl 2-methylbutanoate	CCCCCCOC(=O)C(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW314	Sweet	3	HEXYL BUTYRATE	CCCCCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW315	Sweet	3	Hexyl cinnamic aldehyde	CCCCCC/C(C=O)=C\c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW316	Sweet	3	Hexyl formate	CCCCCCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW317	Sweet	3	HEXYL HEXANOATE	CCCCCCOC(=O)CCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW318	Sweet	3	Hexyl isobutyrate	CCCCCCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW319	Sweet	3	Hexyl isovalerate	CCCCCCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW320	Sweet	3	Hexyl octanoate	CCCCCCCC(=O)OCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW321	Sweet	3	Hexyl phenylacetate	CCCCCCOC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW322	Sweet	3	HYDROGEN ORNITHINE CHLORIDE	NCCCC(N)C(=O)O.[Cl-].[H+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW323	Sweet	3	Hydroxycitronellal	CC(CC=O)CCCC(C)(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW324	Sweet	3	Ionone, methyl-	CCC(=O)/C=C/C1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW325	Sweet	3	Isoamyl butyrate	CCCC(=O)OCCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW326	Sweet	3	Isoamyl isobutyrate	CC(C)CCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW327	Sweet	3	ISOAMYL ISOVALERATE	CC(C)CCOC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW328	Sweet	3	Isobutyl 2-furanpropionate	CC(C)COC(=O)CCc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW329	Sweet	3	ISOBUTYL ANTHRANILATE	CC(C)COC(=O)c1ccccc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW330	Sweet	3	Isobutyl benzoate	CC(C)COC(=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW331	Sweet	3	Isobutyl butyrate	CCCC(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW332	Sweet	3	Isobutyl cinnamate	CC(C)COC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW333	Sweet	3	ISOBUTYL FORMATE	CC(C)COC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW334	Sweet	3	Isobutyl hexanoate	CCCCCC(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW335	Sweet	3	ISOBUTYL ISOVALERATE	CC(C)COC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW336	Sweet	3	Isobutyl phenylacetate	CC(C)COC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW337	Sweet	3	Isoeugenol	C/C=C/c1ccc(O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW338	Sweet	3	Isoeugenyl phenylacetate	C/C=C/c1ccc(OC(=O)Cc2ccccc2)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW339	Sweet	3	Isojasmone	CC/C=C/CC1=C(C)C(=O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW340	Sweet	3	Isopentyl benzoate	CC(C)CCOC(=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW341	Sweet	3	Isopentyl cinnamate	CC(C)CCOC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW342	Sweet	3	Isopentyl formate	CC(C)CCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW343	Sweet	3	Isopentyl hexanoate	CCCCCC(=O)OCCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW344	Sweet	3	Isopentyl octanoate	CCCCCCCC(=O)OCCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW345	Sweet	3	ISOPHORONE	CC1=CC(=O)CC(C)(C)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW346	Sweet	3	Isopropyl 2-methylbutyrate	CCC(C)C(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW347	Sweet	3	ISOPROPYL ACETATE	CC(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW348	Sweet	3	Isopropyl butyrate	CCCC(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW349	Sweet	3	ISOPROPYL FORMATE	CC(C)OC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW350	Sweet	3	Isopulegol acetate	C=C(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW351	Sweet	3	JASMOLACTONE	CC/C=C/CCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW352	Sweet	3	lactic acid	CC(O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW353	Sweet	3	Lactone of cis-jasmone	CC/C=C/CCC1(C)CCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW354	Sweet	3	Leaf acetal	CC/C=C/CCOC(C)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW355	Sweet	3	LEVULINIC ACID	CC(=O)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW356	Sweet	3	L-glutamine	NC(=O)CC[C@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW357	Sweet	3	Linalyl butyrate	C=CC(C)(CCC=C(C)C)OC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW358	Sweet	3	Linalyl isobutyrate	C=CC(C)(CCC=C(C)C)OC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW359	Sweet	3	Linalyl propionate	C=CC(C)(CCC=C(C)C)OC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW360	Sweet	3	MALTOL	Cc1occc(=O)c1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW361	Sweet	3	Maltol isobutyrate	Cc1occc(=O)c1OC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW362	Sweet	3	Maltol propionate	CCC(=O)Oc1c(C)occc1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW363	Sweet	3	Massoia lactone	CCCCCC1CC=CC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW364	Sweet	3	Menthyl acetate	CC(=O)OC1CC(C)CCC1C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW365	Sweet	3	Methoxystyryl isopropyl ketone	COc1ccc(/C=C\C(=O)C(C)C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW366	Sweet	3	Methyl 2-(methylamino)benzoate	CNc1ccccc1C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW367	Sweet	3	Methyl 2-furoate	COC(=O)c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW368	Sweet	3	Methyl 2-methoxybenzoate	COC(=O)c1ccccc1OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW369	Sweet	3	Methyl 2-methylbutyrate	CCC(C)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW370	Sweet	3	Methyl 2-methylpentanoate	CCCC(C)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW371	Sweet	3	Methyl 2-nonenoate	CCCCCC/C=C\C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW372	Sweet	3	Methyl 2-nonynoate	CCCCCCC#CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW373	Sweet	3	Methyl 2-octynoate	CCCCCC#CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW374	Sweet	3	Methyl 2-undecynoate	CCCCCCCCC#CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW375	Sweet	3	Methyl 3-phenylpropionate	COC(=O)CCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW376	Sweet	3	METHYL 4-METHOXYBENZOATE	COC(=O)c1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW377	Sweet	3	METHYL 4-METHYLPENTANOATE	COC(=O)CCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW378	Sweet	3	Methyl butyrate	CCCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW379	Sweet	3	Methyl cinnamate	COC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW380	Sweet	3	Methyl cyclohexanecarboxylate	COC(=O)C1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW381	Sweet	3	METHYL HEPTANOATE	CCCCCCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW382	Sweet	3	METHYL ISOBUTYRATE	COC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW383	Sweet	3	Methyl isovalerate	COC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW384	Sweet	3	Methyl jasmonate	CC/C=C\C[C@H]1C(=O)CC[C@@H]1CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW385	Sweet	3	Methyl octanoate	CCCCCCCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW386	Sweet	3	METHYL PHENYLACETATE	COC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW387	Sweet	3	methyl salicylate	COC(=O)c1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW388	Sweet	3	Methyl trans-2-octenoate	CCCCC/C=C/C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW389	Sweet	3	METHYL VALERATE	CCCCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW390	Sweet	3	methylglyoxal	CC(=O)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW391	Sweet	3	Methylthiomethyl butyrate	CCCC(=O)OCSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW392	Sweet	3	MYRCENE	C=CC(=C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW393	Sweet	3	NEROLIDOL	C=CC(C)(O)CC/C=C(\C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW394	Sweet	3	Neryl acetate	CC(=O)OC/C=C(/C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW395	Sweet	3	Neryl butyrate	CCCC(=O)OC/C=C(/C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW396	Sweet	3	Neryl isobutyrate	CC(C)=CCC/C(C)=C\COC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW397	Sweet	3	Neryl propionate	CCC(=O)OC/C=C(/C)CCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW398	Sweet	3	nonan-3-yl acetate	CCCCCCC(CC)OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW399	Sweet	3	NONANOIC ACID	CCCCCCCCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW400	Sweet	3	o-cresol	Cc1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW401	Sweet	3	Octyl 2-methylbutyrate	CCCCCCCCOC(=O)C(C)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW402	Sweet	3	Octyl butyrate	CCCCCCCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW403	Sweet	3	Octyl isobutyrate	CCCCCCCCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW404	Sweet	3	Octyl propionate	CCCCCCCCOC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW405	Sweet	3	pentofuranose	OCC1OC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW406	Sweet	3	PENTYL BUTYRATE	CCCCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW407	Sweet	3	PENTYL HEXANOATE	CCCCCOC(=O)CCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW408	Sweet	3	PERILLALDEHYDE	C=C(C)C1CC=C(C=O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW409	Sweet	3	Phenethyl acetate	CC(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW410	Sweet	3	Phenethyl butyrate	CCCC(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW411	Sweet	3	Phenethyl salicylate	O=C(OCCc1ccccc1)c1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW412	Sweet	3	Phenylacetaldehyde diisobutyl acetal	CC(C)COC(Cc1ccccc1)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW413	Sweet	3	PHENYLACETIC ACID	O=C(O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW414	Sweet	3	PHTHALIDE	O=C1OCc2ccccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW415	Sweet	3	Piperonylacetone	CC(=O)CCc1ccc2c(c1)OCO2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW416	Sweet	3	p-Mentha-8-thiol-3-one	CC1CCC(C(C)(C)S)C(=O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW417	Sweet	3	Prenyl acetate	CC(=O)OCC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW418	Sweet	3	propionic acid	CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW419	Sweet	3	Propyl butyrate	CCCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW420	Sweet	3	Propyl heptanoate	CCCCCCC(=O)OCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW421	Sweet	3	PROPYL HEXANOATE	CCCCCC(=O)OCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW422	Sweet	3	PROPYL ISOBUTYRATE	CCCOC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW423	Sweet	3	Pyruvic acid	CC(=O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW424	Sweet	3	Rhodinyl butyrate	C=C(C)CCCC(C)CCOC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW425	Sweet	3	Safranal	CC1=C(C=O)C(C)(C)CC=C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW426	Sweet	3	S-Allyl thiopropionate	C=CCSC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW427	Sweet	3	S-Ethyl thioacetate	CCSC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW428	Sweet	3	S-Methyl 2-methylbutanethioate	CCC(C)C(=O)SC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW429	Sweet	3	Terpinen-4-ol	CC1=CCC(O)(C(C)C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW430	Sweet	3	TETRADECANAL	CCCCCCCCCCCCCC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW431	Sweet	3	TETRAHYDROFURFURYL ACETATE	CC(=O)OCC1CCCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW432	Sweet	3	Tetrahydrofurfuryl butyrate	CCCC(=O)OCC1CCCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW433	Sweet	3	Tetrahydrofurfuryl propionate	CCC(=O)OCC1CCCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW434	Sweet	3	TIGLIC ACID	C/C=C(\C)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW435	Sweet	3	Tiglic aldehyde	C/C=C(\C)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW436	Sweet	3	trans-2-Hexen-1-Ol	CCC/C=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW437	Sweet	3	trans-2-Hexenal	CCC/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW438	Sweet	3	trans-2-Hexenyl butyrate	CCC/C=C/COC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW439	Sweet	3	trans-2-Hexenyl isovalerate	CCC/C=C/COC(=O)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW440	Sweet	3	trans-2-Hexenyl propionate	CCC/C=C/COC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW441	Sweet	3	trans-2-Hexenyl valerate	CCC/C=C/COC(=O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW442	Sweet	3	trans-2-Pentenal	CC/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW443	Sweet	3	Trithioacetone	CC1(C)SC(C)(C)SC(C)(C)S1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW444	Sweet	3	tyramine	NCCc1ccc(O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW445	Sweet	3	UNII-TD4E94AD7V	C/C=C/C/C=C/C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW446	Sweet	3	Vanillic acid	COc1cc(C(=O)O)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW447	Sweet	3	Vanillyl alcohol	COc1cc(CO)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW448	Sweet	3	Vanillylacetone	COc1cc(CCC(C)=O)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW449	Sweet	3	Vanitrope	C/C=C/c1ccc(OCC)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW450	Sweet	3	1,3-benzodioxane (6)	COc1ccc(C2OCc3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW451	Sweet	3	1',4',6'-3Cl-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW452	Sweet	3	1',4'-2Cl-sucrose	OCC1OC(OC2(CCl)OC(CO)C(Cl)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW453	Sweet	3	1,4-Anhydro-mannitol	CC(O)(CO)C1OCC(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW454	Sweet	3	1,4-Anhydro-ribitol	OCC1OCC(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW455	Sweet	3	1,5-Anhydro-mannitol	OCC1OCC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW456	Sweet	3	1,6-dichloro-1,6-deoxy-D-fructofuranose	OC1C(CCl)OC(O)(CCl)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW457	Sweet	3	1',6'-Dichloro-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW458	Sweet	3	1',6'-di-O-Methyl sucrose	COCC1OC(COC)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW459	Sweet	3	1,6-Di-S-1,6-dithio-D-fructofuranose	CSCC1OC(O)(CSC)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW460	Sweet	3	1'-Chloro-sucrose	OCC1OC(OC2(CCl)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW461	Sweet	3	2-(3,4-Dihydroxybenzoyl)benzoic Acid (14)	O=C(O)c1ccccc1C(=O)c1ccc(O)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW462	Sweet	3	2-(3-Hydroxy-4-methoxybenzoyl)benzoic Acid (15)	COc1ccc(C(=O)c2ccccc2C(=O)O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW463	Sweet	3	2-(3-hydroxy-4-methoxyphenoxymethyl)benzoic acid (40)	COc1ccc(OCc2ccccc2C(=O)O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW464	Sweet	3	2-(3-hydroxy-4-methoxyphenyl)-1,3-benzodioxole (13)	COc1ccc(C2Oc3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW465	Sweet	3	2-(3-Mercapto-4-methoxyphenyl)-4H-3,1-benzoxathiine (23)	COc1ccc(C2OCc3ccccc3S2)cc1S				https://doi.org/10.1016/j.crfs.2022.11.014
+SW466	Sweet	3	2-(4-methoxybenzoyl) benzoic acid	COc1ccc(C(=O)c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW467	Sweet	3	2-(4-Methoxyphenylthio) benzoic Acid S-Oxide (23)	COc1ccc([S+]([O-])c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW468	Sweet	3	2-[3-(4-nitrophenoxycarboxy)phenyl]-3,1-benzoxathiane (25)	O=C(Oc1ccc([N+](=O)[O-])cc1)Oc1cc(C2OCc3ccccc3S2)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW469	Sweet	3	2-[3-(4-nitrophenylcarbamoyloxy-4-methoxy)phenyl]-3,1-benzodioxane (27)	COc1ccc(C2OCc3ccccc3O2)cc1OC(=O)Nc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW470	Sweet	3	2-[3-(4-nitrophenylcarbonylmethoxy)-4-methoxyphenyl]-3,1-benzoxathiane (26)	O=C(COc1cccc(C2OCc3ccccc3S2)c1)c1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW471	Sweet	3	2-aminobenzoic acid	Nc1ccccc1C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW472	Sweet	3	3-(3-Hydroxy-4-methoxyphenyl)-1-(3-carboxyphenyl)propan-1-one (33)	COc1ccc(CCC(=O)c2cccc(C(=O)O)c2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW473	Sweet	3	3-anilino-2-styryl-3H-naphthol[l, 2-d]imidazole-5-sulfonate (SSN)	CC(=C(C)c1nc2c3ccccc3c(S(=O)(=O)O)cc2n1Nc1ccccc1)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW474	Sweet	3	3-Methoxy-1,3,5-estratrien-4-ol (4)	COc1cc2c(cc1O)C1CCC3(C)CCCC3C1CC2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW475	Sweet	3	4,1',4',6'-4Br-sucrose	OCC1OC(OC2(CBr)OC(CBr)C(Br)C2O)C(O)C(O)C1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW476	Sweet	3	4,1',4',6'-4Cl-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW477	Sweet	3	4,1',4'-3Cl-sucrose	OCC1OC(OC2(CCl)OC(CO)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW478	Sweet	3	4,1',6'-3Br-sucrose	OCC1OC(OC2(CBr)OC(CBr)C(O)C2O)C(O)C(O)C1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW479	Sweet	3	4,1',6'-3F-sucrose	OCC1OC(OC2(CF)OC(CF)C(O)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW480	Sweet	3	4,1',6'-3I-sucrose	OCC1OC(OC2(CI)OC(CI)C(O)C2O)C(O)C(O)C1I				https://doi.org/10.1016/j.crfs.2022.11.014
+SW481	Sweet	3	4,1'-2Cl-sucrose	OCC1OC(CCl)(OC2OC(CO)C(Cl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW482	Sweet	3	4,4',6'-3Cl-sucrose	OCC1OC(OC2(CO)OC(CCl)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW483	Sweet	3	4,6,1',6'-4Cl-sucrose	OC1C(OC2(CCl)OC(CCl)C(O)C2O)OC(CCl)C(Cl)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW484	Sweet	3	4,6'-di-O-Methyl sucrose	COCC1OC(CO)(OC2OC(CO)C(OC)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW485	Sweet	3	4,6-di-O-Methyl sucrose	COCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW486	Sweet	3	4'-Br-4,1',6'-3Cl-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(Br)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW487	Sweet	3	4-Cl-sucrose	OCC1OC(CO)(OC2OC(CO)C(Cl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW488	Sweet	3	4-F-1',4',6'-3Br-sucrose	OCC1OC(OC2(CBr)OC(CBr)C(Br)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW489	Sweet	3	4-F-1',4',6'-3Cl-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW490	Sweet	3	4'-F-4,1',6'-3Cl-sucrose	OCC1OC(OC2(CCl)OC(CCl)C(F)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW491	Sweet	3	4-O-Methyl sucrose	COC1C(CO)OC(OC2(CO)OC(CO)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW492	Sweet	3	4-O-n-propyl glycosides DHC	CCCOc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3OC3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW493	Sweet	3	4-Propoxyphenyl urea	CCCOc1ccc(NC(N)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW494	Sweet	3	4β,10α-dimethyl-1,2,3,4,5,10-hexahydrofluorene-4α,6α-dicarboxylic acid	CC1(C(=O)O)CCCC2(C)c3ccccc3C(O)(C(=O)O)C12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW495	Sweet	3	5-Benzyl-2-Furfuraldehyde oxime	ON=Cc1ccc(Cc2ccccc2)o1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW496	Sweet	3	5-deoxy-D-threo-Hexulose	OCC1(O)OCCC(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW497	Sweet	3	6,1',6'-3Cl-sucrose	OC1C(CCl)OC(OC2(CCl)OC(CCl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW498	Sweet	3	6,6'-di-O-Methyl sucrose	COCC1OC(OC2(CO)OC(COC)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW499	Sweet	3	6-Chloro-6-deoxy-D-fructofuranose	OCC1(O)OC(CCl)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW500	Sweet	3	6'-Chloro-sucrose	OCC1OC(OC2(CO)OC(CCl)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW501	Sweet	3	6-chloro-tryptophan	NC(Cc1c[nH]c2cc(Cl)ccc12)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW502	Sweet	3	6-O-Methyl sucrose	COCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW503	Sweet	3	9-Methoxy-7,11b-dihydrobenz[b]indeno[1,2-d]pyran-6a,10-diol (4)	COc1cc2c(cc1O)C1c3ccccc3OCC1(O)C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW504	Sweet	3	Abrusoside B	COC(=O)C1OC(OC2CCC34CC35CCC3(C)C(C(C)C6CC=C(C)C(=O)O6)CCC3(C)C5CCC4C2(C)C(=O)O)C(OC2OC(CO)C(O)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW505	Sweet	3	Abrusoside C	CC1=CCC(C(C)C2CCC3(C)C4CCC5C(C)(C(=O)O)C(OC6OC(CO)C(O)C(O)C6OC6OC(CO)C(O)C(O)C6O)CCC56CC46CCC23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW506	Sweet	3	Abrusoside D	CC1=CCC(C(C)C2CCC3(C)C4CCC5C(C)(C(=O)O)C(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(CO)C(O)C(O)C6O)CCC56CC46CCC23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW507	Sweet	3	Acesulfame potassium_CH3CH2_H	CCC1=COS(=O)(=O)NC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW508	Sweet	3	Acesulfame potassium_CH3CH2CH2_CH3	CCCC1=C(C)OS(=O)(=O)NC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW509	Sweet	3	Acesulfame potassium_H_H	O=C1C=COS(=O)(=O)N1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW510	Sweet	3	Alanine	CC(N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW511	Sweet	3	Albiziasaponin B	CC1(C)CC2C3=CCC4C5(C)CCC(OC6OC(COC7OCC(O)C(O)C7O)C(O)C(O)C6OC6OC(CO)C(O)C(O)C6O)C(C)(C)C5CCC4(C)C3(C)CC(O)C23CC1OC3=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW512	Sweet	3	Alitame	CC(COCNC1C(C)(C)SC1(C)C)NCOCC(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW513	Sweet	3	Allo-inositol	OC1C(O)C(O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW514	Sweet	3	Allyl oxy-nitroaniline	C=COc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW515	Sweet	3	Ammonium glycyrrhizinate	CC1(C(=O)O)CCC2(C)CCC3(C)C(=CC(=O)C4C5(C)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(C(=O)O)C(O)C(O)C6O)C(C)(C)C5CCC43C)C2C1.N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW516	Sweet	3	Asp 1	NC(CC(=O)O)C(=O)NCCc1ccc(F)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW517	Sweet	3	Asp 10	CCCCCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW518	Sweet	3	Asp 100	CCC(=O)OCC(CC)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW519	Sweet	3	Asp 101	CCC(COC(=O)C(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW520	Sweet	3	Asp 102	CCC(COC(=O)C1CC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW521	Sweet	3	Asp 103	CCC(COC(=O)C1CCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW522	Sweet	3	Asp 104	CC(=O)OCC(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW523	Sweet	3	Asp 105	CCC(=O)OCC(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW524	Sweet	3	Asp 106	CC(=O)OCC(NC(=O)C(N)CC(=O)O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW525	Sweet	3	Asp 107	CCC(=O)OCC(NC(=O)C(N)CC(=O)O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW526	Sweet	3	Asp 108	CC(C)C(=O)OCC(NC(=O)C(N)CC(=O)O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW527	Sweet	3	Asp 109	CC(C)C(COC(=O)C1CC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW528	Sweet	3	Asp 11	CC(C)CCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW529	Sweet	3	Asp 110	CC(C)C(COC(=O)C1CCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW530	Sweet	3	Asp 112	CCCC(COC(C)=O)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW531	Sweet	3	Asp 122	COC(=O)C(COC(C)=O)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW532	Sweet	3	Asp 123	CCC(=O)OCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW533	Sweet	3	Asp 124	CCCC(=O)OCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW534	Sweet	3	Asp 125	COC(=O)C(COC(=O)C(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW535	Sweet	3	Asp 126	COC(=O)C(COC(=O)C(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW536	Sweet	3	Asp 128	CCOC(=O)CC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW537	Sweet	3	Asp 129	CC(CC(=O)OC(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW538	Sweet	3	Asp 130	CCC(C)OC(=O)CC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW539	Sweet	3	Asp 131	CC(CC(=O)OC(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW540	Sweet	3	Asp 132	CC(CC(=O)OC1CCCCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW541	Sweet	3	Asp 134	CCC(C)OC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW542	Sweet	3	Asp 135	CC(C)(C)OC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW543	Sweet	3	Asp 136	CCC(CC)OC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW544	Sweet	3	Asp 137	CCCC(C)OC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW545	Sweet	3	Asp 138	NC(CC(=O)O)C(=O)NCCC(=O)OC1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW546	Sweet	3	Asp 139	NC(CC(=O)O)C(=O)NCCC(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW547	Sweet	3	Asp 14	CCOCCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW548	Sweet	3	Asp 140	CC(C)OC(=O)C(C)CNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW549	Sweet	3	Asp 141	CC(CNC(=O)C(N)CC(=O)O)C(=O)OC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW550	Sweet	3	Asp 142	CC(CNC(=O)C(N)CC(=O)O)C(=O)OC1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW551	Sweet	3	Asp 143	CC(CNC(=O)C(N)CC(=O)O)C(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW552	Sweet	3	Asp 15	CCCCCCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW553	Sweet	3	Asp 153	COC(=O)CC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW554	Sweet	3	Asp 154	COC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW555	Sweet	3	Asp 155	CC(C)OC(=O)CCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW556	Sweet	3	Asp 156	CCOC(=O)CC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW557	Sweet	3	Asp 157	COC(=O)C(CC(=O)OC(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW558	Sweet	3	Asp 159	CCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW559	Sweet	3	Asp 16	CCC(Cc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW560	Sweet	3	Asp 160	COC(=O)C(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW561	Sweet	3	Asp 161	CCOC(=O)C(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW562	Sweet	3	Asp 163	CC(C)OC(=O)C(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW563	Sweet	3	Asp 164	CCCCOC(=O)C(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW564	Sweet	3	Asp 165	CC(C)COC(=O)C(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW565	Sweet	3	Asp 166	NC(CC(=O)O)C(=O)NC(CO)C(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW566	Sweet	3	Asp 167	COC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW567	Sweet	3	Asp 168	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW568	Sweet	3	Asp 169	CCCOC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW569	Sweet	3	Asp 17	CC(C)(Cc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW570	Sweet	3	Asp 170	CC(C)OC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW571	Sweet	3	Asp 171	CCCCOC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW572	Sweet	3	Asp 172	CC(C)COC(=O)C(NC(=O)C(N)CC(=O)O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW573	Sweet	3	Asp 173	CC(O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW574	Sweet	3	Asp 18	CCCCCC(C)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW575	Sweet	3	Asp 181	CCCOC(=O)C(CC)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW576	Sweet	3	Asp 182	COC(=O)CNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW577	Sweet	3	Asp 183	CCCOC(=O)CNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW578	Sweet	3	Asp 184	NC(CC(=O)O)C(=O)NCC(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW579	Sweet	3	Asp 185	CCCOC(=O)C(CCC)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW580	Sweet	3	Asp 186	COC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW581	Sweet	3	Asp 187	CCOC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW582	Sweet	3	Asp 188	CCCOC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW583	Sweet	3	Asp 189	CC(C)OC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW584	Sweet	3	Asp 190	CCCCOC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW585	Sweet	3	Asp 191	CCCCCOC(=O)C(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW586	Sweet	3	Asp 192	CCC(NC(=O)C(N)CC(=O)O)C(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW587	Sweet	3	Asp 193	CC(C)OC(=O)C(NC(=O)C(N)CC(=O)O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW588	Sweet	3	Asp 194	CCCC(NC(=O)C(N)CC(=O)O)C(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW589	Sweet	3	Asp 197	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW590	Sweet	3	Asp 198	CCC(CC)OC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW591	Sweet	3	Asp 2	NC(CC(=O)O)C(=O)NCCC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW592	Sweet	3	Asp 20	COC(=O)C(CC1CCCCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW593	Sweet	3	Asp 204	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCC(C)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW594	Sweet	3	Asp 207	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CC(C)CC(C)(C)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW595	Sweet	3	Asp 208	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC(=O)OC1CC2CCC1(C)C2(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW596	Sweet	3	Asp 21	CCCCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW597	Sweet	3	Asp 211	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW598	Sweet	3	Asp 212	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW599	Sweet	3	Asp 213	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW600	Sweet	3	Asp 214	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCCC1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW601	Sweet	3	Asp 215	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC(=O)OC1CC2CCC1(C)C2(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW602	Sweet	3	Asp 22	COC(=O)C(CCC(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW603	Sweet	3	Asp 23	CCCCCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW604	Sweet	3	Asp 24	CCCCCCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW605	Sweet	3	Asp 3	CC(Cc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW606	Sweet	3	Asp 4	Cc1ccc(CC(C)NC(=O)C(N)CC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW607	Sweet	3	Asp 5	CC(COc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW608	Sweet	3	Asp 52	COC(=O)C(CCCCNOC(C)=O)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW609	Sweet	3	Asp 53	COC(=O)C(CCCNOC(C)=O)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW610	Sweet	3	Asp 55	COC(=O)C(C)CC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW611	Sweet	3	Asp 56	CCCC(O)C(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW612	Sweet	3	Asp 58	COC(=O)CCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW613	Sweet	3	Asp 6	CC(Cc1ccc(F)cc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW614	Sweet	3	Asp 60	CCSCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW615	Sweet	3	Asp 61	CCCSCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW616	Sweet	3	Asp 62	COC(=O)C(CSC(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW617	Sweet	3	Asp 63	COC(=O)C(CSC(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW618	Sweet	3	Asp 64	COC(=O)C(COC(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW619	Sweet	3	Asp 65	COC(=O)C(Cc1ccc(O)cc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW620	Sweet	3	Asp 66	COC(=O)CCC(NC(=O)C(N)CC(=O)O)C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW621	Sweet	3	Asp 67	CC(=O)OCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW622	Sweet	3	Asp 68	CCC(=O)OCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW623	Sweet	3	Asp 69	CCCC(=O)OCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW624	Sweet	3	Asp 7	CC(Cc1ccco1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW625	Sweet	3	Asp 70	CC(C)C(=O)OCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW626	Sweet	3	Asp 71	NC(CC(=O)O)C(=O)NCCOC(=O)C1CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW627	Sweet	3	Asp 72	NC(CC(=O)O)C(=O)NCCOC(=O)C1CCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW628	Sweet	3	Asp 73	CC(C)CC(=O)OCCNC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW629	Sweet	3	Asp 74	CC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW630	Sweet	3	Asp 75	CCC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW631	Sweet	3	Asp 76	C=CC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW632	Sweet	3	Asp 77	CCCC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW633	Sweet	3	Asp 78	CC(COC(=O)C(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW634	Sweet	3	Asp 79	C=C(C)C(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW635	Sweet	3	Asp 8	CC(CC1CCCCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW636	Sweet	3	Asp 80	CC(COC(=O)C1CC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW637	Sweet	3	Asp 81	CCCCC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW638	Sweet	3	Asp 82	CCC(C)C(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW639	Sweet	3	Asp 83	CC(C)CC(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW640	Sweet	3	Asp 84	CC(COC(=O)C(C)(C)C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW641	Sweet	3	Asp 85	CC(COC(=O)C1CC1C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW642	Sweet	3	Asp 86	CC(COC(=O)C1CCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW643	Sweet	3	Asp 87	CCC(CC)C(=O)OCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW644	Sweet	3	Asp 88	CC(COC(=O)C1CCC1C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW645	Sweet	3	Asp 89	CC(COC(=O)C1CCCC1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW646	Sweet	3	Asp 9	CCCCC(C)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW647	Sweet	3	Asp 90	CC(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW648	Sweet	3	Asp 91	CCC(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW649	Sweet	3	Asp 92	NC(CC(=O)O)C(=O)NC(CO)COC(=O)C1CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW650	Sweet	3	Asp 93	CC(C)C(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW651	Sweet	3	Asp 94	CCCC(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW652	Sweet	3	Asp 95	NC(CC(=O)O)C(=O)NC(CO)COC(=O)C1CCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW653	Sweet	3	Asp 96	CC(C)CC(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW654	Sweet	3	Asp 97	CCC(C)C(=O)OCC(CO)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW655	Sweet	3	Asp 98	NC(CC(=O)O)C(=O)NC(CO)COC(=O)C1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW656	Sweet	3	Asp 99	CCC(COC(C)=O)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW657	Sweet	3	Asparagine	NC(=O)CC(N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW658	Sweet	3	Aspartame/Aspartyl-phenylalanine methylester	COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW659	Sweet	3	Aspartame-acesulfame salt	CC1=CC(=O)NS(=O)(=O)O1.COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW660	Sweet	3	Aspartic acid fenchyl ester	COC(=O)C(NC(=O)C(N)C(=O)O)C(=O)OC1C2(C)CCC(C2)C1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW661	Sweet	3	Baiyunoside	CC1=C(CCc2ccoc2)C2(C)CCC(OC3OC(CO)C(O)C(O)C3OC3OCC(O)C(O)C3O)C(C)(C)C2CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW662	Sweet	3	Bernardame	Cc1cccc(CNC(=Nc2ccc(C#N)cc2)NCC(=O)O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW663	Sweet	3	Bibenzyl derivative (8)	COc1ccc(CCc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW664	Sweet	3	Bromo-nitroaniline	Nc1cc([N+](=O)[O-])ccc1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW665	Sweet	3	Butoxy-nitroaniline	CCCCOc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW666	Sweet	3	Calcium cyclamate	O=S(=O)([O-])NC1CCCCC1.O=S(=O)([O-])NC1CCCCC1.[Ca+2]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW667	Sweet	3	Chloro-nitroaniline	Nc1cc([N+](=O)[O-])ccc1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW668	Sweet	3	Compound 12	O=C(O)c1ccccc1C(=O)c1ccc(Cl)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW669	Sweet	3	Compound 20	COc1ccc(C2OCc3ccccc3S2)cc1OC(=O)Nc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW670	Sweet	3	Compound 21	COc1ccc(C2OCc3ccccc3S2)cc1OC(=O)Nc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW671	Sweet	3	Compound 26	COc1ccc(C2OCc3ccccc3S2)c(C=Cc2ccc([N+](=O)[O-])cc2)c1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW672	Sweet	3	Compound 3	Cc1ccc(C(=O)c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW673	Sweet	3	Compound 32	COc1ccc(CCC(=O)c2c(O)cc(O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW674	Sweet	3	Compound 34	COc1ccc(C2Cc3cc(O)cc(O)c3C(=O)C2OC(C)=O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW675	Sweet	3	Compound 4	CCOc1ccc(C(=O)c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW676	Sweet	3	Compound 4	COc1ccc(C2OCc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW677	Sweet	3	Compound 42	COc1ccc(C(=O)C=CC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW678	Sweet	3	Compound 7	O=C(O)c1ccccc1C(=O)c1ccc(O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW679	Sweet	3	Compound 8	COc1ccc2c(c1O)CCC1C2CCC2(C)CCCC12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW680	Sweet	3	Compound 9	COc1ccc(C2OC3CC4CCC3(CS2)C4(C)C)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW681	Sweet	3	Compound 9	CN(C)c1ccc(C(=O)c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW682	Sweet	3	Compound LIV	COc1ccc(CCc2ccc(O)cc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW683	Sweet	3	Compound LIX	COc1ccc(CCc2ccc(F)cc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW684	Sweet	3	Compound LXV	COc1ccc(CCc2ccc3c(c2)OCO3)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW685	Sweet	3	Compound LXVI	CCOc1ccc(CCc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW686	Sweet	3	Compound LXXX	COc1ccc(C2Cc3cccc(O)c3C(=O)N2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW687	Sweet	3	Compound LXXXV	COc1ccc(C2Cc3cccc(O)c3CO2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW688	Sweet	3	Compound V	COc1ccc(C2Cc3cccc(OC(C)=O)c3C(=O)O2)cc1OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW689	Sweet	3	Compound XCI	CCCOc1ccc(C2CC(=O)c3c(O)cccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW690	Sweet	3	Compound XCV	COc1ccc(CCC(=O)c2ccccc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW691	Sweet	3	Compound XCVI	CCOc1ccc(CCC(=O)c2ccccc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW692	Sweet	3	Compound XIV	COc1ccc(CCCc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW693	Sweet	3	Compound XL	COc1ccc(CCc2ccccc2C)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW694	Sweet	3	Compound XLI	COc1ccc(CCc2ccccc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW695	Sweet	3	Compound XLII	COc1ccc(CCc2ccccc2OC)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW696	Sweet	3	Compound XLIII	COc1ccc(CCc2ccccc2CO)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW697	Sweet	3	Compound XLIX	COc1cccc(CCc2ccc(OC)c(O)c2)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW698	Sweet	3	Compound XLVII	COc1ccc(CCc2cccc(C)c2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW699	Sweet	3	Compound XXI	COc1ccc(CNc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW700	Sweet	3	Compound XXII	COc1ccc(COc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW701	Sweet	3	Compound XXIII	COc1ccc(CSc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW702	Sweet	3	Compound XXIV	COc1ccc(NCc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW703	Sweet	3	Compound XXVII	COc1ccc(C(=O)Oc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW704	Sweet	3	Compound XXX	COc1ccc(COC(=O)c2ccccc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW705	Sweet	3	Compound XXXI	COc1ccc(CC(=O)c2ccccc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW706	Sweet	3	Compound XXXII	COc1ccc(CCC2CCCCC2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW707	Sweet	3	Cyanoarylurea aspartame	COC(=O)C(CC(=O)CNC(=O)Nc1ccc(C#N)cc1)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW708	Sweet	3	cyclamate	O=S(=O)(O)NC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW709	Sweet	3	Cyclocarioside A	CC(=O)OCC1OC(OC2CCC3(C)C(CCC4(C)C3CC(OC3OC(C)C(O)C(O)C3O)C3C(C5(C)CCC(C(C)(C)O)O5)CCC34C)C2(C)C)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW710	Sweet	3	Dihydroquercetin 3-acetate 4'-(methylether) (3)	COc1ccc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW711	Sweet	3	Dihydroquercetin 4'-(methyl ether)	COc1ccc(C2Oc3cc(O)cc(O)c3C(=O)C2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW712	Sweet	3	Dihydroxyacetone	O=C(CO)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW713	Sweet	3	Dimethyl urea	CN(C)C(N)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW714	Sweet	3	Dulcin (p-ethoxyphenylurea)	CCOc1ccc(NC(N)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW715	Sweet	3	Dulcoside A	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(O)C1OC1OC(C)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW716	Sweet	3	Erythritol	OCC(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW717	Sweet	3	Ethoxy-nitroaniline	CCOc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW718	Sweet	3	Fluoro-nitroaniline	Nc1cc([N+](=O)[O-])ccc1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW719	Sweet	3	Fructose	OCC1OC(O)(CO)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW720	Sweet	3	Furfuraldehyde oxime	ON=Cc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW721	Sweet	3	Gaudichaudioside A	CC(=CCO)CCC1=C(C=O)CC(OC2OCC(O)C(O)C2O)C2C(C)(CO)CCCC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW722	Sweet	3	Glucose	OCC1OC(O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW723	Sweet	3	Glutamine	NC(=O)C(N)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW724	Sweet	3	Glycerol	OCC(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW725	Sweet	3	Glycine analog of cyanosuosan	N#Cc1ccc(NC(=O)NCC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW726	Sweet	3	Glycine analog of suosan	O=C(O)CNC(=O)Nc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW727	Sweet	3	Glycol	OCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW728	Sweet	3	Haematoxylin	Oc1cc2c(cc1O)C1c3ccc(O)c(O)c3OCC1(O)C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW729	Sweet	3	Hernandulcin	CC(C)=CCCC(C)(O)C1CCC(C)=CC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW730	Sweet	3	Hesperinin glucoside DHC	COc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW731	Sweet	3	Hesperitin	COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW732	Sweet	3	Histidine	NC(Cc1c[nH]cn1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW733	Sweet	3	Homoeohesperidin DHC	CCOc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3OC3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW734	Sweet	3	Hydroxy-nitroaniline	Nc1cc([N+](=O)[O-])ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW735	Sweet	3	Iodo-nitroaniline	Nc1cc([N+](=O)[O-])ccc1I				https://doi.org/10.1016/j.crfs.2022.11.014
+SW736	Sweet	3	iso Propoxy-nitroaniline	CC(C)Oc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW737	Sweet	3	Isomalt (Palatinit) / Isomaltitol	OCC(O)C(O)C(O)C(O)COC1OC(CO)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW738	Sweet	3	Isomaltulose/Palatinose	OCC1OC(OCC2OC(O)(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW739	Sweet	3	Isovanillic 18	COc1ccc(C(O)Oc2ccccc2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW740	Sweet	3	Isovanillic 24	Oc1cc2c(cc1O)C1c3ccc(O)c(O)c3OCC1(O)O2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW741	Sweet	3	isovanillic 25	COc1ccc2c(c1)OC1(O)COc3ccccc3C21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW742	Sweet	3	Lactosucrose	OCC1OC(OC2C(CO)OC(OC3(CO)OC(CO)C(O)C3O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW743	Sweet	3	Lactulose	OCC1OC(OC2C(CO)OC(O)(CO)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW744	Sweet	3	L-Aspartyl-aminomalonic acid diester 1	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW745	Sweet	3	L-Aspartyl-aminomalonic acid diester 2	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW746	Sweet	3	L-Aspartyl-aminomalonic acid diester 3	COC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC1C2(C)CCC(C2)C1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW747	Sweet	3	Leucrose	O=C(CO)C(O)C(O)C(CO)OC1OC(CO)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW748	Sweet	3	Lugduname	N#Cc1ccc(NC(=NCc2cccc3c2OCO3)NCC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW749	Sweet	3	Maltitol	OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW750	Sweet	3	Maltose	OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW751	Sweet	3	Methionine	CSCCC(N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW752	Sweet	3	Methoxy-nitroaniline	COc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW753	Sweet	3	Methyl 2-deoxy-α-D-gluco-pyranoside	COC1CC(O)C(O)C(CO)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW754	Sweet	3	Methyl 3-deoxy-α-D-gluco-pyranoside	COC1OC(CO)C(O)CC1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW755	Sweet	3	Methyl 4-deoxy-α-D-gluco-pyranoside	COC1OC(CO)CC(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW756	Sweet	3	Methyl 6-deoxy-α-D-gluco-pyranoside	COC1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW757	Sweet	3	Methyl dihydroxyacetone	COCC(=O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW758	Sweet	3	Methyl glucopyranoside	COC1OC(CO)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW759	Sweet	3	Methyl-nitroaniline	Cc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW760	Sweet	3	Methyl-β-D-Fructopyranose	COC1(CO)OCC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW761	Sweet	3	Mogroside II	CC(CCC(OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)C1CCC2(C)C3CC=C4C(CCC(OC5OC(CO)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW762	Sweet	3	Mogroside IV	CC(CCC(OC1OC(CO)C(O)C(O)C1OC1OC(O)C(O)C(O)C1CO)C(C)(C)O)C1CCC2(C)C3CC=C4C(CCC(OC5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW763	Sweet	3	Mogroside V	CC(CCC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)C1CCC2(C)C3CC=C4C(CCC(OC5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW764	Sweet	3	Monohydroxyacetone	CC(=O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW765	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 1	CC(NC(=O)C(N)CC(=O)O)NC(=O)C(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW766	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 2	CC(NC(=O)C(N)CC(=O)O)NC(=O)C(C1CC1)C1CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW767	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 3	CC(NC(=O)C(N)CC(=O)O)NC(=O)C1CCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW768	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 4	CC(NC(=O)C(N)CC(=O)O)NC(=O)C1C(C)(C)CCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW769	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 5	CC(NC(=O)c1ccccc1)NC(=O)C(N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW770	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 6	CC(NC(=O)C(N)CC(=O)O)NC(=O)C1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW771	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 7	CC(NC(=O)C(N)CC(=O)O)NC(=O)C1C(C)CCCC1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW772	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 8	CC(NC(=O)C(N)CC(=O)O)NC(=O)C1CC2CCC1C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW773	Sweet	3	N-(L-aspartyl)-1,1-diaminoalkane 9	CC(NC(=O)C(N)CC(=O)O)NC(=O)C12CC3CC(CC(C3)C1)C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW774	Sweet	3	N-Acetyl-D-glucosamine	CC(=O)NC(C=O)C(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW775	Sweet	3	Naringin DHC	CC1OC(OC2C(Oc3cc(O)c(C(=O)CCc4ccc(O)cc4)c(O)c3)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW776	Sweet	3	Neoastilbin	CC1OC(OC2C(=O)c3c(O)cc(O)cc3OC2c2ccc(O)c(O)c2)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW777	Sweet	3	Neoeriocitrin DHC	CC1OC(OC2C(Oc3cc(O)c(C(=O)CCc4ccc(O)c(O)c4)c(O)c3)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW778	Sweet	3	Neohesperidine dihydrochalcone	COc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3OC3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW779	Sweet	3	Neotame	COC(=O)C(Cc1ccccc1)NC(=O)C(CC(=O)O)NCCC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW780	Sweet	3	Nitroaniline (2-amino-4-nitrobenzene)	Nc1cccc([N+](=O)[O-])c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW781	Sweet	3	Nitrobenzene	O=[N+]([O-])c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW782	Sweet	3	Osladin	CC1CCC(C(C)C2CCC3C4CC(=O)C5CC(OC6OC(CO)C(O)C(O)C6OC6OC(C)C(O)C(O)C6O)CCC5(C)C4CCC23C)OC1OC1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW783	Sweet	3	Oxathiazinon dioxide derivative 2	CCC1=CC(=O)NS(=O)(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW784	Sweet	3	Oxathiazinon dioxide derivative 3	CC1=C(C)C(=O)NS(=O)(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW785	Sweet	3	Oxathiazinon dioxide derivative 4	CCC1=C(C)OS(=O)(=O)NC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW786	Sweet	3	Oxathiazinon dioxide derivative 5	CCC1=C(C)C(=O)NS(=O)(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW787	Sweet	3	Oxathiazinon dioxide derivative 6	CC1=COS(=O)(=O)NC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW788	Sweet	3	para-Tolylurea	Cc1ccc(NC(N)=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW789	Sweet	3	Periandrin II	CC1(C(=O)O)CCC2(C)CCC3(C)C(=CCC4C5(C=O)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(C(=O)O)C(O)C(O)C6O)C(C)(C)C5CCC43C)C2C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW790	Sweet	3	Periandrin IV	CC1(C(=O)O)CCC2(C)CCC3(C)C(=CCC4C5(CO)CCC(OC6OC(C(=O)O)C(O)C(O)C6OC6OC(C(=O)O)C(O)C(O)C6O)C(C)(C)C5CCC43C)C2C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW791	Sweet	3	Perillartine	C=C(C)C1CC=C(C=NO)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW792	Sweet	3	Phloroglucinol	Oc1cc(O)cc(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW793	Sweet	3	Phthalic Acid Mono(4-methoxyphenyl) Ester (27)	COc1ccc(OC(=O)c2ccccc2C(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW794	Sweet	3	Polypodoside A	CC1CCC(C(C)C2CCC3C4=CC(=O)C5CC(OC6OC(CO)C(O)C(O)C6OC6OC(C)C(O)C(O)C6O)CCC5(C)C4CCC32C)OC1OC1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW795	Sweet	3	Potassium glycyrrhizinate	CC1(C(=O)O)CCC2(C)CCC3(C)C(=CC(=O)C4C5(C)CCC(OC6OC(C(=O)[O-])C(O)C(O)C6OC6OC(CO)C(O)C(O)C6O)C(C)(C)C5CCC43C)C2C1.[K+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW796	Sweet	3	Potassium saccharin	O=C1[N-]S(=O)(=O)c2ccccc21.[K+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW797	Sweet	3	Prunin DHC	O=C(CCc1ccc(O)cc1)c1c(O)cc(OC2OC(CO)C(O)C(O)C2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW798	Sweet	3	Pterocaryoside A	C=C(C)C1CCC2(C)C(CC(OC3OC(C)C(O)C(O)C3O)C3C(C(C)(O)CC=CC(C)(C)O)CCC32C)C1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW799	Sweet	3	Pterocaryoside B	C=C(C)C1CCC2(C)C(CC(OC3OCC(O)C(O)C3O)C3C(C(C)(O)CC=CC(C)(C)O)CCC32C)C1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW800	Sweet	3	Raffinose	OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW801	Sweet	3	Rebaudioside A	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW802	Sweet	3	Rebaudioside B	C=C1CC23CCC4C(C)(C(=O)O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW803	Sweet	3	Rebaudioside C	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1OC1OC(C)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW804	Sweet	3	Rebaudioside D	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW805	Sweet	3	Rebaudioside E	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW806	Sweet	3	Rebaudioside F	C=C1CC23CCC4C(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1OC1OCC(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW807	Sweet	3	Resorcinol	Oc1cccc(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW808	Sweet	3	Rhamnose	CC1OC(O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW809	Sweet	3	Ribose	O=CC(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW810	Sweet	3	Rubusoside	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW811	Sweet	3	Saccharin	O=C1NS(=O)(=O)c2ccccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW812	Sweet	3	Saccharin derivative 1	Cc1ccc2c(c1)S(=O)(=O)NC2=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW813	Sweet	3	Saccharin derivative 2	O=C1NS(=O)(=O)c2cc(Cl)ccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW814	Sweet	3	Saccharine derivative 13	O=C1NS(=O)(=O)c2cc(F)ccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW815	Sweet	3	Saccharine derivative 15	Nc1ccc2c(c1)S(=O)(=O)NC2=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW816	Sweet	3	Saccharine derivative 16	O=C1NS(=O)(=O)c2cc(O)ccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW817	Sweet	3	Saccharine derivative 23	O=C1NS(=O)(=O)c2cccc(Cl)c21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW818	Sweet	3	Saccharine derivative 25	Nc1cccc2c1C(=O)NS2(=O)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW819	Sweet	3	Saccharine derivative 5	Nc1cccc2c1S(=O)(=O)NC2=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW820	Sweet	3	Selligueain A	Oc1ccc(C2Oc3c(c(O)cc(O)c3C3c4c(O)cc5c(c4OC(c4ccc(O)cc4)C3O)C3c4c(O)cc(O)cc4OC(c4ccc(O)cc4)(O5)C3O)CC2O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW821	Sweet	3	Serine	NC(CO)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW822	Sweet	3	Siamenoside I	CC(CCC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)C1CCC2(C)C3CC=C4C(CCC(OC5OC(CO)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW823	Sweet	3	Sodium saccharin	O=C1[N-]S(=O)(=O)c2ccccc21.[Na+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW824	Sweet	3	Sorbitol	OCC(O)C(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW825	Sweet	3	Sorbose	O=C(CO)C(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW826	Sweet	3	Spiro[(4-H-1,3-benzodithian)-2,1'-(5'-methoxy-6'hydroxy-[1H]-2',3'-dihydroindene)] (6)	COc1cc2c(cc1O)C1(CC2)SCc2ccccc2S1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW827	Sweet	3	Stachyose	OCC1OC(OCC2OC(OCC3OC(OC4(CO)OC(CO)C(O)C4O)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW828	Sweet	3	Steviolbioside	C=C1CC23CCC4C(C)(C(=O)O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW829	Sweet	3	Stevioside	C=C1CC23CCC4C(C)(C(=O)OC5OC(CO)C(O)C(O)C5O)CCCC4(C)C2CCC1(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW830	Sweet	3	Sucralose / 4,1',6'-Trichloro-galactosucrose	OCC1OC(OC2(CCl)OC(CCl)C(O)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW831	Sweet	3	Sucrononic acid	N#Cc1ccc(N=C(NCC(=O)O)NC2CCCCCCCC2)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW832	Sweet	3	Sucrose	OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW833	Sweet	3	Sulfone	COc1ccc(C2CS(=O)(=O)c3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW834	Sweet	3	Suosan derivative 1 (suosan)	O=C(O)CCNC(=O)Nc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW835	Sweet	3	Suosan derivative 11	O=C(O)CCNC(=S)Nc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW836	Sweet	3	Suosan derivative 13	O=C(O)CCNC(=O)Oc1ccc([N+](=O)[O-])cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW837	Sweet	3	Suosan derivative 16	N#Cc1ccc(NC(=O)NCCC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW838	Sweet	3	Super aspartame	COC(=O)C(Cc1ccccc1)NC(=O)C(CC(=O)O)NC(=O)Nc1ccc(C#N)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW839	Sweet	3	Tagatose	OCC1(O)OCC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW840	Sweet	3	Telosmoside A	CCC(C)C(=O)OC(C)C1(O)CCC2(O)C3CCC4CC(OC5CC(O)C(OC6CC(OC)C(OC7CC(OC)C(OC8CC(OC)C(OC9OC(C)C(OC%10OC(CO)C(O)C(O)C%10O)C(OC)C9O)C(C)O8)C(C)O7)C(C)O6)C(C)O5)CCC4(C)C3CC(OC(C)=O)C12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW841	Sweet	3	Thiophenesaccharine	O=C1NS(=O)(=O)c2cscc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW842	Sweet	3	Threonine	CC(O)C(N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW843	Sweet	3	trans-anethole	CC=Cc1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW844	Sweet	3	trans-cinnamaldehyde	O=CC=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW845	Sweet	3	Trehalose	OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW846	Sweet	3	Viboquercitol	OC1CC(O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW847	Sweet	3	Xylitol	OCC(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW848	Sweet	3	Xylobiose	OC1COC(OC2COC(O)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW849	Sweet	3	Xylose	OC1COC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW850	Sweet	3	(2r 4s)-monatin	N[C@H](C[C@@](O)(Cc1c[nH]c2ccccc12)C(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW851	Sweet	3	(2s 4r)-monatin	N[C@@H](C[C@](O)(Cc1c[nH]c2ccccc12)C(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW852	Sweet	3	(2s 4s)-monatin	NC(CC(O)(Cc1c[nH]c2ccccc12)C(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW853	Sweet	3	5-nitro-2-propoxyaniline	CCCOc1ccc([N+](=O)[O-])cc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW854	Sweet	3	advantame	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NCCCc1ccc(OC)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW855	Sweet	3	alitame_ver2	CC(NC(=O)C(N)CC(=O)O)C(=O)NC1C(C)(C)SC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW856	Sweet	3	alitame_ver3	C[C@H](NC(=O)[C@@H](N)CC(=O)O)C(=O)NC1C(C)(C)SC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW857	Sweet	3	alitame_ver4	C[C@H](NC(=O)[C@H](N)CC(=O)O)C(=O)NC1C(C)(C)SC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW858	Sweet	3	allitol	OC[C@@H](O)[C@@H](O)[C@@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW859	Sweet	3	alpha-d-mannose	OC[C@H]1O[C@H](O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW860	Sweet	3	aspartame	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW861	Sweet	3	beta-d-fructofuranose	OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW862	Sweet	3	cellobiose_ver1	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW863	Sweet	3	cellobiose_ver2	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW864	Sweet	3	cellobiose_ver4	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW865	Sweet	3	cellobiose_ver5	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW866	Sweet	3	cellobiose_ver6	OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)C1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW867	Sweet	3	cid102438594	COC(=O)[C@@](C)(Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW868	Sweet	3	cid13020135	COC(=O)C(Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW869	Sweet	3	cid15931060	COC(=O)[C@](C)(Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW870	Sweet	3	cid54374854	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)C(C)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW871	Sweet	3	cid67127145	COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O.COC(=O)[C@@H](N)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW872	Sweet	3	cid67439970	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O.N[C@@H](Cc1ccccc1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW873	Sweet	3	cid67439971	COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O.N[C@@H](Cc1ccccc1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW874	Sweet	3	cid67731268	COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O.NC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW875	Sweet	3	cid73353118	COC(=O)C(NC(=O)[C@@H](N)CC(=O)O)C(C)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW876	Sweet	3	cid88626909	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O.[Pb]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW877	Sweet	3	cristallose_ver1	O=C1N=S(=O)([O-])c2ccccc21.[Na+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW878	Sweet	3	cristallose_ver3	O=C1NS(=O)(=O)c2ccccc21.[Na+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW879	Sweet	3	cumarin	O=c1ccc2ccccc2o1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW880	Sweet	3	d-allose	OC[C@H]1OC(O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW881	Sweet	3	d-arabino-hexulose	OC[C@H]1OC(O)(CO)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW882	Sweet	3	d-arabinose_ver1	O=C[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW883	Sweet	3	d-asparagine	NC(=O)C[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW884	Sweet	3	d-aspartic acid	N[C@H](CC(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW885	Sweet	3	d-cysteine	N[C@H](CS)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW886	Sweet	3	dextrin	OC[C@H]1OC(O[C@H]2[C@H](O)[C@@H](O)C(O[C@H]3[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW887	Sweet	3	dextrose	O.OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW888	Sweet	3	d-galactose	OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW889	Sweet	3	d-glutamic acid	N[C@H](CCC(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW890	Sweet	3	d-glutamine	NC(=O)CC[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW891	Sweet	3	d-gulose	OC[C@H]1OC(O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW892	Sweet	3	d-histidine	N[C@H](Cc1cnc[nH]1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW893	Sweet	3	d-isoleucine	CC[C@@H](C)[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW894	Sweet	3	d-leucine	CC(C)C[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW895	Sweet	3	d-lysine	NCCCC[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW896	Sweet	3	d-mannitol	OC[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW897	Sweet	3	d-mannose	OC[C@H]1OC(O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW898	Sweet	3	d-methionine	CSCC[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW899	Sweet	3	d-phenylalanine	N[C@H](Cc1ccccc1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW900	Sweet	3	d-proline	O=C(O)[C@H]1CCCN1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW901	Sweet	3	d-ribose	OC1OC[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW902	Sweet	3	d-serine	N[C@H](CO)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW903	Sweet	3	d-tagatose	OCC1(O)OC[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW904	Sweet	3	d-threonine	C[C@H](O)[C@@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW905	Sweet	3	d-tryptophane	N[C@H](Cc1c[nH]c2ccccc12)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW906	Sweet	3	d-tyrosine	N[C@H](Cc1ccc(O)cc1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW907	Sweet	3	erythritol	OC[C@@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW908	Sweet	3	fructans	OC[C@H]1O[C@@](CO)(OC[C@H]2O[C@@](CO)(OC[C@H]3O[C@](O)(CO)[C@@H](O)[C@@H]3O)[C@@H](O)[C@@H]2O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW909	Sweet	3	fructose	OCC1(O)OC[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW910	Sweet	3	glycogen	OC[C@H]1O[C@H](OC[C@H]2O[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]3CO)[C@H](O)[C@@H](O)[C@@H]2O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW911	Sweet	3	glycyrrhizic acid_ver1	CC1(C)[C@@H](O[C@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW912	Sweet	3	glycyrrhizic acid_ver10	CC1(C)C(OC2OC(C(=O)O)C(O)C(O)C2OC2OC(C(=O)O)C(O)C(O)C2O)CC[C@@]2(C)C1CC[C@]1(C)C2C(=O)C=C2C3C[C@@](C)(C(=O)O)CC[C@]3(C)CC[C@]21C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW913	Sweet	3	glycyrrhizic acid_ver11	CC1(C)[C@@H](O[C@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)C2O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW914	Sweet	3	glycyrrhizic acid_ver12	CC1(C)C2CC[C@]3(C)[C@@H](C(=O)C=C4[C@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@]43C)[C@@]2(C)CC[C@@H]1O[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](C(=O)O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW915	Sweet	3	glycyrrhizic acid_ver13	CC1(C(=O)O)CC[C@]2(C)CC[C@]3(C)C(=CC(=O)C4[C@@]5(C)CC[C@H](O[C@H]6OC(C(=O)O)[C@@H](O)[C@H](O)[C@H]6O[C@@H]6OC(C(=O)O)[C@@H](O)[C@H](O)[C@H]6O)C(C)(C)C5CC[C@]43C)C2C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW916	Sweet	3	glycyrrhizic acid_ver2	CC1(C)C2CC[C@]3(C)[C@H](C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@]43C)[C@@]2(C)CC[C@@H]1O[C@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW917	Sweet	3	glycyrrhizic acid_ver4	CC1(C)C2CC[C@]3(C)[C@H](C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@]43C)[C@@]2(C)CC[C@@H]1O[C@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1OC1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW918	Sweet	3	glycyrrhizic acid_ver5	CC1(C)[C@@H](O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW919	Sweet	3	glycyrrhizic acid_ver6	CC1(C)[C@@H](OC2OC(C(=O)O)C(O)C(O)C2OC2OC(C(=O)O)C(O)C(O)C2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW920	Sweet	3	glycyrrhizic acid_ver7	CC1(C)[C@@H](O[C@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@@H]2O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@@H]2O)CC[C@@]2(C)[C@H]1CC[C@]1(C)[C@H]2C(=O)C=C2[C@H]3C[C@@](C)(C(=O)O)CC[C@]3(C)CC[C@]21C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW921	Sweet	3	glycyrrhizic acid_ver8	CC1(C)C(OC2OC(C(=O)O)C(O)C(O)C2OC2OC(C(=O)O)C(O)C(O)C2O)CC[C@@]2(C)C1CC[C@]1(C)[C@H]2C(=O)C=C2[C@H]3C[C@@](C)(C(=O)O)CC[C@]3(C)CC[C@]21C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW922	Sweet	3	glycyrrhizic acid_ver9	CC1(C)C2CC[C@]3(C)C(C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@]43C)[C@@]2(C)CC[C@@H]1O[C@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW923	Sweet	3	hernandulcin	CC(C)=CCC[C@](C)(O)[C@@H]1CCC(C)=CC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW924	Sweet	3	invertogen	OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O.OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW925	Sweet	3	isomalt_ver1	OC[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW926	Sweet	3	isomalt_ver2	OCC(O)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW927	Sweet	3	isomaltulose	OC[C@H]1O[C@H](OC[C@H]2OC(O)(CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW928	Sweet	3	lactitol	OC[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW929	Sweet	3	lactose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW930	Sweet	3	l-arabinose	OC1OC[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW931	Sweet	3	lead(ii) acetate_ver1	CC(=O)[O-].CC(=O)[O-].[Pb+2]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW932	Sweet	3	lead(ii) acetate_ver2	CC(=O)O.[Pb]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW933	Sweet	3	l-mannitol	OC[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW934	Sweet	3	l-mannopyranose	OC[C@@H]1OC(O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW935	Sweet	3	maltisorb	OC[C@@H](O)[C@@H](O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW936	Sweet	3	maltose_ver2	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW937	Sweet	3	maltose_ver3	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW938	Sweet	3	maltose_ver5	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW939	Sweet	3	maltose_ver6	OC[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@H]1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW940	Sweet	3	maltose_ver7	OC[C@@H]1O[C@@H](O[C@@H]2[C@@H](O)[C@H](O)[C@H](O)O[C@H]2CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW941	Sweet	3	maltose_ver8	OC[C@H]1OC(O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW942	Sweet	3	maltose_ver9	OC[C@@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW943	Sweet	3	mogroside iv_ver1	C[C@H](CC[C@@H](O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW944	Sweet	3	mogroside iv_ver2	CC(CCC(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)C1CCC2(C)C3CC=C4C(CCC(OC5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW945	Sweet	3	mogroside iv_ver3	CC(CC[C@@H](O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@H]1O[C@@H](CO)[C@H](O)[C@@H](O)[C@@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@H]3CC=C4[C@H](CC[C@H](O[C@@H]5O[C@H](CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW946	Sweet	3	mogroside iv_ver4	CC(CC[C@@H](O[C@@H]1O[C@@H](CO)[C@@H](O)[C@H](O)C1O[C@@H]1O[C@@H](CO)[C@@H](O)[C@H](O)C1O)C(C)(C)O)[C@@H]1CC[C@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5OC(CO[C@@H]6O[C@@H](CO)[C@@H](O)[C@H](O)C6O)[C@@H](O)[C@H](O)[C@@H]5O)C4(C)C)[C@@]3(C)C(O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW947	Sweet	3	mogroside iv_ver5	CC(CCC(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)C1CCC2(C)[C@H]3CC=C4[C@@H](CCC(OC5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(O)C5O)C4(C)C)C3(C)C(O)CC12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW948	Sweet	3	mogroside iv_ver6	C[C@H](CC[C@@H](O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@H]1O[C@@H](CO)[C@H](O)[C@@H](O)[C@@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW949	Sweet	3	neohesperidin dihydrochalcone	COc1ccc(CCC(=O)c2c(O)cc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O[C@@H]3O[C@@H](C)[C@H](O)[C@@H](O)[C@H]3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW950	Sweet	3	neomogroside	C[C@H](CC[C@@H](O[C@@H]1O[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW951	Sweet	3	neotame	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NCCC(C)(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW952	Sweet	3	pectin	O=C(O)[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW953	Sweet	3	perillartine_ver3	C=C(C)C1CC=C(/C=N\O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW954	Sweet	3	perillartine_ver4	C=C(C)[C@@H]1CC=C(/C=N\O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW955	Sweet	3	polydextrose	OC[C@H]1OC(OC[C@H]2O[C@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW956	Sweet	3	povidone	C=CN1CCCC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW957	Sweet	3	raffinose	OC[C@H]1O[C@H](OC[C@H]2O[C@H](O[C@]3(CO)O[C@H](CO)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW958	Sweet	3	rebaudioside e	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW959	Sweet	3	rebaudioside f	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1OC[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW960	Sweet	3	rebaudioside g	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW961	Sweet	3	rebaudioside h	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@@H](C)[C@H](O)[C@@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW962	Sweet	3	rebaudioside i	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW963	Sweet	3	rebaudioside j	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O[C@@H]4O[C@@H](C)[C@H](O)[C@@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW964	Sweet	3	rebaudioside m	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW965	Sweet	3	rebaudioside n	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4O[C@@H]4O[C@@H](C)[C@H](O)[C@@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW966	Sweet	3	rebaudioside o	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4O[C@@H]4O[C@@H](C)[C@H](O)[C@@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW967	Sweet	3	rubuside a	CC1=C2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC[C@H]1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW968	Sweet	3	rubuside b	CC1=C2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC[C@H]1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW969	Sweet	3	rubuside c	CC1=C2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@@H](O)[C@@](C)(CO)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC[C@H]1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW970	Sweet	3	rubuside d	CC1=C(C)[C@H]2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW971	Sweet	3	rubuside e	CC1=C(C)[C@H]2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW972	Sweet	3	rubuside f	C=C1[C@H]2C3=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CC[C@H]1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW973	Sweet	3	rubuside g	C[C@@H]1CC[C@]2(C(=O)O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)CC[C@]3(C)C(=C2[C@H]1C)C=C[C@@H]1[C@@]2(C)C[C@@H](O)[C@@H](O)C(C)(C)[C@@H]2CC[C@]13C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW974	Sweet	3	rubuside h	C[C@@H]1CC[C@]2(C(=O)O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)CC[C@]3(C)C(=C2[C@H]1C)C=C[C@@H]1[C@@]2(C)C[C@@H](O)[C@H](O)[C@@](C)(CO)[C@@H]2CC[C@]13C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW975	Sweet	3	rubuside j	C[C@@H]1CC[C@]2(C(=O)O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)CC[C@]3(C)C(=CC[C@@H]4[C@@]5(C)C[C@@H](O)[C@@H](O)[C@@](C)(C=O)[C@@H]5CC[C@]43C)[C@@H]2[C@]1(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW976	Sweet	3	saccharose	OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW977	Sweet	3	siamenoside i	C[C@H](CC[C@@H](O[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW978	Sweet	3	sorbitol	OC[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW979	Sweet	3	sorbose	OCC1(O)OC[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW980	Sweet	3	stabilite	c1ccc(NCCNc2ccccc2)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW981	Sweet	3	sucrose acetate isobutyrate	CC(=O)OC[C@H]1O[C@H](O[C@]2(COC(C)=O)O[C@H](COC(=O)C(C)C)[C@@H](OC(=O)C(C)C)[C@@H]2OC(=O)C(C)C)[C@H](OC(=O)C(C)C)[C@@H](OC(=O)C(C)C)[C@@H]1OC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW982	Sweet	3	trehalose	OC[C@H]1O[C@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW983	Sweet	3	vanillin	COc1cc(C=O)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW984	Sweet	3	xylitol	OC[C@@H](O)C(O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW985	Sweet	3	xylose	OC1OC[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW986	Sweet	3	zinc05224172	OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]2O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW987	Sweet	3	zinc05224179	OC[C@@H]1O[C@H](O[C@]2(CO)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW988	Sweet	3	(1-3H)-D-Glucopyranose	[3H]C1(O)O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW989	Sweet	3	(2R,3R,4S,5R,6S)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol	OC[C@@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW990	Sweet	3	4-O-(A-D-Galactopyranosyl)-D-galactose	OC[C@H]1O[C@H](O[C@@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW991	Sweet	3	4-O-beta-D-mannopyranosyl-D-glucopyranose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW992	Sweet	3	50-99-7	O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW993	Sweet	3	6381-91-5	O.O=C1[N-]S(=O)(=O)c2ccccc21.O=C1[N-]S(=O)(=O)c2ccccc21.[Ca+2]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW994	Sweet	3	87-81-0	O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW995	Sweet	3	AC1L2841	C=C1C[C@]23CCC4[C@](C)(CCC[C@@]4(C)C(=O)OC4OC(CO)C(O)C(O)C4O)C2CC[C@@]1(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW996	Sweet	3	AC1L57Q2	OCC(O)[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW997	Sweet	3	AC1LCVYD	OC[C@H]1O[C@@H](O)[C@@H](O)C(O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW998	Sweet	3	AC1LD39Z	OC[C@@H]1O[C@](CO)(O[C@@H]2O[C@H](CO)[C@H](O)[C@@H](O)[C@H]2O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW999	Sweet	3	AC1LD3A2	OC[C@H]1O[C@H](O[C@@H]2[C@@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1000	Sweet	3	AC1LD3A5	OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@H](O)[C@H](O)O[C@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1001	Sweet	3	AC1LD3A8	OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@H](O)[C@@H](O)O[C@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1002	Sweet	3	AC1LD3E6	OC[C@H]1O[C@H](O[C@@]2(CO)O[C@H](CO)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1003	Sweet	3	AC1MC0GT	OCC(O)C(O)C(O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1004	Sweet	3	AC1OFWFX	OC[C@@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1005	Sweet	3	AC1OFWG0	OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1006	Sweet	3	AC1OFWLF	OC[C@@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1007	Sweet	3	AC1OGIWH	OC[C@@H](O)[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1008	Sweet	3	AC1OGIWN	OC[C@@H](O)[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1009	Sweet	3	AC1OGIWT	OC[C@@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1010	Sweet	3	adenosine 5'-monophosphate	Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1011	Sweet	3	Aldohexose	O=CC(O)C(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1012	Sweet	3	ALPHA-D-(+)-TALOSE	OC[C@H]1O[C@H](O)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1013	Sweet	3	alpha-D-allopyranose	OC[C@H]1O[C@H](O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1014	Sweet	3	Alpha-D-Altropyranose	OC[C@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1015	Sweet	3	alpha-D-galactose	OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1016	Sweet	3	alpha-D-gulopyranose	OC[C@H]1O[C@H](O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1017	Sweet	3	alpha-D-idopyranose	OC[C@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1018	Sweet	3	alpha-D-Lactose monohydrate	O.OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1019	Sweet	3	alpha-L-allopyranose	OC[C@@H]1O[C@@H](O)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1020	Sweet	3	alpha-L-galactose	OC[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1021	Sweet	3	alpha-L-glucopyranose	OC[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1022	Sweet	3	alpha-L-gulose	OC[C@@H]1O[C@@H](O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1023	Sweet	3	alpha-L-idopyranose	OC[C@@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1024	Sweet	3	alpha-L-mannopyranose	OC[C@@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1025	Sweet	3	alpha-mannobiose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@H](O)[C@@H](O)O[C@@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1026	Sweet	3	beta-D-allose	OC[C@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1027	Sweet	3	beta-D-altropyranose	OC[C@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1028	Sweet	3	beta-D-galactose	OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1029	Sweet	3	beta-D-Galp-(1->4)-alpha-D-Galp	OC[C@H]1O[C@@H](O[C@@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1030	Sweet	3	beta-D-glucose	OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1031	Sweet	3	beta-D-gulopyranose	OC[C@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1032	Sweet	3	beta-D-idopyranose	OC[C@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1033	Sweet	3	beta-D-Mannose	OC[C@H]1O[C@@H](O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1034	Sweet	3	beta-d-talopyranose	OC[C@H]1O[C@@H](O)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1035	Sweet	3	Beta-L-(-)-Allose	OC[C@@H]1O[C@H](O)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1036	Sweet	3	beta-L-altrose	OC[C@@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1037	Sweet	3	beta-L-galactopyranose	OC[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1038	Sweet	3	beta-L-glucopyranose	OC[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1039	Sweet	3	beta-L-gulose	OC[C@@H]1O[C@H](O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1040	Sweet	3	beta-L-idopyranose	OC[C@@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1041	Sweet	3	beta-L-mannopyranose	OC[C@@H]1O[C@H](O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1042	Sweet	3	beta-l-talopyranose	OC[C@@H]1O[C@H](O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1043	Sweet	3	Calcium saccharin	O=S1(=O)N=C([O-])c2ccccc21.O=S1(=O)N=C([O-])c2ccccc21.[Ca+2]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1044	Sweet	3	CHEBI:134464	CC[C@H]1O[C@H](O[C@]2(CO)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1045	Sweet	3	CHEMBL430341	C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@@H]2CC[C@]1(O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1046	Sweet	3	D-(-)-Fructose	O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1047	Sweet	3	D,D-Aspartame	COC(=O)[C@@H](Cc1ccccc1)NC(=O)[C@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1048	Sweet	3	D,L-Aspartame	COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1049	Sweet	3	D-Altrose	OC[C@H]1OC(O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1050	Sweet	3	D-Gal-(1->4)-beta-D-Glc	OC[C@H]1OC(O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1051	Sweet	3	D-Glucosyl-D-mannose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1052	Sweet	3	D-Iditol	OC[C@@H](O)[C@H](O)[C@@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1053	Sweet	3	D-Idose	OC[C@H]1OC(O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1054	Sweet	3	D-Talopyranose	OC[C@H]1OC(O)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1055	Sweet	3	Gal(beta1-4)Gal	OC[C@H]1O[C@@H](O[C@@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1056	Sweet	3	Galactobiose	OC[C@H]1O[C@@H](O[C@@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1057	Sweet	3	Galalphal-4Galbeta	OC[C@H]1O[C@H](O[C@@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1058	Sweet	3	INVERT SUGAR	O=C(CO)C(O)C(O)C(O)CO.O=CC(O)C(O)C(O)C(O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1059	Sweet	3	Lactitolum [INN-Latin]	OC[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)C(O)[C@H]1O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1060	Sweet	3	lactose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1061	Sweet	3	Lactulitol	OC[C@@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1062	Sweet	3	L-Altropyranose	OC[C@@H]1OC(O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1063	Sweet	3	L-galactopyranose	OC[C@@H]1OC(O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1064	Sweet	3	L-glucopyranose	OC[C@@H]1OC(O)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1065	Sweet	3	L-Glucose	O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1066	Sweet	3	L-gulopyranose	OC[C@@H]1OC(O)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1067	Sweet	3	L-Iditol	OC[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1068	Sweet	3	L-Idopyranose	OC[C@@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1069	Sweet	3	L-Sorbitol	OC[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1070	Sweet	3	L-Talitol	OC[C@H](O)[C@H](O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1071	Sweet	3	L-talopyranose	OC[C@@H]1OC(O)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1072	Sweet	3	Mannobiose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@H](O)[C@H](O)O[C@@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1073	Sweet	3		O=S(=O)(O)NC1CCCCC1.[Ca]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1074	Sweet	3		OC[C@H](O)C(O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1075	Sweet	3		[2H][C@]1(O)[C@H]([18OH])[C@@H](O)C(O)O[C@@H]1CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1076	Sweet	3		OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)C(O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1077	Sweet	3		OCC(O)[C@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1078	Sweet	3		OC[C@@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1079	Sweet	3		OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1080	Sweet	3		OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1081	Sweet	3		OC[C@@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1082	Sweet	3		OC[C@@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1083	Sweet	3		OC[C@@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1084	Sweet	3		OC[C@@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1085	Sweet	3		OC[C@@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1086	Sweet	3		OC[C@@H]1O[C@@H](O[C@H]2[C@@H](O)[C@@H](O)[C@H](O)O[C@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1087	Sweet	3		OC[C@H]1O[C@H](O)[C@@H](O)[C@@H](O)C1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1088	Sweet	3		CC1=CC(=O)NS(=O)(=O)O1.COC(=O)[C@@H](Cc1ccccc1)NC(=O)[C@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1089	Sweet	3	Osladin	C[C@@H]1O[C@@H](O[C@H]2O[C@@H]([C@@H](C)C3CC[C@@H]4[C@H]5CC(=O)[C@@H]6C[C@H](O[C@@H]7O[C@H](CO)[C@@H](O)[C@H](O)[C@H]7O[C@@H]7O[C@@H](C)[C@H](O)[C@@H](O)[C@H]7O)CC[C@]6(C)[C@@H]5CC[C@]34C)CC[C@@H]2C)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1090	Sweet	3	Oxime V	COCC1=CCC(/C=N/O)=CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1091	Sweet	3	Phyllodulcin	COc1ccc([C@H]2Cc3cccc(O)c3C(=O)O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1092	Sweet	3	POTASSIUM CYCLAMATE	O=S(=O)([O-])NC1CCCCC1.[K+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1093	Sweet	3	SACCHARIN SODIUM	O=C1NS(=O)(=O)c2ccccc21.[Na]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1094	Sweet	3	SCHEMBL13657753	OCC1O[C@@H](O[C@H]2C(O)C(O)[C@H](O)O[C@H]2CO)C(O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1095	Sweet	3	SCHEMBL16349810	OCC1O[C@H](O)[C@@H](O)[C@@H](O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1096	Sweet	3	SCHEMBL4176008	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1097	Sweet	3	ST51037207	O=S(=O)(O)NC1CCCCC1.[Na]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1098	Sweet	3	Sucromat Pulver	O.O.O=C1[N-]S(=O)(=O)c2ccccc21.[Na+]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1099	Sweet	3	Triphenylformazan	c1ccc(N=N/C(=N\Nc2ccccc2)c2ccccc2)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1100	Sweet	3	UNII-83860AQE03	COC(=O)[C@@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1101	Sweet	3	WURCS=1.0/2,1/[12112h|1,5][h1221h]1+1,2+4	OC[C@@H](O)[C@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1102	Sweet	3	ZINC3830982	OC[C@@H]1O[C@H](O)[C@H](O)[C@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1103	Sweet	3	ZINC3830983	OC[C@@H]1O[C@@H](O[C@H]2[C@@H](O)[C@@H](O)[C@@H](O)O[C@H]2CO)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1104	Sweet	3	ZINC3830984	OC[C@@H]1O[C@H](O)[C@H](O)[C@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1105	Sweet	3	ZINC3830985	OC[C@@H]1O[C@@H](O[C@H]2[C@@H](O)[C@@H](O)[C@@H](O)O[C@H]2CO)[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1106	Sweet	3	ZINC4261771	OC[C@@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1107	Sweet	3	ZINC4261772	OC[C@@H]1O[C@@H](O[C@H]2[C@@H](O)[C@@H](O)[C@H](O)O[C@H]2CO)[C@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1108	Sweet	3	ZINC5222464	OC[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@H]1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1109	Sweet	3	ZINC5226277	OC[C@@H](O)[C@H](O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1110	Sweet	3	1p-4p-2Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CO)C(Cl)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1111	Sweet	3	1p-4p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1112	Sweet	3	1p-6p-2Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1113	Sweet	3	1p-Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1114	Sweet	3	3-(aminocarbonyl)-2_4_6-tribromobenzenepropanoic_acid	NC(=O)c1c(Br)cc(Br)c(CCC(=O)O)c1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1115	Sweet	3	4-1p-2Cl-sucrose	OCC1O[C@@](CCl)(OC2OC(CO)C(Cl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1116	Sweet	3	4-1p-4p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CO)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1117	Sweet	3	4-1p-4p-6p-4Br-sucrose	OCC1OC(O[C@]2(CBr)OC(CBr)C(Br)C2O)C(O)C(O)C1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1118	Sweet	3	4-1p-4p-6p-4Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1119	Sweet	3	4-1p-6p-3Br-sucrose	OCC1OC(O[C@]2(CBr)OC(CBr)C(O)C2O)C(O)C(O)C1Br				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1120	Sweet	3	4-1p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(O)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1121	Sweet	3	4-1p-6p-3F-sucrose	OCC1OC(O[C@]2(CF)OC(CF)C(O)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1122	Sweet	3	4-1p-6p-3I-sucrose	OCC1OC(O[C@]2(CI)OC(CI)C(O)C2O)C(O)C(O)C1I				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1123	Sweet	3	4-4p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CO)OC(CCl)C(Cl)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1124	Sweet	3	4-6-1p-6p-4Cl-sucrose	OC1C(O[C@]2(CCl)OC(CCl)C(O)C2O)OC(CCl)C(Cl)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1125	Sweet	3	4beta_10alpha-dimethyl-1_2_3_4_5_10-hexahydrofluorene-4alpha_6alpha-dicarboxylic_acid	C[C@@]12CCC[C@](C)(C(=O)O)[C@H]1[C@](O)(C(=O)O)c1ccccc12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1126	Sweet	3	4-Cl-sucrose	OCC1O[C@@](CO)(OC2OC(CO)C(Cl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1127	Sweet	3	4-F-1p-4p-6p-3Br-sucrose	OCC1OC(O[C@]2(CBr)OC(CBr)C(Br)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1128	Sweet	3	4-F-1p-4p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(Cl)C2O)C(O)C(O)C1F				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1129	Sweet	3	4-galactosyl-kojibiose	OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1130	Sweet	3	4-O-n-propyl_glycosides_DHC	CCCOc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3O[C@H]3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1131	Sweet	3	4p-Br-4-1p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(Br)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1132	Sweet	3	4p-F-4-1p-6p-3Cl-sucrose	OCC1OC(O[C@]2(CCl)OC(CCl)C(F)C2O)C(O)C(O)C1Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1133	Sweet	3	6-1p-6p-3Cl-sucrose	OC1C(CCl)OC(O[C@]2(CCl)OC(CCl)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1134	Sweet	3	6-chloro-tryptophan	NC(Cc1c[nH]c2cccc(Cl)c12)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1135	Sweet	3	6p-Cl-sucrose	OCC1OC(O[C@]2(CO)OC(CCl)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1136	Sweet	3	abrusoside_B	COC(=O)C1O[C@H](OC2CC[C@]34C[C@@]35CC[C@@]3(C)[C@@H](C(C)[C@H]6CC=C(C)C(=O)O6)CC[C@@]3(C)[C@H]5CC[C@H]4[C@@]2(C)C(=O)O)C(O[C@H]2OC(CO)C(O)C(O)C2O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1137	Sweet	3	abrusoside_C	CC1=CC[C@H](C(C)[C@H]2CC[C@@]3(C)[C@H]4CC[C@@H]5[C@@]6(CCC(O[C@H]7OC(CO)C(O)C(O)C7O[C@H]7OC(CO)C(O)C(O)C7O)[C@]5(C)C(=O)O)C[C@]46CC[C@@]23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1138	Sweet	3	abrusoside_D	CC1=CC[C@H](C(C)[C@H]2CC[C@@]3(C)[C@H]4CC[C@@H]5[C@@]6(CCC(O[C@H]7OC(C(=O)O)C(O)C(O)C7O[C@H]7OC(CO)C(O)C(O)C7O)[C@]5(C)C(=O)O)C[C@]46CC[C@@]23C)OC1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1139	Sweet	3	albiziasaponin_B	CC1(C)CC2C3=CCC4[C@@]5(C)CCC(OC6OC(COC7OCC(O)C(O)C7O)C(O)C(O)C6OC6OC(CO)C(O)C(O)C6O)C(C)(C)C5CC[C@@]4(C)[C@@]3(C)CC(O)[C@]23CC1OC3=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1140	Sweet	3	alpha-D-Psicofuranose	OC[C@H]1O[C@@](O)(CO)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1141	Sweet	3	alpha-D-Tagatopyranose	OC[C@]1(O)OC[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1142	Sweet	3	alpha-L-Arabinopyranose	O[C@@H]1[C@@H](O)[C@@H](O)CO[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1143	Sweet	3	alpha-L-Rhamnopyranose	C[C@@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1144	Sweet	3	alpha-L-Sorbopyranose	OC[C@@]1(O)OC[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1145	Sweet	3	arabitol	OC[C@@H](O)C(O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1146	Sweet	3	asp_215	CCOC(=O)C(NC(=O)C(N)CC(=O)O)C(=O)OC(=O)OC1CC2CC[C@]1(C)C2(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1147	Sweet	3	baiyunoside	CC1=C(CCc2ccoc2)[C@]2(C)CCC(O[C@@H]3OC(CO)C(O)C(O)C3O[C@@H]3OCC(O)C(O)C3O)C(C)(C)[C@H]2CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1148	Sweet	3	bernardame	Cc1cccc(CN/C(=N\c2ccc(C#N)cc2)NCC(=O)O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1149	Sweet	3	beta-D-Fructopyranose	OC[C@@]1(O)OC[C@@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1150	Sweet	3	beta-D-Xylofuranose	OC[C@H]1O[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1151	Sweet	3	beta-L-Fucopyranose	C[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1152	Sweet	3	carrelame	O=C(O)C/N=C(/Nc1cc(Cl)cc(Cl)c1)NC(c1ccccc1)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1153	Sweet	3	cyclocarioside_A	CC(=O)OCC1OC(OC2CC[C@@]3(C)C(CC[C@]4(C)C3CC(OC3OC(C)C(O)C(O)C3O)C3C([C@@]5(C)CCC(C(C)(C)O)O5)CC[C@@]34C)C2(C)C)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1154	Sweet	3	dulcoside_A	C=C1C[C@@]23CCC4[C@@](C)(CCC[C@@]4(C)C(=O)OC4OC(CO)C(O)C(O)C4O)C2CC[C@@]1(OC1OC(CO)C(O)C(O)C1OC1OC(C)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1155	Sweet	3	galactitol	OC[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1156	Sweet	3	galactose	O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1157	Sweet	3	gaudichaudioside_A	C/C(=C\CO)CCC1=C(C=O)CC(OC2OCC(O)C(O)C2O)C2[C@@](C)(CO)CCC[C@@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1158	Sweet	3	glycyrrhizin	CC1(C)C(O[C@@H]2OC(C(=O)O)C(O)C(O)C2O[C@@H]2OC(C(=O)O)C(O)C(O)C2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@@]5(C)CC[C@]4(C)[C@@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1159	Sweet	3	glycyrrhizinate_2	CC1(C)[C@@H](O[C@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O[C@@H]2C[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1160	Sweet	3	hematoxylin	Oc1cc2c(cc1O)[C@@H]1c3ccc(O)c(O)c3OC[C@@]1(O)C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1161	Sweet	3	homoeohesperidin_DHC	CCOc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3O[C@H]3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1162	Sweet	3	isomogroside_V	C[C@H](CCC(O[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O[C@H]1O[C@@H](CO)[C@H](O)[C@@H](O)[C@@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5OC(CO[C@@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1163	Sweet	3	isovanillic_1	COc1ccc(C2COc3ccccc3C2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1164	Sweet	3	isovanillic_10	COc1ccc(C2CCc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1165	Sweet	3	isovanillic_11	COc1ccc(C2SCc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1166	Sweet	3	isovanillic_12	COc1ccc(C2CSc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1167	Sweet	3	isovanillic_15	Oc1ccc(C2OCc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1168	Sweet	3	isovanillic_16	Oc1cccc(C2OCc3ccccc3S2)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1169	Sweet	3	isovanillic_19	COc1ccc(C2CSc3cc(O)ccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1170	Sweet	3	isovanillic_2	COc1ccc(C2Cc3ccccc3CO2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1171	Sweet	3	isovanillic_22	COc1ccc(C2Sc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1172	Sweet	3	isovanillic_23	COc1ccc(C2Oc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1173	Sweet	3	isovanillic_24	Oc1cc2c(cc1O)C1c3ccc(O)c(O)c3OC[C@@]1(O)O2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1174	Sweet	3	isovanillic_25	COc1ccc2c(c1)O[C@]1(O)COc3ccccc3C21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1175	Sweet	3	isovanillic_26	COc1cc2c(cc1O)C1CC[C@]3(C)CCCC3C1CC2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1176	Sweet	3	isovanillic_3	COc1ccc(C2CCc3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1177	Sweet	3	isovanillic_4	COc1ccc(C2COc3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1178	Sweet	3	isovanillic_6	COc1ccc(C2Oc3ccccc3CS2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1179	Sweet	3	isovanillic_7	COc1ccc(C2CSc3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1180	Sweet	3	isovanillic_9	COc1ccc(C2COc3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1181	Sweet	3	kojibiose	OC[C@H]1O[C@H](O[C@@H]2[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1182	Sweet	3	lactulose	OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1183	Sweet	3	lactulosucrose	OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@@](CO)(O[C@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1184	Sweet	3	leucrose	OC[C@H]1O[C@H](O[C@@H]2CO[C@](O)(CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1185	Sweet	3	liquiritin	O=C1CC(c2ccc(OC3OC(CO)C(O)C(O)C3O)cc2)Oc2cc(O)ccc21				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1186	Sweet	3	lugduname	N#Cc1ccc(N/C(=N/Cc2cccc3c2OCO3)NCC(=O)O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1187	Sweet	3	maltulose	OC[C@H]1O[C@H](O[C@@H]2[C@H](O)CO[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1188	Sweet	3	mogroside_II	CC(CCC(OC1OC(CO)C(O)C(O)C1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@@H]3CC=C4[C@H](CCC(O[C@H]5OC(CO)C(O)C(O)C5O)C4(C)C)[C@]3(C)C(O)C[C@@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1189	Sweet	3	monatine	N[C@@H](C[C@@](O)(CC1=NCc2ccccc21)C(=O)O)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1190	Sweet	3	neoeriocitrin_DHC	CC1O[C@H](OC2C(Oc3cc(O)c(C(=O)CCc4ccc(O)c(O)c4)c(O)c3)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1191	Sweet	3	neohesperidin_DHC	COc1ccc(CCC(=O)c2c(O)cc(OC3OC(CO)C(O)C(O)C3O[C@H]3OC(C)C(O)C(O)C3O)cc2O)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1192	Sweet	3	osladin	CC1CCC(C(C)C2CCC3C4CC(=O)C5CC(OC6OC(CO)C(O)C(O)C6OC6OC(C)C(O)C(O)C6O)CC[C@]5(C)C4CC[C@@]23C)OC1OC1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1193	Sweet	3	Periandrin_I	CC1(C)C(O[C@@H]2OC(C(=O)O)C(O)C(O)C2O[C@@H]2OC(C(=O)O)C(O)C(O)C2O)CC[C@]2(C=O)[C@H]3CC[C@@H]4C5=C[C@@](C)(C(=O)O)CC[C@@]5(C)CC[C@]4(C)[C@@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1194	Sweet	3	Periandrin_II	CC1(C)C(O[C@@H]2OC(C(=O)O)C(O)C(O)C2O[C@@H]2OC(C(=O)O)C(O)C(O)C2O)CC[C@]2(C=O)[C@H]3CC=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@@]5(C)CC[C@]4(C)[C@@]3(C)CC[C@@H]12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1195	Sweet	3	Periandrin_III	CC1(C)C(OC2OC(C(=O)O)C(O)C(O)C2OC2OC(C(=O)O)C(O)C(O)C2O)CC[C@@]2(CO)C1CC[C@]1(C)C2CCC2C3=C[C@](C)(C(=O)O)CC[C@]3(C)CC[C@@]21C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1196	Sweet	3	Periandrin_IV	CC1(C)C(OC2OC(C(=O)O)C(O)C(O)C2OC2OC(C(=O)O)C(O)C(O)C2O)CC[C@@]2(CO)C1CC[C@]1(C)C2CC=C2C3C[C@](C)(C(=O)O)CC[C@]3(C)CC[C@@]21C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1197	Sweet	3	phyllodulcin_1	COc1ccc(C2Cc3cccc(O)c3C(=O)O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1198	Sweet	3	phyllodulcin_2	COc1ccc(C2Cc3ccccc3C(=O)O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1199	Sweet	3	phyllodulcin_4	COc1ccc(C2CC(=O)c3c(O)cccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1200	Sweet	3	phyllodulcin_5	CCOc1ccc(C2CC(=O)c3c(O)cccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1201	Sweet	3	phyllodulcin_6	COc1ccc(C2OC(=O)c3ccccc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1202	Sweet	3	phyllodulcin_7	COc1ccc(C2OC(=O)c3ccccc3S2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1203	Sweet	3	polypodoside_A	CC1CC[C@H](C(C)[C@H]2CC[C@@H]3C4=CC(=O)[C@H]5CC(O[C@H]6OC(CO)C(O)C(O)C6O[C@H]6OC(C)C(O)C(O)C6O)CC[C@]5(C)[C@@H]4CC[C@]32C)OC1O[C@H]1OC(C)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1204	Sweet	3	psicose	OC[C@]1(O)OCC(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1205	Sweet	3	pterocaryoside_A	C=C(C)C1CC[C@]2(C)[C@H](CC(O[C@@H]3OC(C)C(O)C(O)C3O)[C@H]3[C@H]([C@](C)(O)C/C=C/C(C)(C)O)CC[C@]32C)[C@]1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1206	Sweet	3	pterocaryoside_B	C=C(C)C1CC[C@]2(C)[C@@H](CC(O[C@@H]3OCC(O)C(O)C3O)[C@H]3[C@@H]([C@@](C)(O)C/C=C/C(C)(C)O)CC[C@@]32C)[C@]1(C)CCC(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1207	Sweet	3	raffinose	OCC1OC(OCC2OC(O[C@]3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1208	Sweet	3	rebaudioside_B	C=C1C[C@]23CC[C@H]4[C@@](C)(CCC[C@]4(C)C(=O)O)[C@H]2CC[C@]1(O[C@@H]1OC(CO)C(O)C(O[C@H]2OC(CO)C(O)C(O)C2O)C1O[C@H]1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1209	Sweet	3	rebaudioside_E	C=C1C[C@@]23CCC4[C@@](C)(CCC[C@]4(C)C(=O)OC4OC(CO)C(O)C(O)C4OC4OC(CO)C(O)C(O)C4O)C2CC[C@]1(OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1210	Sweet	3	ribose	O=C[C@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1211	Sweet	3	rubusoside	C=C1C[C@@]23CC[C@@H]4[C@@](C)(CCC[C@]4(C)C(=O)OC4OC(CO)C(O)C(O)C4O)[C@@H]2CC[C@@]1(O[C@@H]1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1212	Sweet	3	selligueain_A	Oc1ccc(C2Oc3c(c(O)cc(O)c3C3c4c(O)cc5c(c4OC(c4ccc(O)cc4)C3O)[C@@H]3c4c(O)cc(O)cc4O[C@@](c4ccc(O)cc4)(O5)[C@H]3O)CC2O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1213	Sweet	3	siamenoside_I	C[C@H](CC[C@@H](O[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(C)(C)O)[C@H]1CC[C@@]2(C)[C@H]3CC=C4[C@@H](CC[C@H](O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)C4(C)C)[C@]3(C)[C@H](O)C[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1214	Sweet	3	sorbose	O=C(CO)[C@H](O)[C@@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1215	Sweet	3	stachyose	OCC1OC(OCC2OC(OCC3OC(O[C@]4(CO)OC(CO)C(O)C4O)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1216	Sweet	3	steviolbioside	C=C1C[C@]23CC[C@@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O)[C@@H]2CC[C@@]1(O[C@H]1OC(CO)C(O)C(O)C1O[C@@H]1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1217	Sweet	3	stevioside	C=C1C[C@@]23CC[C@@H]4[C@@](C)(CCC[C@]4(C)C(=O)OC4OC(CO)C(O)C(O)C4O)[C@H]2CC[C@@]1(O[C@@H]1OC(CO)C(O)C(O)C1O[C@H]1OC(CO)C(O)C(O)C1O)C3				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1218	Sweet	3	sucrononic_acid	N#Cc1ccc(/N=C(\NCC(=O)O)NC2CCCCCCCC2)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1219	Sweet	3	sucrose	OCC1OC(O[C@]2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1220	Sweet	3	taxifolin_3-acetate	CC(=O)OC1C(=O)c2c(O)cc(O)cc2OC1c1ccc(O)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1221	Sweet	3	telosmoside_A15	CC[C@@H](C)C(=O)O[C@@H](C)[C@]1(O)CC[C@]2(O)[C@@H]3CC[C@H]4C[C@@H](O[C@@H]5C[C@H](O)[C@H](O[C@H]6C[C@H](OC)[C@H](O[C@H]7C[C@@H](OC)[C@H](O[C@H]8C[C@@H](OC)[C@H](O[C@@H]9O[C@H](C)[C@@H](O[C@@H]%10O[C@H](CO)[C@@H](O)[C@H](O)[C@H]%10O)[C@H](OC)[C@H]9O)[C@@H](C)O8)[C@@H](C)O7)[C@@H](C)O6)[C@@H](C)O5)CC[C@]4(C)[C@H]3C[C@@H](OC(C)=O)[C@]12C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1222	Sweet	3	trans-anethole	C/C=C/c1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1223	Sweet	3	trans-cinnamaldehyde	O=C/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1224	Sweet	3	trehalose	OCC1OC(O[C@H]2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1225	Sweet	3	trehalulose	O=C(CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@@H](O)[C@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1226	Sweet	3	tryptophan	NC(Cc1c[nH]c2ccccc12)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1227	Sweet	3	turanose	OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@H](O)CO[C@]2(O)CO)[C@H](O)[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1228	Sweet	3	xylose	O=C[C@H](O)[C@@H](O)[C@H](O)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1229	Sweet	3	(-)-Carvone	C=C(C)[C@@H]1CC=C(C)C(=O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1230	Sweet	3	(+)-Fenchone	CC1(C)C(=O)[C@@]2(C)CC[C@@H]1C2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1231	Sweet	3	(2Z)-2-ethylidenehexanal	C/C=C(\C=O)CCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1232	Sweet	3	(E)-2-Decenoic acid	CCCCCCC/C=C/C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1233	Sweet	3	(Z)-1-Methoxyhex-3-ene	CC/C=C\CCOC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1234	Sweet	3	.alpha.-Damascone	C=CCC(=O)C1C(C)=CCCC1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1235	Sweet	3	1-(2-hydroxy-4-isobutoxyphenyl)-3-(2-pyridyl)propan-1-one	CC(C)COc1ccc(C(=O)CCc2ccccn2)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1236	Sweet	3	1-(2-hydroxy-4-methoxyphenyl)-3-(pyridin-2-yl)propan-1-one	COc1ccc(C(=O)CCc2ccccn2)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1237	Sweet	3	1-(Methylthio)-2-butanone	CCC(=O)CSC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1238	Sweet	3	1,3-Dimethylbutyl acetate	CC(=O)OC(C)CC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1239	Sweet	3	1,3-Dioxolane, 2-[(1Z)-2-phenylethenyl]-	C(=C\C1OCCO1)\c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1240	Sweet	3	1,3-DITHIOLANE	C1CSCS1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1241	Sweet	3	1033366-59-4	Cc1sc2nc(=O)[nH]c(N)c2c1C.Cl				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1242	Sweet	3	103-56-0	CCC(=O)OCC=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1243	Sweet	3	103-61-7	CCCC(=O)OCC=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1244	Sweet	3	104-27-8	CCC(=O)/C=C/c1ccc(OC)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1245	Sweet	3	14576-08-0	COC(C)(C)C1CC=C(C)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1246	Sweet	3	1504-74-1	COc1ccccc1C=CC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1247	Sweet	3	1617-23-8	CC=CC(C)C(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1248	Sweet	3	18031-40-8	C=C(C)[C@@H]1CC=C(C=O)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1249	Sweet	3	1-Phenyl-2-propanol	CC(O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1250	Sweet	3	1-phenylhexan-2-ol	CCCCC(O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1251	Sweet	3	2,2,3-Trimethylcyclopentaneethanol	CC1CCC(CCO)C1(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1252	Sweet	3	2,3-HEPTANEDIONE	CCCCC(=O)C(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1253	Sweet	3	2,4,6-Triisobutyl-1,3,5-trioxane	CC(C)CC1OC(CC(C)C)OC(CC(C)C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1254	Sweet	3	2,6-DIMETHYLNAPHTHALENE	Cc1ccc2cc(C)ccc2c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1255	Sweet	3	2,6-DIMETHYLPHENOL	Cc1cccc(C)c1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1256	Sweet	3	211241-68-8	CC1=CCCC(C)(C)C1C=CC(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1257	Sweet	3	27538-09-6	CCC1=C(O)C(=O)C(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1258	Sweet	3	2-Acetyl-3-methylthiophene	CC(=O)c1sccc1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1259	Sweet	3	2-Acetyl-5-methylthiophene	CC(=O)c1ccc(C)s1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1260	Sweet	3	2-Acetylbenzothiophene	CC(=O)c1cc2ccccc2s1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1261	Sweet	3	2-Acetylfuran	CC(=O)c1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1262	Sweet	3	2-Acetylnaphthalene	CC(=O)c1ccc2ccccc2c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1263	Sweet	3	2-ACETYLPYRROLE	CC(=O)c1ccc[nH]1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1264	Sweet	3	2-Benzylideneoctanal	CCCCCCC(C=O)=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1265	Sweet	3	2-ETHYL-3,5-DIMETHYLPYRAZINE	CCc1ncc(C)nc1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1266	Sweet	3	2-Ethylhexan-1-ol	CCCCC(CC)CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1267	Sweet	3	2-Hexen-1-ol, (2Z)-	CCCC=CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1268	Sweet	3	2-Hexyl-4-acetoxytetrahydrofuran	CCCCCCC1CC(OC(C)=O)CO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1269	Sweet	3	2-Methoxy-4-(4-methyl-1,3-dioxolan-2-yl)phenol	COc1cc(C2OCC(C)O2)ccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1270	Sweet	3	2-Methylallyl butyrate	C=C(C)COC(=O)CCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1271	Sweet	3	2-Methylpent-2-enal	CCC=C(C)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1272	Sweet	3	2-methylpropyl but-2-enoate	CC=CC(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1273	Sweet	3	2-Phenylethyl propionate	CCC(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1274	Sweet	3	2-Pyrazinylmethanol	OCc1cnccn1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1275	Sweet	3	2-UNDECANOL	CCCCCCCCCC(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1276	Sweet	3	3-(4-methoxyphenyl)prop-2-enal	COc1ccc(C=CC=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1277	Sweet	3	3,4-DIMETHYLPHENOL	Cc1ccc(O)cc1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1278	Sweet	3	3,7-Dimethyloctane-1,7-diol	CC(CCO)CCCC(C)(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1279	Sweet	3	3184-13-2	Cl.NCCC[C@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1280	Sweet	3	34451-19-9	CCCCOC(=O)[C@H](C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1281	Sweet	3	3615-41-6	C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1282	Sweet	3	36267-74-0	Cc1ncc2c(n1)COC2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1283	Sweet	3	3-Acetyl-2,4-dimethylpyrrole	CC(=O)c1c(C)c[nH]c1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1284	Sweet	3	3-Acetyl-2,5-dimethylthiophene	CC(=O)c1cc(C)sc1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1285	Sweet	3	3-Buten-2-ol, 4-phenyl-, (3Z)-	CC(O)/C=C\c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1286	Sweet	3	3-Methylbutyl cinnamate	CC(C)CCOC(=O)C=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1287	Sweet	3	3-methylthiopropanol	CSCCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1288	Sweet	3	3-Octanol, 3,6-dimethyl-	CCC(C)CCC(C)(O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1289	Sweet	3	3-phenylprop-2-en-1-yl acetate	CC(=O)OCC=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1290	Sweet	3	4,7-dimethylocta-1,6-dien-3-yl 3-methylbutanoate	C=CC(OC(=O)CC(C)C)C(C)CC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1291	Sweet	3	41496-43-9	Cc1ccc(CC(C)C=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1292	Sweet	3	4-Methyl-1-phenylpentan-2-one	CC(C)CC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1293	Sweet	3	4-Methyl-2-(1-methyl-1-butenyl)-1,3-dioxolane	CCC=C(C)C1OCC(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1294	Sweet	3	4-Methyl-2-phenyl-2-pentenal	CC(C)/C=C(\C=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1295	Sweet	3	4-Oxoisophorone	CC1=CC(=O)CC(C)(C)C1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1296	Sweet	3	4-Penten-1-yl acetate	C=CCCCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1297	Sweet	3	5-Hydroxy-8-undecenoic acid delta-lactone	CC/C=C\CCC1CCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1298	Sweet	3	6-Methyl-3,5-heptadienone-2	CC(=O)C=CC=C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1299	Sweet	3	6-O-alpha-D-Glucopyranosyl-D-fructose	O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1300	Sweet	3	7,3'-Dihydroxy-4'-methoxyflavan	COc1ccc(C2CCc3ccc(O)cc3O2)cc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1301	Sweet	3	7774-79-0	CC(=O)CCc1ccc(C)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1302	Sweet	3	94-86-0	CC=Cc1ccc(OCC)c(O)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1303	Sweet	3	AC1L2AGZ	CCC(=O)OC1CC2(C)CCC1C2(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1304	Sweet	3	AC1NURGS	C[C@@H](NC1C(C)(C)SC1(C)C)C(=O)NC(=O)[C@@H](N)CC(=O)O.C[C@@H](NC1C(C)(C)SC1(C)C)C(=O)NC(=O)[C@@H](N)CC(=O)O.O.O.O.O.O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1305	Sweet	3	AC1OE1YD	C[C@@H]1C(=O)C(=O)C[C@@H]1C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1306	Sweet	3	AC1OE1YM	CC(=O)OC1=C(C)O[C@@H](C)C1=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1307	Sweet	3	Allyl cyclohexylacetate	C=CCOC(=O)CC1CCCCC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1308	Sweet	3	Allyl decanoate	C=CCOC(=O)CCCCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1309	Sweet	3	ALPHA-METHYLCINNAMALDEHYDE	CC(C=O)=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1310	Sweet	3	ALPHA-METHYLCINNAMALDEHYDE	C/C(C=O)=C\c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1311	Sweet	3	AMMONIUM ISOVALERATE	CC(C)CC(=O)O.N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1312	Sweet	3	Amyl acetate	CCCCCOC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1313	Sweet	3	Amyl cinnamate	CCCCCOC(=O)/C=C\c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1314	Sweet	3	Amyl formate	CCCCCOC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1315	Sweet	3	Benzyl phenylacetate	O=C(Cc1ccccc1)OCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1316	Sweet	3	Butyl propionate	CCCCOC(=O)CC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1317	Sweet	3	CARVYL ACETATE	C=C(C)C1CC=C(C)C(OC(C)=O)C1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1318	Sweet	3	cis-3-Hexenyl salicylate	CC/C=C\CCOC(=O)c1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1319	Sweet	3	cis-4-Hepten-1-ol	CC/C=C\CCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1320	Sweet	3	cis-rose oxide	CC(C)=C[C@@H]1C[C@H](C)CCO1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1321	Sweet	3	Citronellyl anthranilate	CC(C)=CCCC(C)CCOC(=O)c1ccccc1N				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1322	Sweet	3	Citronellyl phenylacetate	CC(C)=CCCC(C)CCOC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1323	Sweet	3	Crotonic Acid Isobutyl Ester	C/C=C/C(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1324	Sweet	3	Cuminyl acetaldehyde	CC(C)c1ccc(CCC=O)cc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1325	Sweet	3	decyl methanesulfinate	CCCCCCCCCCOS(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1326	Sweet	3	Dehydrodivanillin	COc1cc(C=O)cc(-c2cc(C=O)cc(OC)c2O)c1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1327	Sweet	3	Diacetyl trimer	CC(=O)C1(C)CC2(O)OC(C)(C(C)=O)OC2(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1328	Sweet	3	DIETHYLENE GLYCOL	OCCOCCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1329	Sweet	3	dihydrocoumarin	O=C1CCc2ccccc2O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1330	Sweet	3	Epsilon-decalactone	CCCCC1CCCCC(=O)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1331	Sweet	3	ethyl (2S,3S)-3-phenyloxirane-2-carboxylate	CCOC(=O)[C@H]1O[C@H]1c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1332	Sweet	3	Ethyl 3-phenylprop-2-enoate	CCOC(=O)C=Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1333	Sweet	3	Ethyl melilotate	CCOC(=O)CCc1ccccc1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1334	Sweet	3	ETHYL OCTANOATE	CCCCCCCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1335	Sweet	3	Ethyl trans-3-hexenoate	CCC=CCC(=O)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1336	Sweet	3	eugenol	C=CCc1ccc(O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1337	Sweet	3	Fagomine	OC[C@H]1NCC[C@@H](O)[C@@H]1O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1338	Sweet	3	Ferrouslactate trihydrate	CC(O)C(=O)O.CC(O)C(=O)O.[Fe]				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1339	Sweet	3	Furfural acetone	CC(=O)C=Cc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1340	Sweet	3	hepta-2,4-dienal	CCC=CC=CC=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1341	Sweet	3	Hexyl 2-butenoate	C/C=C/C(=O)OCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1342	Sweet	3	Hexyl benzoate	CCCCCCOC(=O)c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1343	Sweet	3	Hexyl lactate	CCCCCCOC(=O)C(C)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1344	Sweet	3	Isoamyl 4-(2-furan)butyrate	CC(C)CCOC(=O)CCCc1ccco1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1345	Sweet	3	Isobutyl acetoacetate	CC(=O)CC(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1346	Sweet	3	Isobutyl angelate	C/C=C(/C)C(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1347	Sweet	3	Isobutyl valerate	CCCCC(=O)OCC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1348	Sweet	3	Isoeugenol phenylacetate	C/C=C\c1ccc(OC(=O)Cc2ccccc2)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1349	Sweet	3	Isoeugenyl acetate	CC=Cc1ccc(OC(C)=O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1350	Sweet	3	ISOPROPYL OCTANOATE	CCCCCCCC(=O)OC(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1351	Sweet	3	Isopropyl phenylacetate	CC(C)OC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1352	Sweet	3	L-asparagine	NC(=O)C[C@H](N)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1353	Sweet	3	Lepidine	Cc1ccnc2ccccc12				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1354	Sweet	3	levodopa	N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1355	Sweet	3	Linaloyl oxide	C=CC1(C)CCCC(C)(C)O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1356	Sweet	3	Linalyl cinnamate	C=CC(C)(CCC=C(C)C)OC(=O)/C=C/c1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1357	Sweet	3	Linalyl octanoate	C=CC(C)(CCC=C(C)C)OC(=O)CCCCCCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1358	Sweet	3	Menthyl isovalerate	CC(C)CC(=O)OC1CC(C)CCC1C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1359	Sweet	3	methional diethyl acetal	CCOC(CCSC)OCC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1360	Sweet	3	Methyl 3-acetoxyhexanoate	CCCC(CC(=O)OC)OC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1361	Sweet	3	Methyl 3-hydroxyhexanoate	CCCC(O)CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1362	Sweet	3	Methyl 3-nonenoate	CCCCC/C=C/CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1363	Sweet	3	Methyl 3-nonenoate	CCCCCC=CCC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1364	Sweet	3	methyl hex-2-enoate	CCCC=CC(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1365	Sweet	3	Methyl propanesulfinate	CCCS(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1366	Sweet	3	Methyl sorbate	C/C=C/C=C/C(=O)OC				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1367	Sweet	3	Oct-2-en-1-ol	CCCCCC=CCO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1368	Sweet	3	Octahydrocoumarin	O=C1CCC2CCCCC2O1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1369	Sweet	3	PERILLYL ALCOHOL	C=C(C)C1CC=C(CO)CC1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1370	Sweet	3	Phenethyl 2-methylbutyrate	CCC(C)C(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1371	Sweet	3	Phenethyl tiglate	C/C=C(\C)C(=O)OCCc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1372	Sweet	3	Phenol, 2-methoxy-4-(1-methylethenyl)-	C=C(C)c1ccc(O)c(OC)c1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1373	Sweet	3	phenylpyruvic acid	O=C(O)C(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1374	Sweet	3	Propyl phenylacetate	CCCOC(=O)Cc1ccccc1				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1375	Sweet	3	SCHEMBL2524292	CCC(=O)NCC(C)(C)COc1cccc2c1C(N)=NS(=O)(=O)N2				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1376	Sweet	3	trans-2-Hexenoic acid	CCC/C=C/C(=O)O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1377	Sweet	3	trans-2-Hexenyl acetate	CCC/C=C/COC(C)=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1378	Sweet	3	trans-2-Octen-1-Ol	CCCCC/C=C/CO				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1379	Sweet	3	trans-2-Octenal	CCCCC/C=C/C=O				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1380	Sweet	3	Vanillin isobutyrate	COc1cc(C=O)ccc1OC(=O)C(C)C				https://doi.org/10.1016/j.crfs.2022.11.014
+SW1381	Sweet	3	CPR	N=C(N)NCCC[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CS)C(=O)O	peptide	CPR	bovine_bone_marrow	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1382	Sweet	3	SGVQ	CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)CO)C(=O)N[C@@H](CCC(N)=O)C(=O)O	peptide	SGVQ	bovine_bone_marrow	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1383	Sweet	3	PC	O=C(O)[C@H](CS)NC(=O)[C@@H]1CCCN1	peptide	PC	bovine_bone_marrow	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1384	Sweet	3	VGV	CC(C)[C@H](N)C(=O)NCC(=O)N[C@H](C(=O)O)C(C)C	peptide	VGV		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1385	Sweet	3	NNP	NC(=O)C[C@H](NC(=O)[C@@H](N)CC(N)=O)C(=O)N1CCC[C@H]1C(=O)O	peptide	NNP	peanut_protein_isolate_hydrolysate_(PPIH)	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1386	Sweet	3	LPEEV	CC(C)C[C@H](N)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@H](C(=O)O)C(C)C	peptide	LPEEV	soy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1387	Sweet	3	AQALQAQA	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](C)N)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)O	peptide	AQALQAQA	soy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1388	Sweet	3	VRSY	CC(C)[C@H](N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	VRSY	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1389	Sweet	3	LYER	CC(C)C[C@H](N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	LYER	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1390	Sweet	3	KGRYER	N=C(N)NCCC[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@@H](N)CCCCN)C(=O)O	peptide	KGRYER	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1391	Sweet	3	GFP	NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)O	peptide	GFP	silkworm_pupa_hydrolysate	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1392	Sweet	3	VPY	CC(C)[C@H](N)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	VPY	silkworm_pupa_hydrolysate	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1393	Sweet	3	EV	CC(C)[C@H](NC(=O)[C@@H](N)CCC(=O)O)C(=O)O	peptide	EV	Enzymatic_Hydrolysate	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1394	Sweet	3	ADE	C[C@H](N)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	ADE	Enzymatic_Hydrolysate	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1395	Sweet	3	GRVSNCAA	CC(C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)CN)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CS)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)O	peptide	GRVSNCAA	R._philippinarum.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1396	Sweet	3	KSAEN	C[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)O	peptide	KSAEN	R._philippinarum.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1397	Sweet	3	PAATIPE	CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1)[C@@H](C)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	PAATIPE	R._philippinarum.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1398	Sweet	3	GPAGPAGPR	C[C@H](NC(=O)[C@@H]1CCCN1C(=O)CN)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](C)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	GPAGPAGPR	R._philippinarum.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1399	Sweet	3	PG	O=C(O)CNC(=O)[C@@H]1CCCN1	peptide	PG		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1400	Sweet	3	ADGLWL	CC(C)C[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)N)C(=O)O	peptide	ADGLWL	the_hydrolysates_of_Sanhuang_Chicken	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1401	Sweet	3	AGDDAPR	C[C@H](N)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	AGDDAPR	the_hydrolysates_of_Sanhuang_Chicken	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1402	Sweet	3	IPIPATKT	CC[C@H](C)[C@H](N)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)CC	peptide	IPIPATKT	the_hydrolysates_of_Sanhuang_Chicken	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1403	Sweet	3	KDGGGGK	NCCCC[C@H](NC(=O)CNC(=O)CNC(=O)CNC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)CCCCN)C(=O)O	peptide	KDGGGGK	the_hydrolysates_of_Sanhuang_Chicken	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1404	Sweet	3	DALKKK	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	DALKKK	tilapia_lower_jaw	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1405	Sweet	3	VVLNPVARVE	CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@@H](N)C(C)C)C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)O)C(C)C)C(C)C	peptide	VVLNPVARVE	tilapia_lower_jaw	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1406	Sweet	3	YYGSNSA	C[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CO)NC(=O)CNC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](N)Cc1ccc(O)cc1)C(=O)O	peptide	YYGSNSA	Volvariella_volvacea	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1407	Sweet	3	MAASGDVGK	CSCC[C@H](N)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)O)C(C)C	peptide	MAASGDVGK	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1408	Sweet	3	LLDAFFFDNK	CC(C)C[C@H](NC(=O)[C@@H](N)CC(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	LLDAFFFDNK	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1409	Sweet	3	NALKSVECYDAR	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CS)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)C(C)C	peptide	NALKSVECYDAR	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1410	Sweet	3	AKLTSLEEECQR	CC(C)C[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)N)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CS)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	AKLTSLEEECQR	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1411	Sweet	3	YLASCLSSVKEEK	CC(C)C[C@H](NC(=O)[C@H](CS)NC(=O)[C@H](CO)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)Cc1ccc(O)cc1)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O)C(C)C	peptide	YLASCLSSVKEEK	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1412	Sweet	3	SGVVAAVNDAAKDFHG	CC(C)[C@H](NC(=O)CNC(=O)[C@@H](N)CO)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)O)C(C)C)C(C)C	peptide	SGVVAAVNDAAKDFHG	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1413	Sweet	3	VLSLNSGTEAVEAAIK	CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)C(C)C)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	VLSLNSGTEAVEAAIK	the_Chinese_anchovy_sauce	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1414	Sweet	3	IKDPHVD	CC[C@H](C)[C@H](N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)O)C(=O)O)C(C)C	peptide	IKDPHVD	chicken_soup	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1415	Sweet	3	RPNPFENR	N=C(N)NCCC[C@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(N)=O)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CCCNC(=N)N)C(=O)O	peptide	RPNPFENR	lam_meretrix_meretrix Linnaeu	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1416	Sweet	3	QVAIAHRDAK	CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](N)CCC(N)=O)C(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	QVAIAHRDAK	lam_meretrix_meretrix Linnaeu	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1417	Sweet	3	VLPTDQNFILR	CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)C(C)C)[C@@H](C)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	VLPTDQNFILR	lam_meretrix_meretrix Linnaeu	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1418	Sweet	3	VTADESQQDVLK	CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](N)C(C)C)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	VTADESQQDVLK	lam_meretrix_meretrix Linnaeu	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1419	Sweet	3	LLLPGELAK	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	LLLPGELAK	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1420	Sweet	3	AGFAGDDAPR	C[C@H](N)C(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	AGFAGDDAPR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1421	Sweet	3	GYSFTTTAER	C[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)CN)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	GYSFTTTAER	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1422	Sweet	3	DAGVIAGLNVLR	CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](C)NC(=O)[C@@H](N)CC(=O)O)C(C)C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)C(C)C	peptide	DAGVIAGLNVLR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1423	Sweet	3	PDVQAAFQK	CC(C)[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H]1CCCN1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	PDVQAAFQK	porcine_bone	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1424	Sweet	3	EVAEALDAPKTT	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](N)CCC(=O)O)C(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)O)[C@@H](C)O)[C@@H](C)O	peptide	EVAEALDAPKTT	Lactarius_volemus (Fr.)	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1425	Sweet	3	KVDVDSLK	CC(C)C[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)C(C)C)C(C)C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	KVDVDSLK	Lactarius_volemus (Fr.)	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1426	Sweet	3	AVLEEAQKVELK	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](C)N)C(C)C)C(C)C)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	AVLEEAQKVELK	Lactarius_volemus (Fr.)	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1427	Sweet	3	FQKVVA	CC(C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](N)Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)O)C(C)C	peptide	FQKVVA	porcine_bone	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1428	Sweet	3	HVKELE	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc1c[nH]cn1)C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	HVKELE	porcine_bone	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1429	Sweet	3	AEVKKAP	CC(C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)O	peptide	AEVKKAP	porcine_bone	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1430	Sweet	3	KALSEEL	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@@H](N)CCCCN)C(=O)O	peptide	KALSEEL	porcine_bone	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1431	Sweet	3	LLLHALL	CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)CC(C)C)C(=O)O	peptide	LLLHALL	Yeast_Extract	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1432	Sweet	3	ATQ	C[C@H](N)C(=O)N[C@H](C(=O)N[C@@H](CCC(N)=O)C(=O)O)[C@@H](C)O	peptide	ATQ	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1433	Sweet	3	ECH	N[C@@H](CCC(=O)O)C(=O)N[C@@H](CS)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)O	peptide	ECH	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1434	Sweet	3	NQS	NC(=O)CC[C@H](NC(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CO)C(=O)O	peptide	NQS	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1435	Sweet	3	SADETPR	C[C@H](NC(=O)[C@@H](N)CO)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)[C@@H](C)O	peptide	SADETPR	Fermented_Broad_Bean_Paste	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1436	Sweet	3	SDRKIPEK	CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)CO)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	SDRKIPEK	Fermented_Broad_Bean_Paste	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1437	Sweet	3	KSQAKEVK	CC(C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CO)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	KSQAKEVK	Lamb_bone 	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1438	Sweet	3	KGD	NCCCC[C@H](N)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	KGD		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1439	Sweet	3	KGELADEE	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	KGELADEE		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1440	Sweet	3	KGDEE	NCCCC[C@H](N)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	KGDEE		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1441	Sweet	3	EEDGK	NCCCC[C@H](NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CCC(=O)O)C(=O)O	peptide	EEDGK		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1442	Sweet	3	l	CC(C)C[C@H](N)C(=O)O	peptide	l		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1443	Sweet	3	AA	C[C@H](N)C(=O)N[C@@H](C)C(=O)O	peptide	AA		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1444	Sweet	3	AAA	C[C@H](N)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)O	peptide	AAA		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1445	Sweet	3	NWDDMEK	CSCC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	NWDDMEK	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1446	Sweet	3	KTGLSPDQF	CC(C)C[C@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)O	peptide	KTGLSPDQF	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1447	Sweet	3	ASLDGEFKG	CC(C)C[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](C)N)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)O	peptide	ASLDGEFKG	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1448	Sweet	3	ALASLDGEFKG	CC(C)C[C@H](NC(=O)[C@H](C)N)C(=O)N[C@@H](C)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)O	peptide	ALASLDGEFKG	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1449	Sweet	3	VDFDDLHR	CC(C)C[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)C(C)C)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	VDFDDLHR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1450	Sweet	3	KEPNRQWTPR	C[C@@H](O)[C@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	KEPNRQWTPR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1451	Sweet	3	PFGNTHNNFK	C[C@@H](O)[C@H](NC(=O)[C@H](CC(N)=O)NC(=O)CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H]1CCCN1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	PFGNTHNNFK	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1452	Sweet	3	YDSTHGRFKGEVK	CC(C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](CO)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)Cc1ccc(O)cc1)[C@@H](C)O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	YDSTHGRFKGEVK	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1453	Sweet	3	TGESGAGKTVNTKR	CC(C)[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@@H](N)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)[C@@H](C)O	peptide	TGESGAGKTVNTKR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1454	Sweet	3	AGKNTNGSQF	C[C@H](N)C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)NCC(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)O)[C@@H](C)O	peptide	AGKNTNGSQF	Agaricus bisporus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1455	Sweet	3	DEAVARGATF	CC(C)[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)O)[C@@H](C)O	peptide	DEAVARGATF	Agaricus bisporus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1456	Sweet	3	REESDFQSSF	N=C(N)NCCC[C@H](N)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)O	peptide	REESDFQSSF	Agaricus bisporus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1457	Sweet	3	SEETTTGVHH	CC(C)[C@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CO)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)O	peptide	SEETTTGVHH	Agaricus bisporus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1458	Sweet	3	WNNDAFQSSTN	C[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)O)[C@@H](C)O	peptide	WNNDAFQSSTN	Agaricus bisporus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1459	Sweet	3	FAGDDAPR	C[C@H](NC(=O)[C@@H](N)Cc1ccccc1)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	FAGDDAPR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1460	Sweet	3	HEGEQGQEG	NC(=O)CC[C@H](NC(=O)CNC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)Cc1c[nH]cn1)C(=O)N[C@@H](CCC(=O)O)C(=O)NCC(=O)O	peptide	HEGEQGQEG	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1461	Sweet	3	AAPHENATLH	CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H]1CCCN1C(=O)[C@H](C)NC(=O)[C@H](C)N)[C@@H](C)O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)O	peptide	AAPHENATLH	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1462	Sweet	3	ESHQQTLDD	CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](CO)NC(=O)[C@@H](N)CCC(=O)O)[C@@H](C)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	ESHQQTLDD	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1463	Sweet	3	LPG	CC(C)C[C@H](N)C(=O)N1CCC[C@H]1C(=O)NCC(=O)O	peptide	LPG	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1464	Sweet	3	LPGD	CC(C)C[C@H](N)C(=O)N1CCC[C@H]1C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	LPGD	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1465	Sweet	3	DAP	C[C@H](NC(=O)[C@@H](N)CC(=O)O)C(=O)N1CCC[C@H]1C(=O)O	peptide	DAP	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1466	Sweet	3	EDAP	C[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)O	peptide	EDAP	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1467	Sweet	3	LSE	CC(C)C[C@H](N)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	LSE	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1468	Sweet	3	AT	C[C@H](N)C(=O)N[C@H](C(=O)O)[C@@H](C)O	peptide	AT	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1469	Sweet	3	DAT	C[C@H](NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@H](C(=O)O)[C@@H](C)O	peptide	DAT	Machine Learning	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1470	Sweet	3	AEINKILGN	CC[C@H](C)[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)N)[C@@H](C)CC)C(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N[C@@H](CC(N)=O)C(=O)O	peptide	AEINKILGN	Chicken Breast Soup	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1471	Sweet	3	GSAQA	C[C@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](C)NC(=O)[C@H](CO)NC(=O)CN)C(=O)O	peptide	GSAQA	Butyriboletus roseoflavus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1472	Sweet	3	ISKEK	CC[C@H](C)[C@H](N)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	ISKEK	Butyriboletus roseoflavus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1473	Sweet	3	LPKERLYV	CC(C)C[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(C)C)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](C(=O)O)C(C)C	peptide	LPKERLYV	Butyriboletus roseoflavus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1474	Sweet	3	VENQQLAL	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)C(C)C)C(=O)O	peptide	VENQQLAL	Butyriboletus roseoflavus	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1475	Sweet	3	DQEDDLDESLIGVK	CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](N)CC(=O)O)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)O)C(C)C	peptide	DQEDDLDESLIGVK	Leccinum extremiorientale	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1476	Sweet	3	FNEIIKETST	CC[C@H](C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](N)Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@H](C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)CC	peptide	FNEIIKETST	Leccinum extremiorientale	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1477	Sweet	3	M	CSCC[C@H](N)C(=O)O	peptide	M		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1478	Sweet	3	G	NCC(=O)O	peptide	G		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1479	Sweet	3	A	C[C@H](N)C(=O)O	peptide	A	Morchella deliciosa Fr.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1480	Sweet	3	S	N[C@@H](CO)C(=O)O	peptide	S	Morchella deliciosa Fr.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1481	Sweet	3	T	C[C@@H](O)[C@H](N)C(=O)O	peptide	T	Morchella deliciosa Fr.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1482	Sweet	3	P	O=C(O)[C@@H]1CCCN1	peptide	P	Morchella deliciosa Fr.	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1483	Sweet	3	f	N[C@@H](Cc1ccccc1)C(=O)O	peptide	f		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1484	Sweet	3	KF	NCCCC[C@H](N)C(=O)N[C@@H](Cc1ccccc1)C(=O)O	peptide	KF		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1485	Sweet	3	AGG	C[C@H](N)C(=O)NCC(=O)NCC(=O)O	peptide	AGG		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1486	Sweet	3	GAG	C[C@H](NC(=O)CN)C(=O)NCC(=O)O	peptide	GAG		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1487	Sweet	3	GGA	C[C@H](NC(=O)CNC(=O)CN)C(=O)O	peptide	GGA		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1488	Sweet	3	AAG	C[C@H](N)C(=O)N[C@@H](C)C(=O)NCC(=O)O	peptide	AAG		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1489	Sweet	3	AGA	C[C@H](N)C(=O)NCC(=O)N[C@@H](C)C(=O)O	peptide	AGA		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1490	Sweet	3	GAA	C[C@H](NC(=O)[C@H](C)NC(=O)CN)C(=O)O	peptide	GAA		https://doi.org/10.1016/j.foodchem.2022.134812
+SW1491	Sweet	3	TIGHVDHGKTTLT	CC[C@H](C)[C@H](NC(=O)[C@@H](N)[C@@H](C)O)C(=O)NCC(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O)C(C)C	peptide	TIGHVDHGKTTLT	yeast extract	https://doi.org/10.1016/j.foodchem.2022.134812
+SW1492	Sweet	3	YVDPNVLPE	CC(C)C[C@H](NC(=O)[C@@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(=O)O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc1ccc(O)cc1)C(C)C)C(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	YVDPNVLPE	yeast extract	https://doi.org/10.1016/j.foodchem.2022.134812

@@ -1,0 +1,301 @@
+ID	Taste	Label	Name	Smiles	Type	Sequence	Source	Reference
+KO001	Kokumi	0	1,2,4-trihydroxyheptadeca-16-yne	C#CCCCCCCCCCCCC(O)CC(O)CO			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO002	Kokumi	0	1-acetoxy −2,4-dihydroxyheptadeca-16-yne	C#CCCCCCCCCCCCC(O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO003	Kokumi	0	1-acetoxy-2-hydroxy-4-oxoheptadeca-16-ene	C=CCCCCCCCCCCCC(=O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO004	Kokumi	0	1,2,4-trihydroxyheptadeca-16-ene	C=CCCCCCCCCCCCC(O)CC(O)CO			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO005	Kokumi	0	1-acetoxy-2,4-dihydroxyheptadeca-16-ene	C=CCCCCCCCCCCCC(O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO006	Kokumi	0	alliin	C=CCS(=O)CC(N)C(=O)O			garlic	 https://doi.org/10.1271/bbb1961.54.163
+KO007	Kokumi	0	3-(allylthio)-2-(2-formyl-5-hydroxymethyl-1H-pyrrol-1-yl)propanoic acid	C=CCSCC(C(=O)O)N1C(C=O)CCC1CO			garlic	https://doi.org/10.1021/acs.jafc.6b02396
+KO008	Kokumi	0	γ-Glu-Cys(S-allyl)-Gly	C=CCSCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO009	Kokumi	0	γ-Glutamyl-S-allylcysteine sulfoxide	C=CCSCC(NC(=O)CCC(N)C(=O)O)C(=O)O			garlic,bean	 https://doi.org/10.1271/bbb1961.54.163;https://doi.org/10.1016/j.tifs.2019.07.022
+KO010	Kokumi	0	γ-glutamyl-S-ethenyl-cysteine	C=CSCC(NC(=O)CCC(N)C(=O)O)C(=O)O			bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO011	Kokumi	0	S-alk(en)yl-cysteine sulfoxide	C=[S](=O)CC(N)C(=O)O			bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO012	Kokumi	0	3-(((4-amino-2-methylpyrimidin-5-yl)methyl)thio)-5-hydroxypentan-2-one	CC(=O)C(CCO)Sc1cnc(C)nc1N			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO013	Kokumi	0	γ-EDG	CC(=O)CC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EDG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519058
+KO014	Kokumi	0	N-Acetyl-valylphenylalanine	CC(=O)NC(C(=O)NC(Cc1ccccc1)C(=O)O)C(C)C			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO015	Kokumi	0	N-acetyl-L-valine	CC(=O)NC(C(=O)O)C(C)C			chemical synthesis,chemical synthesis	https://patents.justia.com/patent/20140127144;https://patents.justia.com/patent/20140127144
+KO016	Kokumi	0	N-acetylalanine	CC(=O)NC(C)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.9b01832
+KO017	Kokumi	0	N-acetyl-leucylaspartic acid	CC(=O)NC(CC(C)C)C(=O)NC(CC(=O)O)C(=O)O			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO018	Kokumi	0	N-acetylleucine	CC(=O)NC(CC(C)C)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.9b01832
+KO019	Kokumi	0	N-acetyl-L-glutamate	CC(=O)NC(CCC(=O)O)C(=O)O			chemical synthesis,chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.;https://patents.justia.com/patent/20140127144
+KO020	Kokumi	0	N-acetyltyrosine	CC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts,chemical synthesis	https://doi.org/10.1021/acs.jafc.9b01832;https://patents.justia.com/patent/20140127144
+KO021	Kokumi	0	N-Acetyl-L-phenylalanoylalanine	CC(=O)NC(Cc1ccccc1)C(=O)NC(C)C(=O)O			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO022	Kokumi	0	N-Acetyl-L-phenylalanylglycine	CC(=O)NC(Cc1ccccc1)C(=O)NCC(=O)O			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO023	Kokumi	0	N-acetylphenylalanine	CC(=O)NC(Cc1ccccc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.9b01832
+KO024	Kokumi	0	N-acetyl-L-glycine	CC(=O)NCC(=O)O			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO025	Kokumi	0	N-(1-carboxyethyl)-6-(hydroxymethyl) pyridinium-3-ol inner salt (alapyridaine)	CC(C(=O)O)[n+]1cc(O)ccc1CO			soybean	https://doi.org/10.1080/09168451.2017.1372179
+KO026	Kokumi	0	γ-Glu-tLeu	CC(C)(C)C(NC(=O)CCC(N)C(=O)O)C(=O)O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO027	Kokumi	0	Val-Glu	CC(C)C(N)C(=O)NC(CCC(=O)O)C(=O)O	peptide	VE	soybeans	https://doi.org/10.1002/jsfa.10626
+KO028	Kokumi	0	Val-Cys	CC(C)C(N)C(=O)NC(CS)C(=O)O	peptide	VC	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO029	Kokumi	0	EV	CC(C)C(NC(=O)C(N)CCC(=O)O)C(=O)O	peptide	EV	yeast extracts	https://doi.org/10.3969/j.issn.1000-9973.2019.03.042
+KO030	Kokumi	0	γ-Glu-Val-Val	CC(C)C(NC(=O)C(NC(=O)CCC(N)C(=O)O)C(C)C)C(=O)O	non-standard peptides	γ-EVV	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO031	Kokumi	0	pGlu-Va	CC(C)C(NC(=O)C1CCC(=O)N1)C(=O)O	non-standard peptides	pEV	meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO032	Kokumi	0	γ-Glu-Val-Pro	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)N1CCCC1C(=O)O	non-standard peptides	γ-EVP	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO033	Kokumi	0	γ-Glu-Val-Thr	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(C(=O)O)C(C)O	non-standard peptides	γ-EVT	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO034	Kokumi	0	γ-Glu-Val-Asp	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CC(=O)O)C(=O)O	non-standard peptides	γ-EVD	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO035	Kokumi	0	γ-Glu-Val-Asn	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CC(N)=O)C(=O)O	non-standard peptides	γ-EVN	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO036	Kokumi	0	γ-Glu-Val-His	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CC1=C[N]C=N1)C(=O)O	non-standard peptides	γ-EVH	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO037	Kokumi	0	γ-Glu-Val-Glu	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCC(=O)O)C(=O)O	non-standard peptides	γ-EVE	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO038	Kokumi	0	γ-Glu-Val-Gln	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCC(N)=O)C(=O)O	non-standard peptides	γ-EVQ	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO039	Kokumi	0	γ-Glu-Val-Lys	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCCC[N])C(=O)O	non-standard peptides	γ-EVK	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO040	Kokumi	0	γ-Glu-Val-Arg	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCCNC(=N)N)C(=O)O	non-standard peptides	γ-EVR	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO041	Kokumi	0	γ-Glu-Val-Ser	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CO)C(=O)O	non-standard peptides	γ-EVS	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO042	Kokumi	0	γ-Glu-Val-Cys	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CS)C(=O)O	non-standard peptides	γ-EVC	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO043	Kokumi	0	γ-Glu-Val-Phe	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(Cc1ccccc1)C(=O)O	non-standard peptides	γ-EVF	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO044	Kokumi	0	γ-EVG	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EVG	chemical synthesis,chemical synthesis	https://doi.org/10.1074/jbc.M109.029165;https://doi.org/10.1074/jbc.M109.029165
+KO045	Kokumi	0	γ-Glu-Val-Orn	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NCCS(=O)(=O)O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO046	Kokumi	0	γ-EV	CC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EV	yeast,enzymatic Synthesis ,chemical synthesis	https://doi.org/10.1002/jsfa.7058;https://doi.org/10.1002/fsn3.1845;https://doi.org/10.1074/jbc.M109.029165
+KO047	Kokumi	0	γ-Glu-Val-NH2	CC(C)C(NC(=O)CCC(N)C(=O)O)C([N])=O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO048	Kokumi	0	γ-E-γ-EV	CC(C)C(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-EV	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO049	Kokumi	0	γ-E-γ-E-γ-EV	CC(C)C(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-EV	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO050	Kokumi	0	γ-E-γ-E-γ-E-γ-EV	CC(C)C(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-EV	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO051	Kokumi	0	γ-E-γ-E-γ-E-γ-Eγ-EV	CC(C)C(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-Eγ-EV	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO052	Kokumi	0	Cys-Gly-Val	CC(C)C(NC(=O)CNC(=O)C(N)CS)C(=O)O	peptide	CGV	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO053	Kokumi	0	Leu-Pro	CC(C)CC(N)C(=O)N1CCCC1C(=O)O	peptide	LP	soy sauce	https://doi.org/10.1111/ijfs.14271
+KO054	Kokumi	0	Leu-Val-Gly	CC(C)CC(N)C(=O)NC(C(=O)NCC(=O)O)C(C)C	peptide	LVG	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO055	Kokumi	0	Leu-Val	CC(C)CC(N)C(=O)NC(C(=O)O)C(C)C	peptide	LV	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO056	Kokumi	0	LT	CC(C)CC(N)C(=O)NC(C(=O)O)C(C)O	peptide	LT	yeast,beef	https://doi.org/10.1002/jsfa.7058;https://doi.org/10.1016/j.jchromb.2018.10.025
+KO057	Kokumi	0	LA	CC(C)CC(N)C(=O)NC(C)C(=O)O	peptide	LA	yeast	https://doi.org/10.1002/jsfa.7058
+KO058	Kokumi	0	LE	CC(C)CC(N)C(=O)NC(CCC(=O)O)C(=O)O	peptide	LE	yeast	https://doi.org/10.1002/jsfa.7058
+KO059	Kokumi	0	LQ	CC(C)CC(N)C(=O)NC(CCC(N)=O)C(=O)O	peptide	LQ	yeast,beef	https://doi.org/10.1002/jsfa.7058;https://doi.org/10.1016/j.jchromb.2018.10.025
+KO060	Kokumi	0	LK	CC(C)CC(N)C(=O)NC(CCCCN)C(=O)O	peptide	LK	yeast	https://doi.org/10.1002/jsfa.7058
+KO061	Kokumi	0	Leu-Cys-Arg	CC(C)CC(N)C(=O)NC(CS)C(=O)NC(CCCN=C(N)N)C(=O)O	peptide	LCR	soy sauce	https://doi.org/10.1111/ijfs.14271
+KO062	Kokumi	0	Leu-Cys-Phe	CC(C)CC(N)C(=O)NC(CS)C(=O)NC(Cc1ccccc1)C(=O)O	peptide	LCF	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO063	Kokumi	0	Leu-Cys	CC(C)CC(N)C(=O)NC(CS)C(=O)O	peptide	LC	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO064	Kokumi	0	Leu-Trp	CC(C)CC(N)C(=O)NC(Cc1c[nH]c2ccccc12)C(=O)O	peptide	LW	soy sauce	https://doi.org/10.1111/ijfs.14271
+KO065	Kokumi	0	Leu-Tyr	CC(C)CC(N)C(=O)NC(Cc1ccc(O)cc1)C(=O)O	peptide	LY	yeast extracts,yeast extracts	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=808d8813-6fb2-47e8-ac2c-2c5cdacda4d3;https://doi.org/10.7506/spkx1002-6630-201523057 
+KO066	Kokumi	0	AL	CC(C)CC(NC(=O)C(C)N)C(=O)O	peptide	AL	yeast	https://doi.org/10.1002/jsfa.7058
+KO067	Kokumi	0	γ-Glu-Leu-Leu	CC(C)CC(NC(=O)C(CC(C)C)NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-ELL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO068	Kokumi	0	γ-Glu-Asn-Leu	CC(C)CC(NC(=O)C(CC(N)=O)NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-ENL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO069	Kokumi	0	γ-Glu-Glu-Leu	CC(C)CC(NC(=O)C(CCC(=O)O)NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EEL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO070	Kokumi	0	Lys-Gly-asp-Glu-Glu-Ser-Leu-Ala	CC(C)CC(NC(=O)C(CO)NC(=O)C(CCC(=O)O)NC(=O)C(CCC(=O)O)NC(=O)C(CC(=O)O)NC(=O)CNC(=O)C(N)CCCCN)C(=O)NC(C)C(=O)O	peptide	KGDEESLA	beef	https://doi.org/10.19804/j.issn1006-2513.2021.10.022 
+KO071	Kokumi	0	γ-Glu-Phe-Leu	CC(C)CC(NC(=O)C(Cc1ccccc1)NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EFL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO072	Kokumi	0	Asp-Leu	CC(C)CC(NC(=O)C(N)CC(=O)O)C(=O)O	peptide	DL	soy sauce	https://doi.org/10.1111/ijfs.14271
+KO073	Kokumi	0	EL	CC(C)CC(NC(=O)C(N)CCC(=O)O)C(=O)O	peptide	EL	yeast extracts	https://doi.org/10.3969/j.issn.1000-9973.2019.03.042
+KO074	Kokumi	0	γ-Glu-Val-Leu	CC(C)CC(NC(=O)C(NC(=O)CCC(N)C(=O)O)C(C)C)C(=O)O	non-standard peptides	γ-EVL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO075	Kokumi	0	γ-Glu-Thr-Leu	CC(C)CC(NC(=O)C(NC(=O)CCC(N)C(=O)O)C(C)O)C(=O)O	non-standard peptides	γ-ETL	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO076	Kokumi	0	γ-Glu-Leu-Gly	CC(C)CC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-ELG	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO077	Kokumi	0	γ-EL	CC(C)CC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EL	matured gouda cheese	https://doi.org/10.1021/jf803376d
+KO078	Kokumi	0	Gly-Leu	CC(C)CC(NC(=O)CN)C(=O)O	peptide	GL	soybean	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f7
+KO079	Kokumi	0	LAGE	CC(C)C[C@H](N)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	LAGE	T._halophilus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO080	Kokumi	0	Leu-Tyr-Glu-Arg	CC(C)C[C@H](N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	LYER	pufferfish (Takifugu obscurus),Takifugu_obscurus	https://doi.org/10.13386/j.issn1002-0306.2020030207;https://doi.org/10.1016/j.foodchem.2022.134812
+KO081	Kokumi	0	Gly-Leu-Pro-Asp	CC(C)C[C@H](NC(=O)CN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	GLPD	mushroom (Agaricus bisporus),yeast extract	https://doi.org/10.3390/foods8020043;https://doi.org/10.1016/j.foodchem.2022.134812
+KO082	Kokumi	0	asparaginyl-glycyl-glycyl-leucyl-glutamine	CC(C)C[C@H](NC(=O)CNC(=O)CNC(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)O	peptide	NGGLQ	meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO083	Kokumi	0	AGLQFPVGR	CC(C)C[C@H](NC(=O)CNC(=O)[C@H](C)N)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)O)C(C)C	peptide	AGLQFPVGR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+KO084	Kokumi	0	γ-EPLRVP	CC(C)C[C@H](NC(=O)[C@@H]1CCCN1C(=O)CC[C@@H]([N])C(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)O)C(C)C	non-standard peptides	γ-EPLRVP	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03944
+KO085	Kokumi	0	DPLRGGYY	CC(C)C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	DPLRGGYY	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+KO086	Kokumi	0	Arg-Pro-Leu-Gly-Asn-Cys	CC(C)C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CS)C(=O)O	peptide	RPLGNC	pufferfish (Takifugu obscurus)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO087	Kokumi	0	ALASLDGEFKG	CC(C)C[C@H](NC(=O)[C@H](C)N)C(=O)N[C@@H](C)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)O	peptide	ALASLDGEFKG	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO088	Kokumi	0	Cys-Ala-Leu-Thr-Pro	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CS)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)O)[C@@H](C)O	peptide	CALTP	pufferfish (Takifugu obscurus)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO089	Kokumi	0	ESLPALP	CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(C)C)NC(=O)[C@H](CO)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)O	peptide	ESLPALP	soy sauce	https://doi.org/10.1021/acs.jafc.2c01688
+KO090	Kokumi	0	Tyr-Lys-Cys-Lys-Asp-Gly-Asp-Leu-Arg	CC(C)C[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CS)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)Cc1ccc(O)cc1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	YKCKDGDLR	pufferfish (Takifugu obscurus)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO091	Kokumi	0	TPELLH	CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)[C@@H](C)O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)O	peptide	TPELLH	chicken broth	https://doi.org/10.1016/j.ijgfs.2023.100693
+KO092	Kokumi	0	EELNVPG	CC(C)C[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)NCC(=O)O)C(C)C	peptide	EELNVPG	butter,enzyme-modified butter	https://doi.org/10.1002/jsfa.12034;https://doi.org/10.1016/j.foodchem.2022.134812
+KO093	Kokumi	0	Asn-Ser-Leu-Glu-Gly-Glu-Phe-Lys-Gly	CC(C)C[C@H](NC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)O	peptide	NSLEGEFKG	chicken protein hydrolysate	https://doi.org/10.1111/ijfs.14122
+KO094	Kokumi	0	ASLDGEFKG	CC(C)C[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](C)N)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)O	peptide	ASLDGEFKG	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO095	Kokumi	0	Trp-Val-Asn-Glu-Glu-Asp-His-Leu	CC(C)C[C@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(C)C)C(=O)O	peptide	WVNEEDHL	chicken protein hydrolysate	https://doi.org/10.1111/ijfs.14122
+KO096	Kokumi	0	VPNSAEER	CC(C)[C@H](N)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	VPNSAEER	butter,enzyme-modified butter	https://doi.org/10.1002/jsfa.12034;https://doi.org/10.1016/j.foodchem.2022.134812
+KO097	Kokumi	0	VGPDDDEKSW	CC(C)[C@H](N)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O	peptide	VGPDDDEKSW	fermented soybean curds,Fermented_Soybean_Curds	https://doi.org/10.1021/acs.jafc.1c03431;https://doi.org/10.1016/j.foodchem.2022.134812
+KO098	Kokumi	0	Val-Asp-Gly-Arg	CC(C)[C@H](N)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	VDGR	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO099	Kokumi	0	VRGPFP	CC(C)[C@H](N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)O	peptide	VRGPFP	hydrolyzed milk proetin	https://doi.org/10.13982/j.mfst.1673-9078.2016.12.056
+KO100	Kokumi	0	Val-Arg-Ser-Tyr	CC(C)[C@H](N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	VRSY	pufferfish (Takifugu obscurus),Takifugu_obscurus	https://doi.org/10.13386/j.issn1002-0306.2020030207;https://doi.org/10.1016/j.foodchem.2022.134812
+KO101	Kokumi	0	Val-Arg-Ser-Thr	CC(C)[C@H](N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)N[C@H](C(=O)O)[C@@H](C)O	peptide	VRST	pufferfish (Takifugu obscurus)	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=808d8813-6fb2-47e8-ac2c-2c5cdacda4d4
+KO102	Kokumi	0	Val-Val-Thr-Asn-Pro-Ser-Arg-Pro-Trp	CC(C)[C@H](N)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O)[C@@H](C)O)C(C)C	peptide	VVTNPSRPW	duck	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO103	Kokumi	0	γ-EVPNAPK	CC(C)[C@H](NC(=O)CC[C@@H]([N])C(=O)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)O	non-standard peptides	γ-EVPNAPK	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03942
+KO104	Kokumi	0	Pro-Gly-Gly-Val-Arg-Asn-Gly	CC(C)[C@H](NC(=O)CNC(=O)CNC(=O)[C@@H]1CCCN1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC(N)=O)C(=O)NCC(=O)O	peptide	PGGVRNG	pufferfish (Takifugu rubripes)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO105	Kokumi	0	EVGYGY	CC(C)[C@H](NC(=O)[C@@H](N)CCC(=O)O)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	EVGYGY	soy sauce	https://doi.org/10.1021/acs.jafc.2c01688
+KO106	Kokumi	0	EVG	CC(C)[C@H](NC(=O)[C@@H](N)CCC(=O)O)C(=O)NCC(=O)O	peptide	EVG	brewed alcoholic beverages	https://doi.org/10.1016/j.foodchem.2022.134812
+KO107	Kokumi	0	GPVRGPFP	CC(C)[C@H](NC(=O)[C@@H]1CCCN1C(=O)CN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)O	peptide	GPVRGPFP	hydrolyzed milk proetin	https://doi.org/10.13982/j.mfst.1673-9078.2016.12.058
+KO108	Kokumi	0	YPVEPFTER	CC(C)[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)Cc1ccc(O)cc1)C(=O)N[C@@H](CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)[C@@H](C)O	peptide	YPVEPFTER	butter,enzyme-modified butter	https://doi.org/10.1002/jsfa.12034;https://doi.org/10.1016/j.foodchem.2022.134812
+KO109	Kokumi	0	KEDVPSERY	CC(C)[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O	peptide	KEDVPSERY	pufferfish (Takifugu obscurus)	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=808d8813-6fb2-47e8-ac2c-2c5cdacda4d6
+KO110	Kokumi	0	CKEVVRNANE	CC(C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H](N)CS)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)O)C(C)C	peptide	CKEVVRNANE	butter	https://doi.org/10.1002/jsfa.12034
+KO111	Kokumi	0	KSQAKEVK	CC(C)[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CO)NC(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	KSQAKEVK	Lamb_bone 	https://doi.org/10.1016/j.foodchem.2022.134812
+KO112	Kokumi	0	YGGTPPFV	CC(C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)CNC(=O)CNC(=O)[C@@H](N)Cc1ccc(O)cc1)[C@@H](C)O)C(=O)O	peptide	YGGTPPFV	pufferfish (Takifugu obscurus)	https://doi.org/10.1016/j.foodchem.2021.131124
+KO113	Kokumi	0	TPDFVR	CC(C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)[C@@H](C)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	TPDFVR	chicken broth	https://doi.org/10.1016/j.ijgfs.2023.100693
+KO114	Kokumi	0	Ala-Val	CC(N)C(=O)NC(C(=O)O)C(C)C	peptide	AV	yeast extracts	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO115	Kokumi	0	Ala-Tyr	CC(N)C(=O)NC(Cc1ccc(O)cc1)C(=O)O	peptide	AY	yeast extracts	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO116	Kokumi	0	β-Ala-His	CC(N)C(=O)NC(Cc1cnc[nH]1)C(=O)O	non-standard peptides	β-AH	soybean	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f9
+KO117	Kokumi	0	N-(1-methyl-4-hydroxy-3-imidazolin-2,2-ylidene)alanine	CC(N=C1N=C(O)CN1C)C(=O)O			Beef Broth	https://doi.org/10.1021/jf9708709
+KO118	Kokumi	0	LA	CC(NC(=O)C(N)CCCCN)C(=O)O	peptide	LA	yeast extracts	https://doi.org/10.7506/spkx1002-6630-201523057 
+KO119	Kokumi	0	Valerylprolyl alanine	CC(NC(=O)C1CCCN1C(=O)C(N)C(C)C)C(=O)O			meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO120	Kokumi	0	γ-l-glutamyl-β-alanyl-l-histidine	CC(NC(=O)CCC(N)C(=O)O)C(=O)NC(CC1=C[N]C=N1)C(=O)O	non-standard peptides	γ-EAH	enzymatic Synthesis 	https://doi.org/10.1021/acs.jafc.1c06965
+KO121	Kokumi	0	γ-Glu-Ala-Lys	CC(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCCC[N])C(=O)O	non-standard peptides	γ-EAK	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO122	Kokumi	0	γ-EAG	CC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EAG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519055
+KO123	Kokumi	0	γ-EA	CC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EA	cheese,chemical synthesis	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1016/j.foodchem.2020.128018
+KO124	Kokumi	0	Cinacalcet	CC(NCCCc1cccc(C(F)(F)F)c1)c1cccc2ccccc12			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO125	Kokumi	0	N-l-Lactoyl phenylalanine  	CC(O)C(=O)NC(Cc1ccccc1)C(=O)O			enzymatic Synthesis 	https://doi.org/10.1021/acs.jafc.2c00530 
+KO126	Kokumi	0	Phe-Thr	CC(O)C(NC(=O)C(N)Cc1ccccc1)C(=O)O	peptide	FT	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO127	Kokumi	0	γ-Glu-Thr-Gly	CC(O)C(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-ETG	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO128	Kokumi	0	γ-Glu-Thr	CC(O)C(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-ET	chemical synthesis	https://doi.org/10.1016/j.foodchem.2020.128018
+KO129	Kokumi	0	1-acetoxy-2-hydroxy-4-oxoheneicosa-5,12,15-triene	CC=CCC=CCCCCCC=CC(=O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO130	Kokumi	0	1-acetoxy-2-hydroxy-4-oxoheneicosa-12,15-diene	CC=CCC=CCCCCCCCC(=O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO131	Kokumi	0	Trans-(+)-S-propenyl-l-cysteine sulfoxide	CC=CS(=O)CC(N)C(=O)O			onion	https://doi.org/10.1271/bbb.58.108 
+KO132	Kokumi	0	γ-L-Glu-L-Cys-L-Cys-(+/−)-SO	CC=CS(=O)CC(NC(=O)C(CS)NC(=O)CCC(N)C(=O)O)C(=O)O			chive, ramson, leek, onions	https://www.surechembl.org/document/US-20110104351-A1
+KO133	Kokumi	0	γ-glutamyl-trans-S-propenyl-l-cysteine sulfoxide	CC=CS(=O)CC(NC(=O)CCC([N])C(=O)O)C(=O)O			onion	https://doi.org/10.1271/bbb.58.108 
+KO134	Kokumi	0	 γ-L-glutamyl-(E)-S-1-propenyl-L-cysteinyl-γ-L-glutamyl-(E)-S-1-propenyl-L-cysteine[γ-L-Glu-L-Cys-γ-L-Glu-L-Cys]	CC=CSCC(NC(=O)CC(NC(=O)C(CSC=CC)NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O			chive, ramson, leek, onions	https://www.surechembl.org/document/US-20110104351-A1
+KO135	Kokumi	0	glu-(E)-S-(propen-1-yl)-L-cys-(E)-S-(propen-1-yl)-L-cys-(+/−)-SO	CC=CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NC(CS(=O)C=CC)C(=O)O			chive, ramson, leek, onions	https://www.surechembl.org/document/US-20110104351-A1
+KO136	Kokumi	0	Ile-Val	CCC(C)C(N)C(=O)NC(C(=O)O)C(C)C	peptide	IV	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO137	Kokumi	0	Ile-Thr	CCC(C)C(N)C(=O)NC(C(=O)O)C(C)O	peptide	IT	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO138	Kokumi	0	Ile-Glu	CCC(C)C(N)C(=O)NC(CCC(=O)O)C(=O)O	peptide	IE	soybeans	https://doi.org/10.1002/jsfa.10626
+KO139	Kokumi	0	Ile-Gln	CCC(C)C(N)C(=O)NC(CCC(N)=O)C(=O)O	peptide	IQ	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO140	Kokumi	0	γ-Glu-Ala-Ile	CCC(C)C(NC(=O)C(C)NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EAI	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO141	Kokumi	0	γ-Glu-Ile-Lys	CCC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCCCN)C(=O)O	non-standard peptides	γ-EIK	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO142	Kokumi	0	γ-Glu-Ile-Met	CCC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NC(CCSC)C(=O)O	non-standard peptides	γ-EIM	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO143	Kokumi	0	γ-Glu-Ile-Gly	CCC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EIG	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO144	Kokumi	0	γ-EI	CCC(C)C(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EI	mung bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO145	Kokumi	0	N-acetylisoleucine	CCC(C)C(NC(C)=O)C(=O)O			yeast extracts,chemical synthesis	https://doi.org/10.1021/acs.jafc.9b01832;https://patents.justia.com/patent/20140127144
+KO146	Kokumi	0	γ-Glu-Abu-Gly	CCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O			bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1021/acs.jafc.2c03702
+KO147	Kokumi	0	(9Z,15E)-14-oxo-9,15-octadecadien-12-ynoic acid	CCC=CC(=O)C#CCC=CCCCCCCCC(=O)O			chanterelles (Cantharellus cibarius Fr.)	https://doi.org/10.1021/acs.jafc.0c02034
+KO148	Kokumi	0	γ-glutamylnorvaline	CCCC(NC(=O)CCC(N)C(=O)O)C(=O)NC(C(=O)O)C(C)C			chemical synthesis	https://doi.org/10.1248/cpb.c16-00293
+KO149	Kokumi	0	γ-glutamylnorvalylglycine	CCCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O			chemical synthesis	https://doi.org/10.1248/cpb.c16-00293
+KO150	Kokumi	0	3-(((4-amino-2-methylpyrimidin-5-yl)methyl)thio)pentan-2-one	CCCC(SCc1cnc(C)nc1N)C(C)=O			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO151	Kokumi	0	14,15-dehydrocrepenynic acid	CCCC=CC#CCC=CCCCCCCCC(=O)O			chanterelles (Cantharellus cibarius Fr.)	https://doi.org/10.1021/acs.jafc.0c02034
+KO152	Kokumi	0	14,15-dehydrocrepenynic acid methyl ester	CCCC=CC#CCC=CCCCCCCCC(=O)OC			chanterelles (Cantharellus cibarius Fr.)	https://doi.org/10.1021/acs.jafc.0c02034
+KO153	Kokumi	0	14,15-dehydrocrepenynic acid ethyl ester	CCCC=CC#CCC=CCCCCCCCC(=O)OCC			chanterelles (Cantharellus cibarius Fr.)	https://doi.org/10.1021/acs.jafc.0c02034
+KO154	Kokumi	0	N-pentanoyl-L-phenylalanine	CCCCC(=O)NC(Cc1ccccc1)C(=O)O			chemical synthesis	https://patents.justia.com/patent/20140127144
+KO155	Kokumi	0	γ-Glu-Val-Met	CCCCC(NC(=O)C(NC(=O)CCC(N)C(=O)O)C(C)C)C(=O)O	non-standard peptides	γ-EVM	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO156	Kokumi	0	1-acetoxy-2-hydroxy-4-oxo-octadeca-12-ene	CCCCC=CCCCCCCCC(=O)CC(O)CC(=O)C(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO157	Kokumi	0	N-Hexanoyl-L-leucine	CCCCCC(=O)NC(CC(C)C)C(=O)O			chemical synthesis	https://patents.justia.com/patent/20140127144
+KO158	Kokumi	0	1-acetoxy-2,4-dihydroxyheneicosa-12,15-diene	CCCCCC=CCC=CCCCCCCCC(O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO159	Kokumi	0	N-(1-oxooctyl)-l-tyrosine	CCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO160	Kokumi	0	N-(1-oxodecanyl)-l-tyrosine	CCCCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO161	Kokumi	0	N-(1-oxododecanyl)-l-tyrosine	CCCCCCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO162	Kokumi	0	1-acetoxy-2-hydroxy-4-oxoheptadecane	CCCCCCCCCCCCCC(=O)CC(O)COC(C)=O			vocado (Persea americana Mill.)	https://doi.org/10.1021/jf103848p
+KO163	Kokumi	0	N-(1-oxomyristinyl)-l-tyrosine	CCCCCCCCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO164	Kokumi	0	N-(1-oxopalmityl)-l-tyrosine	CCCCCCCCCCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO165	Kokumi	0	N-(1-oxooleoyl)-l-tyrosine	CCCCCCCCCCCCCCCCCC(=O)NC(Cc1ccc(O)cc1)C(=O)O			yeast extracts	https://doi.org/10.1021/acs.jafc.7b00975
+KO166	Kokumi	0	S-propyl-l-cysteine sulfoxide (propiin)	CCCS(=O)CC([NH3+])C(=O)[O-]			bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO167	Kokumi	0	theanine	CCNC(=O)CCC(N)C(=O)O			green tea (Camellia sinensis L.)	https://doi.org/10.3390/molecules27175677
+KO168	Kokumi	0	N-acetyl-L-theanine	CCNC(=O)CCC(NC(C)=O)C(=O)O			chemical synthesis	Tingting Duan. Research on strong feeling substances and bitter taste inhibitors containing amino acid structure. Huazhong Agricultural University, 2016.
+KO169	Kokumi	0	IQKEDVPSERY	CC[C@H](C)[C@H](N)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O)C(C)C	peptide	IQKEDVPSERY	pufferfish (Takifugu obscurus)	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=808d8813-6fb2-47e8-ac2c-2c5cdacda4d7
+KO170	Kokumi	0	IHNSLPQN	CC[C@H](C)[C@H](N)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(N)=O)C(=O)O			hydrolyzed milk proetin	https://doi.org/10.13982/j.mfst.1673-9078.2016.12.059
+KO171	Kokumi	0	DAGVIAGLNVLR	CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](C)NC(=O)[C@@H](N)CC(=O)O)C(C)C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)C(C)C	peptide	DAGVIAGLNVLR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+KO172	Kokumi	0	KDLFDPVIQD	CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)CCCCN)C(C)C)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	KDLFDPVIQD	chicken protein hydrolysate	https://doi.org/10.1111/ijfs.14122
+KO173	Kokumi	0	DEDEQPRPIP	CC[C@H](C)[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CC(=O)O)C(=O)N1CCC[C@H]1C(=O)O	peptide	DEDEQPRPIP	fermented soybean curds,Fermented_Soybean_Curds	https://doi.org/10.1021/acs.jafc.1c03431;https://doi.org/10.1016/j.foodchem.2022.134812
+KO174	Kokumi	0	RGENESEEEGAIVT	CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@@H](N)CCCNC(=N)N)C(=O)N[C@H](C(=O)N[C@H](C(=O)O)[C@@H](C)O)C(C)C	peptide	RGENESEEEGAIVT	peanut_protein_isolate_hydrolysate_(PPIH)	https://doi.org/10.1016/j.foodchem.2022.134812
+KO175	Kokumi	0	HLQLAIR	CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)Cc1c[nH]cn1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	HLQLAIR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+KO176	Kokumi	0	creatine	CN(CC(=O)O)C(=N)N			dried herring (Clupea pallasii) fillet	https://doi.org/10.1016/j.foodchem.2010.02.072
+KO177	Kokumi	0	creatinine	CN1CC(=O)N=C1N			dried herring (Clupea pallasii) fillet	https://doi.org/10.1016/j.foodchem.2010.02.072
+KO178	Kokumi	0	S-Methyl-L-cysteine sulfoxide	CS(=O)CC(N)C(=O)O			garlic,bean	 https://doi.org/10.1271/bbb1961.54.163;https://doi.org/10.1016/j.tifs.2019.07.022
+KO179	Kokumi	0	S-(Methyl)glutathione	CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O			tea,chemical synthesis	https://doi.org/10.3390/foods11152289;https://doi.org/10.1074/jbc.M109.029165
+KO180	Kokumi	0	γ-glutamyl-S-methyl-cysteine	CSCC(NC(=O)CCC(N)C(=O)O)C(=O)O			bean,chemical synthesis	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1074/jbc.M109.029165
+KO181	Kokumi	0	Val-Met	CSCCC(NC(=O)C(N)C(C)C)C(=O)O	peptide	VM	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO182	Kokumi	0	LM	CSCCC(NC(=O)C(N)CC(C)C)C(=O)O	peptide	LM	bovine bone marrow extracts	https://doi.org/10.1111/ijfs.13893
+KO183	Kokumi	0	CMT	CSCCC(NC(=O)C(N)CS)C(=O)NC(C(=O)O)C(C)O	peptide	CMT	bovine bone marrow extracts	https://doi.org/10.1111/ijfs.13893
+KO184	Kokumi	0	γ-EMG	CSCCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EMG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519065
+KO185	Kokumi	0	γ-EM	CSCCC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EM	matured gouda cheese,enzymatic Synthesis ,chemical synthesis	https://doi.org/10.1021/jf803376d;https://doi.org/10.1002/fsn3.1845;https://doi.org/10.1074/jbc.M109.029165
+KO186	Kokumi	0	γ-E-γ-EM	CSCCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-EM	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO187	Kokumi	0	γ-E-γ-E-γ-EM	CSCCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-EM	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO188	Kokumi	0	γ-E-γ-E-γ-E-γ-EM	CSCCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-EM	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO189	Kokumi	0	γ-E-γ-E-γ-E-γ-E-γ-EM	CSCCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-E-γ-EM	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO190	Kokumi	0	N-acetylmethionine	CSCCC(NC(C)=O)C(=O)O			yeast extracts,chemical synthesis,chemical synthesis	https://doi.org/10.1021/acs.jafc.9b01832;https://patents.justia.com/patent/20140127144;https://patents.justia.com/patent/20140127144
+KO191	Kokumi	0	MTTFTW	CSCC[C@H](N)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O)[C@@H](C)O)[C@@H](C)O)[C@@H](C)O	peptide	MTTFTW	soy sauce	https://doi.org/10.1021/acs.jafc.2c01688
+KO192	Kokumi	0	CMT	CSCC[C@H](NC(=O)[C@@H](N)CS)C(=O)N[C@H](C(=O)O)[C@@H](C)O	peptide	CMT	bovine_bone_marrow	https://doi.org/10.1016/j.foodchem.2022.134812
+KO193	Kokumi	0	Glu-His-Ala-Met-Leu-Asn	CSCC[C@H](NC(=O)[C@H](C)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H](N)CCC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)O	peptide	EHAMLN	pufferfish (Takifugu rubripes)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO194	Kokumi	0	WDDMEK	CSCC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	WDDMEK	Trachinotus_ovatus hydrolysate	https://doi.org/10.1016/j.foodchem.2022.134812
+KO195	Kokumi	0	VPYGPARDMP	CSCC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)C(C)C)C(=O)N1CCC[C@H]1C(=O)O	peptide	VPYGPARDMP	hydrolyzed milk proetin	https://doi.org/10.13982/j.mfst.1673-9078.2016.12.057
+KO196	Kokumi	0	γ-EEMFPSPR	CSCC[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)CC[C@@H]([N])C(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	non-standard peptides	γ-EEMFPSPR	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03941
+KO197	Kokumi	0	PVARMCR	CSCC[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1)C(C)C)C(=O)N[C@@H](CS)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	PVARMCR	pufferfish (Takifugu obscurus),pufferfish (Takifugu obscurus)	https://doi.org/10.1016/j.foodchem.2021.131124;https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=808d8813-6fb2-47e8-ac2c-2c5cdacda4d5
+KO198	Kokumi	0	Thr-Leu-Arg-Arg-Cys-Met	CSCC[C@H](NC(=O)[C@H](CS)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)[C@@H](C)O)C(=O)O	peptide	TLRRCM	pufferfish (Takifugu obscurus)	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO199	Kokumi	0	Asp-Pro-Leu-Arg-Tyr-Met	CSCC[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(=O)O)C(=O)O	peptide	DPLRYM	duck	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO200	Kokumi	0	Gly-Pro-Asp-Pro-Leu-Arg-Tyr-Met	CSCC[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(=O)O)NC(=O)[C@@H]1CCCN1C(=O)CN)C(=O)O	peptide	GPDPLRYM	duck	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO201	Kokumi	0	2-methyl-5-((methylthio)methyl)pyrimidin-4-amine	CSCc1cnc(C)nc1N			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO202	Kokumi	0	(4-amino-2-methylpyrimidin-5-yl)methanethiol  	CSc1cnc(C)nc1N			beef, pork	https://doi.org/10.1021/acs.jafc.0c01849
+KO203	Kokumi	0	TESSSE	C[C@@H](O)[C@H](N)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	TESSSE	peanut_protein_isolate_hydrolysate_(PPIH)	https://doi.org/10.1016/j.foodchem.2022.134812
+KO204	Kokumi	0	FTKK	C[C@@H](O)[C@H](NC(=O)[C@@H](N)Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)O	peptide	FTKK	butter,enzyme-modified butter	https://doi.org/10.1002/jsfa.12034;https://doi.org/10.1016/j.foodchem.2022.134812
+KO205	Kokumi	0	γ-EGGCYTP	C[C@@H](O)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CS)NC(=O)CNC(=O)CNC(=O)CC[C@@H]([N])C(=O)O)C(=O)N1CCC[C@H]1C(=O)O	non-standard peptides	γ-EGGCYTP	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03943
+KO206	Kokumi	0	AGFAGDDAPR	C[C@H](N)C(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O	peptide	AGFAGDDAPR	Takifugu_rubripes	https://doi.org/10.1016/j.foodchem.2022.134812
+KO207	Kokumi	0	aspartyl-alanyl-tryptophyl-proline	C[C@H](NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N1CCC[C@H]1C(=O)O	peptide	DAWP	meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO208	Kokumi	0	PGPAGPAGP	C[C@H](NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)[C@@H]1CCCN1)C(=O)NCC(=O)N1CCC[C@H]1C(=O)O	peptide	PGPAGPAGP	the_hydrolysates_of_Sanhuang_Chicken	https://doi.org/10.1016/j.foodchem.2022.134812
+KO209	Kokumi	0	γ-ENDPARP	C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(N)=O)NC(=O)CC[C@@H]([N])C(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N1CCC[C@H]1C(=O)O	non-standard peptides	γ-ENDPARP	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03945
+KO210	Kokumi	0	(4-amino-2-methylpyrimidin-5-yl)methanethiol	Cc1ncc(CS)c(N)n1			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO211	Kokumi	0	S-((4-amino-2-methylpyrimidin-5-yl)methyl)-l-cysteinylglycine	Cc1ncc(CSCC(N)C(=O)NC(=O)O)c(N)n1			beef, pork	https://doi.org/10.1021/acs.jafc.0c01849
+KO212	Kokumi	0	(S)-((4-amino-2-methylpyrimidin-5-yl)methyl)-l-cysteine	Cc1ncc(CSCC(N)C(=O)O)c([N])n1			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO213	Kokumi	0	(S)-3-((((4-amino-2-methylpyrimidin-5-yl)methyl)thio)methyl)piperazine-2,5-dione	Cc1ncc(CSCC2NC(=O)CNC2=O)c(N)n1			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO214	Kokumi	0	5-(((furan-2-ylmethyl)thio)methyl)-2-methylpyrimidin-4-amine	Cc1ncc(CSCc2ccco2)c(N)n1			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO215	Kokumi	0	2-methyl-5-(((2-methylfuran-3-yl)thio)methyl)pyrimidin-4-amine	Cc1ncc(CSc2ccoc2C)c(N)n1			yeast extracts	https://doi.org/10.1021/acs.jafc.9b05896
+KO216	Kokumi	0	thiamine	Cc1ncc(C[n+]2csc(CCO)c2C)c(N)n1			beef, pork	https://doi.org/10.1021/acs.jafc.0c01849
+KO217	Kokumi	0	γ-ENG	N=C(N)NCCCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-ENG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519057
+KO218	Kokumi	0	γ-Glu-Arg	N=C(N)NCCCC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-ER	chemical synthesis	https://doi.org/10.1016/j.foodchem.2020.128018
+KO219	Kokumi	0	RWDGRG	N=C(N)NCCC[C@H](NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](N)CCCNC(=N)N)C(=O)NCC(=O)O	peptide	RWDGRG	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO220	Kokumi	0	Asp-Arg-Glu-Lys-Phe-Asp-Glu	N=C(N)NCCC[C@H](NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	DREKFDE	fermented soybean curds,nan	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f6;https://doi.org/10.1016/j.foodchem.2022.134812
+KO221	Kokumi	0	DEGEQPRPFP	N=C(N)NCCC[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CC(=O)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)O	peptide	DEGEQPRPFP	fermented soybean curds,Fermented_Soybean_Curds	https://doi.org/10.1021/acs.jafc.1c03431;https://doi.org/10.1016/j.foodchem.2022.134812
+KO222	Kokumi	0	Lys-Gly-Arg-Tyr-Glu-Arg	N=C(N)NCCC[C@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@@H](N)CCCCN)C(=O)O	peptide	KGRYER	pufferfish (Takifugu obscurus),Takifugu_obscurus	https://doi.org/10.13386/j.issn1002-0306.2020030207;https://doi.org/10.1016/j.foodchem.2022.134812
+KO223	Kokumi	0	DFKREP	N=C(N)NCCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N1CCC[C@H]1C(=O)O	peptide	DFKREP		https://doi.org/10.1016/j.foodchem.2022.134812
+KO224	Kokumi	0	RPHR	N=C(N)NCCC[C@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CCCNC(=N)N)C(=O)O	peptide	RPHR	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO225	Kokumi	0	HFR	N=C(N)NCCC[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)Cc1c[nH]cn1)C(=O)O	peptide	HFR	Takifugu_obscurus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO226	Kokumi	0	γ-ERG	N=C(NCCCC(N)C(=O)NCC(=O)O)NC(=O)CCC(N)C(=O)O	non-standard peptides	γ-ERG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519056
+KO227	Kokumi	0	γ-Glu-Asn	NC(=O)CC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EN	chemical synthesis	https://doi.org/10.1016/j.foodchem.2020.128018
+KO228	Kokumi	0	Phe-Gln	NC(=O)CCC(NC(=O)C(N)Cc1ccccc1)C(=O)O	peptide	FQ	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO229	Kokumi	0	γ-EQG	NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EQG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519059
+KO230	Kokumi	0	γ-EQ	NC(=O)CCC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EQ	matured gouda cheese	https://doi.org/10.1021/jf803376d
+KO231	Kokumi	0	Asp-Pro	NC(CC(=O)O)C(=O)N1CCCC1C(=O)O	peptide	DP	soy sauce	https://doi.org/10.1111/ijfs.14271
+KO232	Kokumi	0	Val-Hyp	NC(CCC(=O)N1CC(O)CC1C(=O)O)C(=O)O	non-standard peptides		fish sauce	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f11
+KO233	Kokumi	0	γ-Glu-Pro-Ser	NC(CCC(=O)N1CCCC1C(=O)NC(CO)C(=O)O)C(=O)O	non-standard peptides	γ-EPS	compute	https://doi.org/10.1016/j.foodres.2022.111932
+KO234	Kokumi	0	γ-Glu-Pro-Ala	NC(CCC(=O)N1CCCC1C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EPA	compute,chemical synthesis	https://doi.org/10.1016/j.foodres.2022.111932;https://doi.org/10.1074/jbc.M109.029165
+KO235	Kokumi	0	γ-ED	NC(CCC(=O)NC(CC(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-ED	mung bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO236	Kokumi	0	γ-EHG	NC(CCC(=O)NC(CC1=C[N]C=N1)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EHG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519062
+KO237	Kokumi	0	γ-EWG	NC(CCC(=O)NC(CC1=C[N]c2ccccc21)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EWG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519063
+KO238	Kokumi	0	γ-Glu-γ-Glu-γ-Glu-γ-Glu-γ-Glu-Phe	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(Cc1ccccc1)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-E-γ-EF	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO239	Kokumi	0	γ‐Glu-γ-Glu-γ-Glu-γ-Glu-Tyr	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(Cc1ccc(O)cc1)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-EY	enzymatic Synthesis 	https://doi.org/10.1002/fsn3.1845
+KO240	Kokumi	0	γ-Glu-γ-Glu-γ-Glu-γ-Glu-Phe	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(Cc1ccccc1)C(=O)O)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-E-γ-EF	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO241	Kokumi	0	γ‐Glu-γ-Glu-γ-Glu-Tyr	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(Cc1ccc(O)cc1)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-EY	enzymatic Synthesis 	https://doi.org/10.1002/fsn3.1845
+KO242	Kokumi	0	γ-Glu-γ-Glu-γ-Glu-Phe	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)NC(Cc1ccccc1)C(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-E-γ-EF	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO243	Kokumi	0	γ-Glu-γ-Glu-Glu	NC(CCC(=O)NC(CCC(=O)NC(CCC(=O)O)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-EE	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO244	Kokumi	0	γ‐Glu-γ-Glu-Tyr	NC(CCC(=O)NC(CCC(=O)NC(CCc1ccc(O)cc1)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-EY	enzymatic Synthesis 	https://doi.org/10.1002/fsn3.1845
+KO245	Kokumi	0	γ-Glu-γ-Glu-Phe	NC(CCC(=O)NC(CCC(=O)NC(Cc1ccccc1)C(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-E-γ-EF	bean,enzymatic Synthesis 	https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+KO246	Kokumi	0	γ-EEG	NC(CCC(=O)NC(CCC(=O)O)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EEG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519060
+KO247	Kokumi	0	γ-EE	NC(CCC(=O)NC(CCC(=O)O)C(=O)O)C(=O)O	non-standard peptides	γ-EE	matured gouda cheese	https://doi.org/10.1021/jf803376d
+KO248	Kokumi	0	γ-Glu-Ser-Tyr	NC(CCC(=O)NC(CO)C(=O)NC(Cc1ccc(O)cc1)C(=O)O)C(=O)O	non-standard peptides	γ-ESY	peanut meal	https://doi.org/10.1021/acs.jafc.3c01467
+KO249	Kokumi	0	γ-Glu-Ser-Gly	NC(CCC(=O)NC(CO)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-ESG	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO250	Kokumi	0	γ-Glu-Ser	NC(CCC(=O)NC(CO)C(=O)O)C(=O)O	non-standard peptides	γ-ES	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO251	Kokumi	0	γ-ECG	NC(CCC(=O)NC(CS)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-ECG	chemical synthesis,soybean extracts, yeast	https://doi.org/10.1074/jbc.M109.029165;https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f12
+KO252	Kokumi	0	γ-l-Glutamyl-l-cysteinyl-β-alanine	NC(CCC(=O)NC(CS)C(=O)NCCC(=O)O)C(=O)O	non-standard peptides	γ-EC-β-A	bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO253	Kokumi	0	γ-Glu-Cys	NC(CCC(=O)NC(CS)C(=O)O)C(=O)O	non-standard peptides	γ-EC	soybeans	https://doi.org/10.1002/jsfa.10626
+KO254	Kokumi	0	γ-Glu-Cys(SNO)-Gly	NC(CCC(=O)NC(CSNO)C(=O)NCC(=O)O)C(=O)O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO255	Kokumi	0	γ-EW	NC(CCC(=O)NC(Cc1c[nH]c2ccccc12)C(=O)O)C(=O)O	non-standard peptides	γ-EW	mung bean	https://doi.org/10.1016/j.tifs.2019.07.022
+KO256	Kokumi	0	γ-EYG	NC(CCC(=O)NC(Cc1ccc(O)cc1)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EYG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519054
+KO257	Kokumi	0	γ-EY	NC(CCC(=O)NC(Cc1ccc(O)cc1)C(=O)O)C(=O)O	non-standard peptides	γ-EY	yeast	https://doi.org/10.1002/jsfa.7058
+KO258	Kokumi	0	γ-EFG	NC(CCC(=O)NC(Cc1ccccc1)C(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EFG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519066
+KO259	Kokumi	0	γ-EF	NC(CCC(=O)NC(Cc1ccccc1)C(=O)O)C(=O)O	non-standard peptides	γ-EF	soybean seed,enzymatic Synthesis 	https://doi.org/10.1080/09168451.2017.1372179;https://doi.org/10.1002/fsn3.1845
+KO260	Kokumi	0	γ-EH	NC(CCC(=O)NC(Cc1cnc[nH]1)C(=O)O)C(=O)O	non-standard peptides	γ-EH	matured gouda cheese	https://doi.org/10.1021/jf803376d
+KO261	Kokumi	0	γ-EGS	NC(CCC(=O)NCC(=O)NC(CO)C(=O)O)C(=O)O	non-standard peptides	γ-EGS	soybeans	https://doi.org/10.7506/spkx1002-6630-201523057 
+KO262	Kokumi	0	γ-EGG	NC(CCC(=O)NCC(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EGG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519061
+KO263	Kokumi	0	γ-EG	NC(CCC(=O)NCC(=O)O)C(=O)O	non-standard peptides	γ-EG	matured gouda cheese	https://doi.org/10.1021/jf803376d
+KO264	Kokumi	0	γ-glutamyl-taurine	NC(CCC(=O)NCCS(=O)(=O)O)C(=O)O			enzymatic Synthesis ,chemical synthesis	https://doi.org/10.1021/acs.jafc.2c03702;https://doi.org/10.1074/jbc.M109.029165
+KO265	Kokumi	0	EY	NC(CCC(=O)O)C(=O)NC(Cc1ccc(O)cc1)C(=O)O	peptide	EY	yeast extracts	https://doi.org/10.3969/j.issn.1000-9973.2019.03.042
+KO266	Kokumi	0	alpha-N-formyl-L-lysine	NC(CCCCNC=O)C(=O)O			chemical synthesis	https://patents.justia.com/patent/20140127144
+KO267	Kokumi	0	serine	NC(CO)C(=O)O	peptide	S	Pufferfish (Takifugu obscurus)	https://doi.org/10.1021/acs.jafc.8b06047
+KO268	Kokumi	0	Trp	NC(Cc1c[nH]c2ccccc12)C(=O)O	peptide	W	fermented salamis 	https://doi.org/10.3390/foods10092003
+KO269	Kokumi	0	Tyr-Glu	NC(Cc1ccc(O)cc1)C(=O)NC(CCC(=O)O)C(=O)O	peptide	YE	yeast extracts	https://doi.org/10.13386/j.issn1002-0306.2020030207
+KO270	Kokumi	0	Tyr	NC(Cc1ccc(O)cc1)C(=O)O	peptide	Y	fermented salamis 	https://doi.org/10.3390/foods10092003
+KO271	Kokumi	0	Phe-Glu	NC(Cc1ccccc1)C(=O)NC(CCC(=O)O)C(=O)O	peptide	FE	beef	https://doi.org/10.1016/j.jchromb.2018.10.025
+KO272	Kokumi	0	Phe	NC(Cc1ccccc1)C(=O)O	peptide	F	fermented salamis 	https://doi.org/10.3390/foods10092003
+KO273	Kokumi	0	histidine	NC(Cc1cnc[nH]1)C(=O)O	peptide	H	chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO274	Kokumi	0	CPR	NC(N)=NCCCC(NC(=O)C1CCCN1C(=O)C(N)CS)C(=O)O	peptide	CPR	bovine bone marrow extracts	https://doi.org/10.1111/ijfs.13893
+KO275	Kokumi	0	Gly-Pro	NCC(=O)N1CCCC1C(=O)O	peptide	GP	fish sauce	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f10
+KO276	Kokumi	0	Gly-Cys	NCC(=O)NC(CS)C(=O)O	peptide	GC	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO277	Kokumi	0	GHGD	NCC(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	GHGD	yeast extract	https://doi.org/10.1016/j.foodchem.2022.134812
+KO278	Kokumi	0	Gly-His-Gly-Asp	NCC(=O)N[C@@H](Cc1cnc[nH]1)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)O	peptide	GHGD	mushroom (Agaricus bisporus)	https://doi.org/10.3390/foods8020043
+KO279	Kokumi	0	L-Ornithine	NCCCC(N)C(=O)O			meat, fish, dairy, egg	https://doi.org/10.3390/nu13113749
+KO280	Kokumi	0	γ-Glu-Orn	NCCCC(NC(=O)CCC(N)C(=O)O)C(=O)O			chemical synthesis	https://doi.org/10.1074/jbc.M109.029165
+KO281	Kokumi	0	lysyl-aspartyl-glutaminyl-proline 	NCCCC[C@H](N)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCC(N)=O)C(=O)N1CCC[C@H]1C(=O)O	peptide	KDQP	meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO282	Kokumi	0	DGFP	N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)O	peptide	DGFP	soy sauce	https://doi.org/10.1021/acs.jafc.2c01688
+KO283	Kokumi	0	DFE	N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(=O)O)C(=O)O	peptide	DFE	T._halophilus	https://doi.org/10.1016/j.foodchem.2022.134812
+KO284	Kokumi	0	EGF	N[C@@H](CCC(=O)O)C(=O)NCC(=O)N[C@@H](Cc1ccccc1)C(=O)O	peptide	EGF	peanut_protein_isolate_hydrolysate_(PPIH)	https://doi.org/10.1016/j.foodchem.2022.134812
+KO285	Kokumi	0	tyrosyl-glycyl-aspartyl-glycine	N[C@@H](Cc1ccc(O)cc1)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)O	peptide	YGDG	meat, fish, dairy, egg	https://doi.org/10.1021/acs.jafc.9b00905
+KO286	Kokumi	0	PC	O=C(O)C(CS)NC(=O)C1CCCN1		PC	bovine bone marrow extracts	https://doi.org/10.1111/ijfs.13893
+KO287	Kokumi	0	succinic acid	O=C(O)CCC(=O)O			Pufferfish (Takifugu obscurus)	https://doi.org/10.1021/acs.jafc.8b06047
+KO288	Kokumi	0	Pro-Glu-His	O=C(O)CCC(NC(=O)C1CCCN1)C(=O)NC(Cc1cnc[nH]1)C(=O)O	peptide	PEH	bovine bone extract	https://doi.org/10.1111/jfpp.15778
+KO289	Kokumi	0	Pro-Glu	O=C(O)CCC(NC(=O)C1CCCN1)C(=O)O	peptide	PE	soybean	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f8
+KO290	Kokumi	0	ECG	O=C(OC1Cc2c(O)cc(O)cc2OC1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1	peptide	ECG	animals, plants	https://doi.org/10.3969/j.issn.1000-9973.2019.03.042
+KO291	Kokumi	0	pGlu-Cys	O=C1CCC(C(=O)NC(CS)C(=O)O)N1	non-standard peptides	p-EC	mushroom (Agaricus bisporus)	https://doi.org/10.1021/acs.jafc.1c04479
+KO292	Kokumi	0	N-formyl-L-phenylalanine	O=CNC(Cc1ccccc1)C(=O)O			chemical synthesis,chemical synthesis,chemical synthesis	https://patents.justia.com/patent/20140127144;https://patents.justia.com/patent/20140127144;https://patents.justia.com/patent/20140127144
+KO293	Kokumi	0	N-formyl glycine	O=CNCC(=O)O			chemical synthesis	https://patents.justia.com/patent/20140127144
+KO294	Kokumi	0	IMP	O=c1[nH]cnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O			Pufferfish (Takifugu obscurus)	https://doi.org/10.1021/acs.jafc.8b06047
+KO295	Kokumi	0	raffinose	OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O			soybean seeds	https://doi.org/10.3136/fstr.24.1111
+KO296	Kokumi	0	stachyose	OCC1OC(OCC2OC(OCC3OC(OC4(CO)OC(CO)C(O)C4O)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O			soybean seeds	https://doi.org/10.3136/fstr.24.1111
+KO297	Kokumi	0	DSE	S=C([S-])NCCNC(=S)[S-].[Na+].[Na+]			dried scallops	https://doi.org/10.1021/acs.jafc.1c05257
+KO298	Kokumi	0	γ-EKG	[N]CCCCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O	non-standard peptides	γ-EKG	chemical synthesis	https://doi.org/10.7506/spkx1002-6630-201519064
+KO299	Kokumi	0	γ-Glu-Lys	[N]CCCCC(NC(=O)CCC(N)C(=O)O)C(=O)O	non-standard peptides	γ-EK	shrimp	https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f13
+KO300	Kokumi	0	γ-EDNFPP	[N][C@H](CCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)O)C(=O)O	non-standard peptides	γ-EDNFPP	mushroom (Pleurotus geesteranus)	https://doi.org/10.1021/acs.jafc.2c03946

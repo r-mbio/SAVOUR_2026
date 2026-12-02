@@ -1,0 +1,97 @@
+{
+ "n_worlds": 3000,
+ "note": "extension priors are assumptions set after seeing the published range: not an independent test",
+ "plans": {
+  "autolysis only, no added enzyme (50 C, pH 5.3, 24 h)": {
+   "gmp_base": {
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0
+   },
+   "gmp_with_extension": {
+    "p10": 0.01173773183195591,
+    "p50": 0.041182208174041446,
+    "p90": 0.1154572954712335
+   },
+   "total_5nmp_base": {
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0
+   },
+   "total_5nmp_with_extension": {
+    "p10": 0.04394958067897706,
+    "p50": 0.1529703570684751,
+    "p90": 0.4290181185168557
+   },
+   "max_abs_mass_closure_error": 7.993605777301127e-15
+  },
+  "phosphodiesterase-like (nuclease P1 0.3 g, 60 C, pH 5.3, 8 h, after autolysis)": {
+   "gmp_base": {
+    "p10": 0.002333088594464551,
+    "p50": 0.03835556842770081,
+    "p90": 0.24355378492000304
+   },
+   "gmp_with_extension": {
+    "p10": 0.0018329038417834627,
+    "p50": 0.034000460124475176,
+    "p90": 0.2311069630293488
+   },
+   "total_5nmp_base": {
+    "p10": 0.008726115681870114,
+    "p50": 0.1433088395541787,
+    "p90": 0.92083092228087
+   },
+   "total_5nmp_with_extension": {
+    "p10": 0.006901643185890909,
+    "p50": 0.12755464659748267,
+    "p90": 0.8721560773559682
+   },
+   "max_abs_mass_closure_error": 1.0658141036401503e-14
+  },
+  "model's best plan (heat step, P1 70 C 6 h, AMP deaminase)": {
+   "gmp_base": {
+    "p10": 1.4894801865896452,
+    "p50": 1.8876393477496092,
+    "p90": 2.3474530540808445
+   },
+   "gmp_with_extension": {
+    "p10": 1.4894310873886123,
+    "p50": 1.8873359290744092,
+    "p90": 2.347257978896562
+   },
+   "total_5nmp_base": {
+    "p10": 5.65757529884088,
+    "p50": 7.091689480244792,
+    "p90": 8.699618911733545
+   },
+   "total_5nmp_with_extension": {
+    "p10": 5.657508991174323,
+    "p50": 7.091145041848136,
+    "p90": 8.698768348921586
+   },
+   "max_abs_mass_closure_error": 1.2434497875801753e-14
+  }
+ },
+ "comparison": {
+  "autolysis_only": {
+   "published_g_per_100g": [
+    0.082,
+    0.907
+   ],
+   "base_share_of_worlds_inside": 0.0,
+   "extension_share_of_worlds_inside": 0.199,
+   "extension_share_below_published_minimum": 0.801
+  },
+  "pde_like": {
+   "published_best_g_per_100g": 0.93,
+   "extension_p50": 0.034000460124475176,
+   "ratio_published_best_to_model_p50": 27.352571012135833
+  },
+  "best_plan_total": {
+   "published_approx_g_per_100g": 2.0,
+   "model_p50": 7.091145041848136,
+   "ratio_model_to_published": 3.545572520924068
+  }
+ },
+ "reading": "The extension closes the structural gap: autolysis with no added enzyme now gives GMP above zero (median 0.041 g/100 g, against exactly 0 before). It does not reproduce the published range: only 20% of worlds reach 0.082-0.907 g/100 g and 80% fall below it. The phosphodiesterase-like plan gives a median of 0.034 against a published best of 0.93, about 27 times too low, while the heat-treated best plan stays about 3.5 times above the published total. The two errors have opposite signs (too low without heat, too high with it), which is what a wrong phosphatase amount or temperature response would produce; this was not tested. The phosphatase is also the suspect in the dried-shiitake data. It was left untuned on purpose. These priors are assumptions; no number here is a measurement."
+}

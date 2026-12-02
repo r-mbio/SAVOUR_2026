@@ -1,0 +1,3780 @@
+{
+ "zhang2008": {
+  "issue": "52",
+  "DOI": "10.1073/pnas.0810174106",
+  "type": "journal-article",
+  "page": "20930-20934",
+  "title": [
+   "Molecular mechanism for the umami taste synergism"
+  ],
+  "volume": "105",
+  "author": [
+   {
+    "given": "Feng",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Boris",
+    "family": "Klebansky",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "BioPredict, Incorporated, Suite 201, 660 Kinderkamack Road, Oradell, NJ 07649"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard M.",
+    "family": "Fine",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "BioPredict, Incorporated, Suite 201, 660 Kinderkamack Road, Oradell, NJ 07649"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hong",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexey",
+    "family": "Pronin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Haitian",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Catherine",
+    "family": "Tachdjian",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaodong",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Senomyx, Incorporated, 4767 Nexus Centre Drive, San Diego, CA 92121; and"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Proceedings of the National Academy of Sciences"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     12,
+     30
+    ]
+   ]
+  }
+ },
+ "maruyama2012": {
+  "issue": "4",
+  "DOI": "10.1371/journal.pone.0034489",
+  "type": "journal-article",
+  "page": "e34489",
+  "title": [
+   "Kokumi Substances, Enhancers of Basic Tastes, Induce Responses in Calcium-Sensing Receptor Expressing Taste Cells"
+  ],
+  "volume": "7",
+  "author": [
+   {
+    "given": "Yutaka",
+    "family": "Maruyama",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Reiko",
+    "family": "Yasuda",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Motonaka",
+    "family": "Kuroda",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuzuru",
+    "family": "Eto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "PLoS ONE"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     4,
+     12
+    ]
+   ]
+  }
+ },
+ "meyerhof2010": {
+  "issue": "2",
+  "DOI": "10.1093/chemse/bjp092",
+  "type": "journal-article",
+  "page": "157-170",
+  "title": [
+   "The Molecular Receptive Ranges of Human TAS2R Bitter Taste Receptors"
+  ],
+  "volume": "35",
+  "author": [
+   {
+    "given": "Wolfgang",
+    "family": "Meyerhof",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Claudia",
+    "family": "Batram",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christina",
+    "family": "Kuhn",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne",
+    "family": "Brockhoff",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elke",
+    "family": "Chudoba",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bernd",
+    "family": "Bufe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Giovanni",
+    "family": "Appendino",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maik",
+    "family": "Behrens",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Chemical Senses"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     12,
+     18
+    ]
+   ]
+  }
+ },
+ "toelstede2008": {
+  "issue": "9",
+  "DOI": "10.1021/jf900280j",
+  "type": "journal-article",
+  "page": "3738-3748",
+  "title": [
+   "Kokumi-Active Glutamyl Peptides in Cheeses and Their Biogeneration by Penicillium roquefortii"
+  ],
+  "volume": "57",
+  "author": [
+   {
+    "given": "Simone",
+    "family": "Toelstede",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institut f\u00fcr Lebensmittelchemie, Universit\u00e4t M\u00fcnster, Corrensstrasse 45, D-48149 M\u00fcnster, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Hofmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Agricultural and Food Chemistry"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     4,
+     1
+    ]
+   ]
+  }
+ },
+ "dunkel2007": {
+  "issue": "16",
+  "DOI": "10.1021/jf071276u",
+  "type": "journal-article",
+  "page": "6712-6719",
+  "title": [
+   "Molecular and Sensory Characterization of \u03b3-Glutamyl Peptides as Key Contributors to the Kokumi Taste of Edible Beans (\n                    <i>Phaseolus vulgaris</i>\n                    L.)"
+  ],
+  "volume": "55",
+  "author": [
+   {
+    "given": "Andreas",
+    "family": "Dunkel",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institut f\u00fcr Lebensmittelchemie, Universit\u00e4t M\u00fcnster, Corrensstrasse 45, D-48149 M\u00fcnster, Germany, and Lehrstuhl f\u00fcr Lebensmittelchemie und Molekulare Sensorik, Technische Universit\u00e4t M\u00fcnchen, Lise-Meitner-Strasse 34, D-85350 Freising-Weihenstephan, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jessica",
+    "family": "K\u00f6ster",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institut f\u00fcr Lebensmittelchemie, Universit\u00e4t M\u00fcnster, Corrensstrasse 45, D-48149 M\u00fcnster, Germany, and Lehrstuhl f\u00fcr Lebensmittelchemie und Molekulare Sensorik, Technische Universit\u00e4t M\u00fcnchen, Lise-Meitner-Strasse 34, D-85350 Freising-Weihenstephan, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Hofmann",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institut f\u00fcr Lebensmittelchemie, Universit\u00e4t M\u00fcnster, Corrensstrasse 45, D-48149 M\u00fcnster, Germany, and Lehrstuhl f\u00fcr Lebensmittelchemie und Molekulare Sensorik, Technische Universit\u00e4t M\u00fcnchen, Lise-Meitner-Strasse 34, D-85350 Freising-Weihenstephan, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Agricultural and Food Chemistry"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     7,
+     7
+    ]
+   ]
+  }
+ },
+ "maehashi2008": {
+  "issue": "4",
+  "DOI": "10.1016/j.bbrc.2007.11.070",
+  "type": "journal-article",
+  "page": "851-855",
+  "title": [
+   "Bitter peptides activate hTAS2Rs, the human bitter receptors"
+  ],
+  "volume": "365",
+  "author": [
+   {
+    "given": "Kenji",
+    "family": "Maehashi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mami",
+    "family": "Matano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hong",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lynn A.",
+    "family": "Vo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yasushi",
+    "family": "Yamamoto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Liquan",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Biochemical and Biophysical Research Communications"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     1
+    ]
+   ]
+  }
+ },
+ "nuemket2017": {
+  "issue": "1",
+  "DOI": "10.1038/ncomms15530",
+  "type": "journal-article",
+  "title": [
+   "Structural basis for perception of diverse chemical substances by T1r taste receptors"
+  ],
+  "volume": "8",
+  "author": [
+   {
+    "given": "Nipawan",
+    "family": "Nuemket",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Norihisa",
+    "family": "Yasui",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuko",
+    "family": "Kusakabe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yukiyo",
+    "family": "Nomura",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nanako",
+    "family": "Atsumi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shuji",
+    "family": "Akiyama",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eriko",
+    "family": "Nango",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yukinari",
+    "family": "Kato",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mika K.",
+    "family": "Kaneko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Junichi",
+    "family": "Takagi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maiko",
+    "family": "Hosotani",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Atsuko",
+    "family": "Yamashita",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nature Communications"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5,
+     23
+    ]
+   ]
+  },
+  "article-number": "15530"
+ },
+ "geng2016": {
+  "DOI": "10.7554/elife.13662",
+  "title": [
+   "Structural mechanism of ligand activation in human calcium-sensing receptor"
+  ],
+  "author": [
+   {
+    "given": "Yong",
+    "family": "Geng",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     },
+     {
+      "name": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lidia",
+    "family": "Mosyak",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Igor",
+    "family": "Kurinov",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry and Chemical Biology, Cornell University, Ithaca, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hao",
+    "family": "Zuo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Emmanuel",
+    "family": "Sturchler",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Molecular Therapeutics, The Scripps Translational Science Institute, Jupiter, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tat Cheung",
+    "family": "Cheng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Prakash",
+    "family": "Subramanyam",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Physiology and Cellular Biophysics, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alice P",
+    "family": "Brown",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Life and Environmental Sciences, University of Sydney, New South Wales, Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sarah C",
+    "family": "Brennan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Life and Environmental Sciences, University of Sydney, New South Wales, Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hee-chang",
+    "family": "Mun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Life and Environmental Sciences, University of Sydney, New South Wales, Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Bush",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yan",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Trang X",
+    "family": "Nguyen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Psychiatry, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Baohua",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Donald D",
+    "family": "Chang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Physiology and Cellular Biophysics, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthias",
+    "family": "Quick",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Psychiatry, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arthur D",
+    "family": "Conigrave",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Life and Environmental Sciences, University of Sydney, New South Wales, Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Henry M",
+    "family": "Colecraft",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Physiology and Cellular Biophysics, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patricia",
+    "family": "McDonald",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Molecular Therapeutics, The Scripps Translational Science Institute, Jupiter, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9330-0963",
+    "authenticated-orcid": true,
+    "given": "Qing R",
+    "family": "Fan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pharmacology, Columbia University, New York, United States"
+     },
+     {
+      "name": "Department of Pathology and Cell Biology, Columbia University, New York, United States"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     7,
+     19
+    ]
+   ]
+  },
+  "container-title": [
+   "eLife"
+  ],
+  "volume": "5",
+  "article-number": "e13662",
+  "type": "journal-article"
+ },
+ "clemente2000": {
+  "issue": "7",
+  "DOI": "10.1016/s0924-2244(01)00007-3",
+  "type": "journal-article",
+  "page": "254-262",
+  "title": [
+   "Enzymatic protein hydrolysates in human nutrition"
+  ],
+  "volume": "11",
+  "author": [
+   {
+    "given": "Alfonso",
+    "family": "Clemente",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Trends in Food Science &amp; Technology"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000,
+     7
+    ]
+   ]
+  }
+ },
+ "tavano2013": {
+  "DOI": "10.1016/j.molcatb.2013.01.011",
+  "title": [
+   "Protein hydrolysis using proteases: An important tool for food biotechnology"
+  ],
+  "author": [
+   {
+    "given": "Olga Luisa",
+    "family": "Tavano",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Molecular Catalysis B: Enzymatic"
+  ],
+  "volume": "90",
+  "page": "1-11",
+  "type": "journal-article"
+ },
+ "saha2001": {
+  "issue": "5",
+  "DOI": "10.1016/s0734-9750(01)00070-2",
+  "type": "journal-article",
+  "page": "355-370",
+  "title": [
+   "Debittering of protein hydrolyzates"
+  ],
+  "volume": "19",
+  "author": [
+   {
+    "given": "Badal C",
+    "family": "Saha",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kiyoshi",
+    "family": "Hayashi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Biotechnology Advances"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     9
+    ]
+   ]
+  }
+ },
+ "minkiewicz2019": {
+  "issue": "23",
+  "DOI": "10.3390/ijms20235978",
+  "type": "journal-article",
+  "page": "5978",
+  "title": [
+   "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities"
+  ],
+  "volume": "20",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-0481-1196",
+    "authenticated-orcid": false,
+    "given": "Piotr",
+    "family": "Minkiewicz",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Chair of Food Biochemistry, University of Warmia and Mazury in Olsztyn, Plac Cieszy\u0144ski 1, 10-726 Olsztyn-Kortowo, Poland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5068-0428",
+    "authenticated-orcid": false,
+    "given": "Anna",
+    "family": "Iwaniak",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Chair of Food Biochemistry, University of Warmia and Mazury in Olsztyn, Plac Cieszy\u0144ski 1, 10-726 Olsztyn-Kortowo, Poland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6084-1985",
+    "authenticated-orcid": false,
+    "given": "Ma\u0142gorzata",
+    "family": "Darewicz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Chair of Food Biochemistry, University of Warmia and Mazury in Olsztyn, Plac Cieszy\u0144ski 1, 10-726 Olsztyn-Kortowo, Poland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "International Journal of Molecular Sciences"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     27
+    ]
+   ]
+  }
+ },
+ "dagan2019": {
+  "issue": "D1",
+  "DOI": "10.1093/nar/gky974",
+  "type": "journal-article",
+  "page": "D1179-D1185",
+  "title": [
+   "BitterDB: taste ligands and receptors database in 2019"
+  ],
+  "volume": "47",
+  "author": [
+   {
+    "given": "Ayana",
+    "family": "Dagan-Wiener",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antonella",
+    "family": "Di\u00a0Pizio",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ido",
+    "family": "Nissim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Malkeet S",
+    "family": "Bahia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nitzan",
+    "family": "Dubovski",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eitan",
+    "family": "Margulis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Masha Y",
+    "family": "Niv",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Fritz Haber Center for Molecular Dynamics, The Hebrew University, Jerusalem 91904, Israel"
+     },
+     {
+      "name": "The Institute of Biochemistry, Food and Nutrition, The Robert H Smith Faculty of Agriculture, Food and Environment, The Hebrew University, 76100 Rehovot, Israel"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nucleic Acids Research"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     10,
+     24
+    ]
+   ]
+  }
+ },
+ "garg2018": {
+  "issue": "D1",
+  "DOI": "10.1093/nar/gkx957",
+  "type": "journal-article",
+  "page": "D1210-D1216",
+  "title": [
+   "FlavorDB: a database of flavor molecules"
+  ],
+  "volume": "46",
+  "author": [
+   {
+    "given": "Neelansh",
+    "family": "Garg",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Apuroop",
+    "family": "Sethupathy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rudraksh",
+    "family": "Tuwani",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rakhi",
+    "family": "NK",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shubham",
+    "family": "Dokania",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arvind",
+    "family": "Iyer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ayushi",
+    "family": "Gupta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shubhra",
+    "family": "Agrawal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Navjot",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shubham",
+    "family": "Shukla",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kriti",
+    "family": "Kathuria",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rahul",
+    "family": "Badhwar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rakesh",
+    "family": "Kanji",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anupam",
+    "family": "Jain",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Avneet",
+    "family": "Kaur",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rashmi",
+    "family": "Nagpal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1924-6070",
+    "authenticated-orcid": false,
+    "given": "Ganesh",
+    "family": "Bagler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nucleic Acids Research"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     10,
+     20
+    ]
+   ]
+  }
+ },
+ "tuwani2019": {
+  "DOI": "10.1101/426692",
+  "title": [
+   "BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules"
+  ],
+  "author": [
+   {
+    "given": "Rudraksh",
+    "family": "Tuwani",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Somin",
+    "family": "Wadhwa",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1924-6070",
+    "authenticated-orcid": false,
+    "given": "Ganesh",
+    "family": "Bagler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     27
+    ]
+   ]
+  },
+  "type": "posted-content"
+ },
+ "elnaggar2022": {
+  "issue": "10",
+  "DOI": "10.1109/tpami.2021.3095381",
+  "type": "journal-article",
+  "page": "7112-7127",
+  "title": [
+   "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning"
+  ],
+  "volume": "44",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4998-312X",
+    "authenticated-orcid": false,
+    "given": "Ahmed",
+    "family": "Elnaggar",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Informatics, Bioinformatics &amp; Computational Biology - i12, Technical University of Munich (TUM), Garching/Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9601-3580",
+    "authenticated-orcid": false,
+    "given": "Michael",
+    "family": "Heinzinger",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Informatics, Bioinformatics &amp; Computational Biology - i12, Technical University of Munich (TUM), Garching/Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4650-6181",
+    "authenticated-orcid": false,
+    "given": "Christian",
+    "family": "Dallago",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Informatics, Bioinformatics &amp; Computational Biology - i12, Technical University of Munich (TUM), Garching/Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5115-8658",
+    "authenticated-orcid": false,
+    "given": "Ghalia",
+    "family": "Rehawi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Informatics, Bioinformatics &amp; Computational Biology - i12, Technical University of Munich (TUM), Garching/Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4976-9366",
+    "authenticated-orcid": false,
+    "given": "Yu",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Med AI Technology (Wu Xi) Ltd., Wu Xi, Jiang Su, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Llion",
+    "family": "Jones",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Google AI, Google, Mountain View, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9196-5830",
+    "authenticated-orcid": false,
+    "given": "Tom",
+    "family": "Gibbs",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NVIDIA, Santa Clara, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2095-4349",
+    "authenticated-orcid": false,
+    "given": "Tamas",
+    "family": "Feher",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NVIDIA, Santa Clara, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christoph",
+    "family": "Angerer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NVIDIA, Santa Clara, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Steinegger",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Biological Sciences, Seoul National University, Seoul, South Korea"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7770-9091",
+    "authenticated-orcid": false,
+    "given": "Debsindhu",
+    "family": "Bhowmik",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0179-8424",
+    "authenticated-orcid": false,
+    "given": "Burkhard",
+    "family": "Rost",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Informatics, Bioinformatics &amp; Computational Biology - i12, Technical University of Munich (TUM), Garching/Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ "rives2021": {
+  "issue": "15",
+  "DOI": "10.1073/pnas.2016239118",
+  "type": "journal-article",
+  "title": [
+   "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences"
+  ],
+  "volume": "118",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-2208-0796",
+    "authenticated-orcid": false,
+    "given": "Alexander",
+    "family": "Rives",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     },
+     {
+      "name": "Department of Computer Science, New York University, New York, NY 10012;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joshua",
+    "family": "Meier",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2947-6064",
+    "authenticated-orcid": false,
+    "given": "Tom",
+    "family": "Sercu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Siddharth",
+    "family": "Goyal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zeming",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, New York University, New York, NY 10012;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jason",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Demi",
+    "family": "Guo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harvard University, Cambridge, MA 02138;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Myle",
+    "family": "Ott",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C. Lawrence",
+    "family": "Zitnick",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Facebook AI Research, New York, NY 10003;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jerry",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Booth School of Business, University of Chicago, Chicago, IL 60637;"
+     },
+     {
+      "name": "Yale Law School, New Haven, CT 06511"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rob",
+    "family": "Fergus",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, New York University, New York, NY 10012;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Proceedings of the National Academy of Sciences"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     5
+    ]
+   ]
+  },
+  "article-number": "e2016239118"
+ },
+ "kapoor2023": {
+  "issue": "9",
+  "DOI": "10.1016/j.patter.2023.100804",
+  "type": "journal-article",
+  "page": "100804",
+  "title": [
+   "Leakage and the reproducibility crisis in machine-learning-based science"
+  ],
+  "volume": "4",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5695-280X",
+    "authenticated-orcid": false,
+    "given": "Sayash",
+    "family": "Kapoor",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arvind",
+    "family": "Narayanan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Patterns"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     9
+    ]
+   ]
+  },
+  "article-number": "100804"
+ },
+ "bernett2024": {
+  "issue": "8",
+  "DOI": "10.1038/s41592-024-02362-y",
+  "type": "journal-article",
+  "page": "1444-1453",
+  "title": [
+   "Guiding questions to avoid data leakage in biological machine learning applications"
+  ],
+  "volume": "21",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5812-8013",
+    "authenticated-orcid": false,
+    "given": "Judith",
+    "family": "Bernett",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8651-750X",
+    "authenticated-orcid": false,
+    "given": "David B.",
+    "family": "Blumenthal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2085-4591",
+    "authenticated-orcid": false,
+    "given": "Dominik G.",
+    "family": "Grimm",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5702-376X",
+    "authenticated-orcid": false,
+    "given": "Florian",
+    "family": "Haselbeck",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Roman",
+    "family": "Joeres",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9445-477X",
+    "authenticated-orcid": false,
+    "given": "Olga V.",
+    "family": "Kalinina",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0941-4168",
+    "authenticated-orcid": false,
+    "given": "Markus",
+    "family": "List",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nature Methods"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  }
+ },
+ "bernett2024b": {
+  "DOI": "10.14293/gof.23.40",
+  "title": [
+   "Cracking the black box of deep sequence-based protein-protein interaction prediction"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5812-8013",
+    "authenticated-orcid": false,
+    "given": "Judith",
+    "family": "Bernett",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Chair of Experimental Bioinformatics, TUM School of Life Sciences, Technical University of Munich, Freising, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8651-750X",
+    "authenticated-orcid": false,
+    "given": "David B.",
+    "family": "Blumenthal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Biomedical Network Science Lab, Department Artificial Intelligence in Biomedical Engineering, Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg, Erlangen, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0941-4168",
+    "authenticated-orcid": false,
+    "given": "Markus",
+    "family": "List",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Big Data in BioMedicine Group, Chair of Experimental Bioinformatics, TUM School of Life Sciences, Technical University of Munich, Freising, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": [
+   "Cracking the black box of deep sequence-based protein-protein interaction prediction"
+  ],
+  "type": "proceedings-article"
+ },
+ "fu2012": {
+  "issue": "23",
+  "DOI": "10.1093/bioinformatics/bts565",
+  "type": "journal-article",
+  "page": "3150-3152",
+  "title": [
+   "CD-HIT: accelerated for clustering the next-generation sequencing data"
+  ],
+  "volume": "28",
+  "author": [
+   {
+    "given": "Limin",
+    "family": "Fu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Beifang",
+    "family": "Niu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhengwei",
+    "family": "Zhu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sitao",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weizhong",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Bioinformatics"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     10,
+     11
+    ]
+   ]
+  }
+ },
+ "steinegger2017": {
+  "issue": "11",
+  "DOI": "10.1038/nbt.3988",
+  "type": "journal-article",
+  "page": "1026-1028",
+  "title": [
+   "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets"
+  ],
+  "volume": "35",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8781-9753",
+    "authenticated-orcid": false,
+    "given": "Martin",
+    "family": "Steinegger",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9642-8244",
+    "authenticated-orcid": false,
+    "given": "Johannes",
+    "family": "S\u00f6ding",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nature Biotechnology"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     10,
+     16
+    ]
+   ]
+  }
+ },
+ "angelopoulos2023": {
+  "DOI": "10.1561/9781638281597",
+  "title": [
+   "Conformal Prediction: A Gentle Introduction"
+  ],
+  "author": [
+   {
+    "given": "Anastasios N.",
+    "family": "Angelopoulos",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stephen",
+    "family": "Bates",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "monograph"
+ },
+ "niculescu2005": {
+  "DOI": "10.1145/1102351.1102430",
+  "title": [
+   "Predicting good probabilities with supervised learning"
+  ],
+  "author": [
+   {
+    "given": "Alexandru",
+    "family": "Niculescu-Mizil",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rich",
+    "family": "Caruana",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "container-title": [
+   "Proceedings of the 22nd international conference on Machine learning  - ICML '05"
+  ],
+  "page": "625-632",
+  "type": "proceedings-article"
+ },
+ "varadi2022": {
+  "issue": "D1",
+  "DOI": "10.1093/nar/gkab1061",
+  "type": "journal-article",
+  "page": "D439-D444",
+  "title": [
+   "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models"
+  ],
+  "volume": "50",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-3687-0839",
+    "authenticated-orcid": false,
+    "given": "Mihaly",
+    "family": "Varadi",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stephen",
+    "family": "Anyango",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9043-7665",
+    "authenticated-orcid": false,
+    "given": "Mandar",
+    "family": "Deshpande",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sreenath",
+    "family": "Nair",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cindy",
+    "family": "Natassia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Galabina",
+    "family": "Yordanova",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Yuan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Oana",
+    "family": "Stroe",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gemma",
+    "family": "Wood",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Agata",
+    "family": "Laydon",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Augustin",
+    "family": "\u017d\u00eddek",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tim",
+    "family": "Green",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kathryn",
+    "family": "Tunyasuvunakool",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stig",
+    "family": "Petersen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "John",
+    "family": "Jumper",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ellen",
+    "family": "Clancy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard",
+    "family": "Green",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ankur",
+    "family": "Vora",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mira",
+    "family": "Lutfi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Figurnov",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Cowie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicole",
+    "family": "Hobbs",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pushmeet",
+    "family": "Kohli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gerard",
+    "family": "Kleywegt",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8314-8497",
+    "authenticated-orcid": false,
+    "given": "Ewan",
+    "family": "Birney",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Demis",
+    "family": "Hassabis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DeepMind, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8439-5964",
+    "authenticated-orcid": false,
+    "given": "Sameer",
+    "family": "Velankar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nucleic Acids Research"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     11,
+     17
+    ]
+   ]
+  }
+ },
+ "mcnutt2021": {
+  "DOI": "10.26434/chemrxiv.13578140.v1",
+  "title": [
+   "GNINA 1.0: Molecular Docking with Deep Learning"
+  ],
+  "author": [
+   {
+    "given": "Andrew",
+    "family": "McNutt",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Paul",
+    "family": "Francoeur",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Rishal",
+    "family": "Aggarwal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Tomohide",
+    "family": "Masuda",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2845-3410",
+    "authenticated-orcid": false,
+    "given": "Rocco",
+    "family": "Meli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Ragoza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jocelyn",
+    "family": "Sunseri",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6892-6614",
+    "authenticated-orcid": false,
+    "given": "David",
+    "family": "Koes",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Pittsburgh",
+      "place": [
+       "United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     17
+    ]
+   ]
+  },
+  "type": "posted-content"
+ },
+ "trott2010": {
+  "issue": "2",
+  "DOI": "10.1002/jcc.21334",
+  "type": "journal-article",
+  "page": "455-461",
+  "title": [
+   "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading"
+  ],
+  "volume": "31",
+  "author": [
+   {
+    "given": "Oleg",
+    "family": "Trott",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arthur J.",
+    "family": "Olson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Computational Chemistry"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     6,
+     4
+    ]
+   ]
+  }
+ },
+ "quiroga2016": {
+  "issue": "5",
+  "DOI": "10.1371/journal.pone.0155183",
+  "type": "journal-article",
+  "page": "e0155183",
+  "title": [
+   "Vinardo: A Scoring Function Based on Autodock Vina Improves Scoring, Docking, and Virtual Screening"
+  ],
+  "volume": "11",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5015-0531",
+    "authenticated-orcid": true,
+    "given": "Rodrigo",
+    "family": "Quiroga",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marcos A.",
+    "family": "Villarreal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "PLOS ONE"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     5,
+     12
+    ]
+   ]
+  }
+ },
+ "morris2009": {
+  "issue": "16",
+  "DOI": "10.1002/jcc.21256",
+  "type": "journal-article",
+  "page": "2785-2791",
+  "title": [
+   "AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility"
+  ],
+  "volume": "30",
+  "author": [
+   {
+    "given": "Garrett M.",
+    "family": "Morris",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ruth",
+    "family": "Huey",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Lindstrom",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michel F.",
+    "family": "Sanner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard K.",
+    "family": "Belew",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David S.",
+    "family": "Goodsell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arthur J.",
+    "family": "Olson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Computational Chemistry"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     4,
+     27
+    ]
+   ]
+  }
+ },
+ "pantsar2018": {
+  "issue": "8",
+  "DOI": "10.3390/molecules23081899",
+  "type": "journal-article",
+  "page": "1899",
+  "title": [
+   "Binding Affinity via Docking: Fact and Fiction"
+  ],
+  "volume": "23",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0369-2909",
+    "authenticated-orcid": false,
+    "given": "Tatu",
+    "family": "Pantsar",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Pharmacy, University of Eastern Finland, P.O. BOX 1627, 70211 Kuopio, Finland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4196-4204",
+    "authenticated-orcid": false,
+    "given": "Antti",
+    "family": "Poso",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Pharmacy, University of Eastern Finland, P.O. BOX 1627, 70211 Kuopio, Finland"
+     },
+     {
+      "name": "Department of Internal Medicine VIII, University Hospital T\u00fcbingen, Otfried-M\u00fcller-Strasse 14, 72076 T\u00fcbingen, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Molecules"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     7,
+     30
+    ]
+   ]
+  }
+ },
+ "sharma2021": {
+  "issue": "4",
+  "DOI": "10.1093/bib/bbaa294",
+  "type": "journal-article",
+  "title": [
+   "AlgPred 2.0: an improved method for predicting allergenic proteins and mapping of IgE epitopes"
+  ],
+  "volume": "22",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1765-3644",
+    "authenticated-orcid": false,
+    "given": "Neelam",
+    "family": "Sharma",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1358-292X",
+    "authenticated-orcid": false,
+    "given": "Sumeet",
+    "family": "Patiyal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0400-2084",
+    "authenticated-orcid": false,
+    "given": "Anjali",
+    "family": "Dhall",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6426-7124",
+    "authenticated-orcid": false,
+    "given": "Akshara",
+    "family": "Pande",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8613-0647",
+    "authenticated-orcid": false,
+    "given": "Chakit",
+    "family": "Arora",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8902-2876",
+    "authenticated-orcid": false,
+    "given": "Gajendra P S",
+    "family": "Raghava",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Briefings in Bioinformatics"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     17
+    ]
+   ]
+  },
+  "article-number": "bbaa294"
+ },
+ "olsen2004": {
+  "issue": "6",
+  "DOI": "10.1074/mcp.t400003-mcp200",
+  "type": "journal-article",
+  "page": "608-614",
+  "title": [
+   "Trypsin Cleaves Exclusively C-terminal to Arginine and Lysine Residues"
+  ],
+  "volume": "3",
+  "author": [
+   {
+    "given": "Jesper V.",
+    "family": "Olsen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shao-En",
+    "family": "Ong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthias",
+    "family": "Mann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Molecular &amp; Cellular Proteomics"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     6
+    ]
+   ]
+  }
+ },
+ "rawlings2018": {
+  "issue": "D1",
+  "DOI": "10.1093/nar/gkx1134",
+  "type": "journal-article",
+  "page": "D624-D632",
+  "title": [
+   "The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 and a comparison with peptidases in the PANTHER database"
+  ],
+  "volume": "46",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5557-7665",
+    "authenticated-orcid": false,
+    "given": "Neil D",
+    "family": "Rawlings",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6082-4437",
+    "authenticated-orcid": false,
+    "given": "Alan J",
+    "family": "Barrett",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paul D",
+    "family": "Thomas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaosong",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6982-4660",
+    "authenticated-orcid": false,
+    "given": "Alex",
+    "family": "Bateman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8626-2148",
+    "authenticated-orcid": false,
+    "given": "Robert D",
+    "family": "Finn",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nucleic Acids Research"
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     14
+    ]
+   ]
+  }
+ }
+}

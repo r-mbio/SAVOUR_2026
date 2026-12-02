@@ -1,0 +1,23 @@
+{
+  "train_size": 400,
+  "val_size": 134,
+  "test_size": 134,
+  "train_pos": 100,
+  "val_pos": 34,
+  "test_pos": 33,
+  "val_threshold": 0.46,
+  "val_f1": 0.47863247863247865,
+  "test_metrics": {
+    "threshold": 0.46,
+    "precision": 0.3466666666666667,
+    "recall": 0.7878787878787878,
+    "f1": 0.48148148148148145
+  },
+  "model_meta": {
+    "threshold": 0.53,
+    "val_f1": 0.5882352941176471,
+    "n_pos": 96,
+    "n_neg": 300,
+    "version": "stacked_v1"
+  }
+}

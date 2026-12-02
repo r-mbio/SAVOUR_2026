@@ -1,0 +1,219 @@
+sequence,label,casr_active,gamma_glu,source,reference
+EEK,kokumi,True,False,soy hydrolysate,Kuroda2012
+ESE,kokumi,True,False,soy hydrolysate,Kuroda2012
+EEGSK,kokumi,True,False,soy hydrolysate,Kuroda2012
+ELSK,kokumi,True,False,soy hydrolysate,Kuroda2012
+EVGGK,kokumi,True,False,soy hydrolysate,Kuroda2012
+QEEGSK,kokumi,False,False,soy hydrolysate,Kuroda2012
+DELDFE,kokumi,False,False,casein hydrolysate,Nishimura2016
+EEGEEK,kokumi,False,False,wheat hydrolysate,Winkel2008
+EEGSE,kokumi,False,False,soy hydrolysate,Kuroda2012
+EEGSK,kokumi,True,False,soy hydrolysate,Kuroda2012
+EEGSEK,kokumi,False,False,soy hydrolysate,Kuroda2012
+EELK,kokumi,True,False,soy hydrolysate,Kuroda2012
+EEMK,kokumi,True,False,soy hydrolysate,Kuroda2012
+EEVK,kokumi,True,False,soy hydrolysate,Kuroda2012
+AGFAGDDAPR,Kokumi,,,,
+AGLQFPVGR,Kokumi,,,,
+AL,Kokumi,,,,
+ALASLDGEFKG,Kokumi,,,,
+ASLDGEFKG,Kokumi,,,,
+AV,Kokumi,,,,
+AY,Kokumi,,,,
+CALTP,Kokumi,,,,
+CGV,Kokumi,,,,
+CHANTERELLES,Kokumi,,,,
+CHEMICAL,Kokumi,,,,
+CKEVVRNANE,Kokumi,,,,
+CMT,Kokumi,,,,
+CPR,Kokumi,,,,
+DAGVIAGLNVLR,Kokumi,,,,
+DAWP,Kokumi,,,,
+DEDEQPRPIP,Kokumi,,,,
+DEGEQPRPFP,Kokumi,,,,
+DFE,Kokumi,,,,
+DFKREP,Kokumi,,,,
+DGFP,Kokumi,,,,
+DL,Kokumi,,,,
+DP,Kokumi,,,,
+DPLRGGYY,Kokumi,,,,
+DPLRYM,Kokumi,,,,
+DREKFDE,Kokumi,,,,
+EELNVPG,Kokumi,,,,
+EGF,Kokumi,,,,
+EHAMLN,Kokumi,,,,
+ESLPALP,Kokumi,,,,
+ESTER,Kokumi,,,,
+EVGYGY,Kokumi,,,,
+EY,Kokumi,,,,
+FE,Kokumi,,,,
+FQ,Kokumi,,,,
+FT,Kokumi,,,,
+FTKK,Kokumi,,,,
+GARLIC,Kokumi,,,,
+GC,Kokumi,,,,
+GHGD,Kokumi,,,,
+GL,Kokumi,,,,
+GLPD,Kokumi,,,,
+GP,Kokumi,,,,
+GPDPLRYM,Kokumi,,,,
+GPVRGPFP,Kokumi,,,,
+HERRING,Kokumi,,,,
+HFR,Kokumi,,,,
+HLQLAIR,Kokumi,,,,
+IE,Kokumi,,,,
+IQ,Kokumi,,,,
+IQKEDVPSERY,Kokumi,,,,
+IT,Kokumi,,,,
+IV,Kokumi,,,,
+KDLFDPVIQD,Kokumi,,,,
+KDQP,Kokumi,,,,
+KEDVPSERY,Kokumi,,,,
+KGDEESLA,Kokumi,,,,
+KGRYER,Kokumi,,,,
+KSQAKEVK,Kokumi,,,,
+LA,Kokumi,,,,
+LAGE,Kokumi,,,,
+LC,Kokumi,,,,
+LCF,Kokumi,,,,
+LCR,Kokumi,,,,
+LE,Kokumi,,,,
+LK,Kokumi,,,,
+LM,Kokumi,,,,
+LP,Kokumi,,,,
+LQ,Kokumi,,,,
+LT,Kokumi,,,,
+LV,Kokumi,,,,
+LVG,Kokumi,,,,
+LW,Kokumi,,,,
+LY,Kokumi,,,,
+LYER,Kokumi,,,,
+MILK,Kokumi,,,,
+MTTFTW,Kokumi,,,,
+NGGLQ,Kokumi,,,,
+NSLEGEFKG,Kokumi,,,,
+PE,Kokumi,,,,
+PEH,Kokumi,,,,
+PEPTIDES,Kokumi,,,,
+PGGVRNG,Kokumi,,,,
+PGPAGPAGP,Kokumi,,,,
+PVARMCR,Kokumi,,,,
+RGENESEEEGAIVT,Kokumi,,,,
+RPHR,Kokumi,,,,
+RPLGNC,Kokumi,,,,
+RWDGRG,Kokumi,,,,
+SALT,Kokumi,,,,
+SEEDS,Kokumi,,,,
+SYNTHESIS,Kokumi,,,,
+TEA,Kokumi,,,,
+TESSSE,Kokumi,,,,
+TLRRCM,Kokumi,,,,
+TPDFVR,Kokumi,,,,
+TPELLH,Kokumi,,,,
+VC,Kokumi,,,,
+VDGR,Kokumi,,,,
+VE,Kokumi,,,,
+VGPDDDEKSW,Kokumi,,,,
+VM,Kokumi,,,,
+VPNSAEER,Kokumi,,,,
+VPYGPARDMP,Kokumi,,,,
+VRGPFP,Kokumi,,,,
+VRST,Kokumi,,,,
+VRSY,Kokumi,,,,
+VVTNPSRPW,Kokumi,,,,
+WDDMEK,Kokumi,,,,
+WVNEEDHL,Kokumi,,,,
+YE,Kokumi,,,,
+YGDG,Kokumi,,,,
+YGGTPPFV,Kokumi,,,,
+YKCKDGDLR,Kokumi,,,,
+YPVEPFTER,Kokumi,,,,
+EG,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVV,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+PEV,kokumi,,,"meat, fish, dairy, egg",https://doi.org/10.1021/acs.jafc.9b00905
+EVP,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVT,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVD,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVN,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVH,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVE,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVQ,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVK,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVR,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVS,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVC,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVF,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EE,kokumi,,,"bean,enzymatic Synthesis",https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+EEE,kokumi,,,bean,https://doi.org/10.1016/j.tifs.2019.07.022
+ELL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+ENL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EEL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EFL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EVL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+ETL,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+AH,kokumi,,,soybean,https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f9
+LL,kokumi,,,enzymatic Synthesis,https://doi.org/10.1021/acs.jafc.1c06965
+EAK,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+NL,kokumi,,,enzymatic Synthesis,https://doi.org/10.1021/acs.jafc.2c00530
+ETG,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+ET,kokumi,,,chemical synthesis,https://doi.org/10.1016/j.foodchem.2020.128018
+SL,kokumi,,,onion,https://doi.org/10.1271/bbb.58.108
+ELCLC,kokumi,,,"chive, ramson, leek, onions",https://www.surechembl.org/document/US-20110104351-A1
+SLLSLLELCLEL,kokumi,,,"chive, ramson, leek, onions",https://www.surechembl.org/document/US-20110104351-A1
+SLSL,kokumi,,,"chive, ramson, leek, onions",https://www.surechembl.org/document/US-20110104351-A1
+EAI,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EIK,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EIM,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+EIG,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EVM,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EEEE,kokumi,,,bean,https://doi.org/10.1016/j.tifs.2019.07.022
+ER,kokumi,,,chemical synthesis,https://doi.org/10.1016/j.foodchem.2020.128018
+EN,kokumi,,,chemical synthesis,https://doi.org/10.1016/j.foodchem.2020.128018
+EPS,kokumi,,,compute,https://doi.org/10.1016/j.foodres.2022.111932
+EPA,kokumi,,,"compute,chemical synthesis",https://doi.org/10.1016/j.foodres.2022.111932;https://doi.org/10.1074/jbc.M109.029165
+EEEEEF,kokumi,,,bean,https://doi.org/10.1016/j.tifs.2019.07.022
+EEEY,kokumi,,,enzymatic Synthesis,https://doi.org/10.1002/fsn3.1845
+EEEEF,kokumi,,,bean,https://doi.org/10.1016/j.tifs.2019.07.022
+EEY,kokumi,,,enzymatic Synthesis,https://doi.org/10.1002/fsn3.1845
+EEEF,kokumi,,,"bean,enzymatic Synthesis",https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+EEF,kokumi,,,"bean,enzymatic Synthesis",https://doi.org/10.1016/j.tifs.2019.07.022;https://doi.org/10.1002/fsn3.1845
+ESY,kokumi,,,peanut meal,https://doi.org/10.1021/acs.jafc.3c01467
+ES,kokumi,,,chemical synthesis,https://doi.org/10.1074/jbc.M109.029165
+EC,kokumi,,,soybeans,https://doi.org/10.1002/jsfa.10626
+PC,kokumi,,,bovine bone marrow extracts,https://doi.org/10.1111/ijfs.13893
+EK,kokumi,,,shrimp,https://zgtw.cbpt.cnki.net/WKC/WebPublication/paperDigest.aspx?paperID=a781d821-0d6d-4607-9974-a7397885a4f13
+EFSLT,kokumi,,,,
+KCC,kokumi,,,,
+MMEGM,kokumi,,,,
+YM,kokumi,,,,
+IDM,kokumi,,,,
+SN,kokumi,,,,
+SIHRNLII,kokumi,,,,
+TI,kokumi,,,,
+QCM,kokumi,,,,
+NI,kokumi,,,,
+WWTMK,kokumi,,,,
+VNT,kokumi,,,,
+WV,kokumi,,,,
+SPR,kokumi,,,,
+DS,kokumi,,,,
+GKRID,kokumi,,,,
+EDVHTK,kokumi,,,,
+EVGH,kokumi,,,,
+WMERET,kokumi,,,,
+ERGLACMC,kokumi,,,,
+FLRMD,kokumi,,,,
+DSAV,kokumi,,,,
+VH,kokumi,,,,
+IFTS,kokumi,,,,
+MRRRHTS,kokumi,,,,
+HP,kokumi,,,,
+EEIVF,kokumi,,,,
+CLN,kokumi,,,,
+TV,kokumi,,,,
+SSRM,kokumi,,,,
+VRF,kokumi,,,,
+TPVMAEK,kokumi,,,,
+VFLR,kokumi,,,,
+SKW,kokumi,,,,
+IHNSLPQN,kokumi,False,False,ci3c01728_si_001_TableS7,https://doi.org/10.1021/acs.jafc.1c01728

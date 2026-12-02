@@ -1,0 +1,35 @@
+{
+ "note": "Sequence-compatibility (pharmacophore) score on taste_master peptides not used to choose its weight. Rules were written with knowledge of the taste literature: not an independent validation.",
+ "tasks": {
+  "umami": {
+   "receptor": "t1r1_t1r3",
+   "n_pos": 485,
+   "n_neg": 223,
+   "auc": 0.752,
+   "ci": [
+    0.719,
+    0.78
+   ],
+   "length_only_auc": 0.607,
+   "length_only_ci": [
+    0.561,
+    0.654
+   ]
+  },
+  "bitter": {
+   "receptor": "t2r",
+   "n_pos": 340,
+   "n_neg": 352,
+   "auc": 0.56,
+   "ci": [
+    0.518,
+    0.601
+   ],
+   "length_only_auc": 0.529,
+   "length_only_ci": [
+    0.487,
+    0.571
+   ]
+  }
+ }
+}

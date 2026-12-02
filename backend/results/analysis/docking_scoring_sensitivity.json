@@ -1,0 +1,570 @@
+{
+ "protocol": "Does the docking negative result depend on the scoring function?\n\nThe same peptides as the enrichment test (scripts/docking_enrichment.py: 40 actives and 40 length-matched inactives for each of four receptor/reference sets, peptides of 2-5 residues,\nseeded) are docked into the same pockets with GNINA under four empirical scoring functions: its default, Vina, Vinardo and AutoDock4. For each, the AUC (95 % bootstrap interval) for\nseparating actives from inactives is reported for the binding-energy score (more negative = better), the ligand efficiency (energy per heavy atom) and the CNN affinity that GNINA\nadds by rescoring; peptide length is the control. The training table has changed since the first enrichment run (label repair), so the peptide set here is the current one and the\ndefault-scoring row is re-run on it, so that all four scoring functions are compared on identical peptides.\n\n  python scripts/docking_scoring_sensitivity.py [--n 40] [--workers 6]\nWrites results/analysis/docking_scoring_sensitivity.json and .md",
+ "n_unique_docks": 311,
+ "scorings": {
+  "GNINA default": {
+   "docked": 310,
+   "sets": {
+    "casr|kokumi|random": {
+     "binding energy": {
+      "auc": 0.598125,
+      "ci": [
+       0.471859375,
+       0.7169218749999998
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.55625,
+      "ci": [
+       0.429984375,
+       0.676890625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.51875,
+      "ci": [
+       0.38685937499999995,
+       0.6525312499999998
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.39184375000000005,
+       0.617515625
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|verified": {
+     "binding energy": {
+      "auc": 0.568125,
+      "ci": [
+       0.43873437499999995,
+       0.69875
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.43312500000000004,
+      "ci": [
+       0.30935937499999994,
+       0.558765625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.566875,
+      "ci": [
+       0.44000000000000006,
+       0.685
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3815625,
+       0.6199999999999999
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|random": {
+     "binding energy": {
+      "auc": 0.5621794871794872,
+      "ci": [
+       0.43200320512820517,
+       0.6891346153846152
+      ],
+      "n": 79
+     },
+     "ligand efficiency": {
+      "auc": 0.46474358974358976,
+      "ci": [
+       0.3410096153846154,
+       0.5929647435897435
+      ],
+      "n": 79
+     },
+     "CNN affinity": {
+      "auc": 0.4602564102564103,
+      "ci": [
+       0.3294871794871795,
+       0.5923237179487177
+      ],
+      "n": 79
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3784296875,
+       0.6190859374999998
+      ],
+      "n": 80
+     }
+    },
+    "t2r|bitter|verified": {
+     "binding energy": {
+      "auc": 0.5650000000000001,
+      "ci": [
+       0.43875,
+       0.6881562499999999
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.5646875,
+      "ci": [
+       0.44185937499999994,
+       0.6875078124999999
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.5331250000000001,
+      "ci": [
+       0.40493749999999995,
+       0.658765625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3821640625,
+       0.615015625
+      ],
+      "n": 80
+     }
+    }
+   }
+  },
+  "Vina": {
+   "docked": 311,
+   "sets": {
+    "casr|kokumi|random": {
+     "binding energy": {
+      "auc": 0.598125,
+      "ci": [
+       0.471859375,
+       0.7169218749999998
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.55625,
+      "ci": [
+       0.429984375,
+       0.676890625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.51875,
+      "ci": [
+       0.38685937499999995,
+       0.6525312499999998
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.39184375000000005,
+       0.617515625
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|verified": {
+     "binding energy": {
+      "auc": 0.568125,
+      "ci": [
+       0.43873437499999995,
+       0.69875
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.43312500000000004,
+      "ci": [
+       0.30935937499999994,
+       0.558765625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.566875,
+      "ci": [
+       0.44000000000000006,
+       0.685
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3815625,
+       0.6199999999999999
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|random": {
+     "binding energy": {
+      "auc": 0.55625,
+      "ci": [
+       0.421859375,
+       0.6893906249999999
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.46,
+      "ci": [
+       0.32999999999999996,
+       0.58875
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.4675,
+      "ci": [
+       0.348125,
+       0.600015625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3784296875,
+       0.6190859374999998
+      ],
+      "n": 80
+     }
+    },
+    "t2r|bitter|verified": {
+     "binding energy": {
+      "auc": 0.5650000000000001,
+      "ci": [
+       0.43875,
+       0.6881562499999999
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.5646875,
+      "ci": [
+       0.44185937499999994,
+       0.6875078124999999
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.5331250000000001,
+      "ci": [
+       0.40493749999999995,
+       0.658765625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3821640625,
+       0.615015625
+      ],
+      "n": 80
+     }
+    }
+   }
+  },
+  "Vinardo": {
+   "docked": 311,
+   "sets": {
+    "casr|kokumi|random": {
+     "binding energy": {
+      "auc": 0.576875,
+      "ci": [
+       0.4525,
+       0.6993750000000001
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.5528125,
+      "ci": [
+       0.4256015625,
+       0.6768749999999999
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.5525,
+      "ci": [
+       0.41748437499999996,
+       0.6806406249999999
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.39184375000000005,
+       0.617515625
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|verified": {
+     "binding energy": {
+      "auc": 0.629375,
+      "ci": [
+       0.508734375,
+       0.7512500000000001
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.490625,
+      "ci": [
+       0.366875,
+       0.621265625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.545625,
+      "ci": [
+       0.415625,
+       0.669390625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3815625,
+       0.6199999999999999
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|random": {
+     "binding energy": {
+      "auc": 0.57625,
+      "ci": [
+       0.44062500000000004,
+       0.696875
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.49749999999999994,
+      "ci": [
+       0.3662500000000001,
+       0.625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.41750000000000004,
+      "ci": [
+       0.29873437499999994,
+       0.5543906249999999
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3784296875,
+       0.6190859374999998
+      ],
+      "n": 80
+     }
+    },
+    "t2r|bitter|verified": {
+     "binding energy": {
+      "auc": 0.47750000000000004,
+      "ci": [
+       0.35123437499999993,
+       0.607515625
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.5387500000000001,
+      "ci": [
+       0.41309375,
+       0.671875
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.6125,
+      "ci": [
+       0.49312500000000004,
+       0.726875
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3821640625,
+       0.615015625
+      ],
+      "n": 80
+     }
+    }
+   }
+  },
+  "AutoDock4": {
+   "docked": 310,
+   "sets": {
+    "casr|kokumi|random": {
+     "binding energy": {
+      "auc": 0.5125,
+      "ci": [
+       0.385609375,
+       0.64125
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.5275,
+      "ci": [
+       0.404984375,
+       0.653125
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.51125,
+      "ci": [
+       0.384359375,
+       0.63625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.39184375000000005,
+       0.617515625
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|verified": {
+     "binding energy": {
+      "auc": 0.5794871794871795,
+      "ci": [
+       0.45705128205128204,
+       0.7019391025641025
+      ],
+      "n": 79
+     },
+     "ligand efficiency": {
+      "auc": 0.5019230769230769,
+      "ci": [
+       0.3724198717948718,
+       0.6346153846153846
+      ],
+      "n": 79
+     },
+     "CNN affinity": {
+      "auc": 0.5243589743589744,
+      "ci": [
+       0.3948397435897436,
+       0.6525801282051281
+      ],
+      "n": 79
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3815625,
+       0.6199999999999999
+      ],
+      "n": 80
+     }
+    },
+    "t1r1_t1r3|umami|random": {
+     "binding energy": {
+      "auc": 0.56375,
+      "ci": [
+       0.43935937499999994,
+       0.6894218749999999
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.46749999999999997,
+      "ci": [
+       0.338671875,
+       0.59875
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.45,
+      "ci": [
+       0.32875,
+       0.576265625
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3784296875,
+       0.6190859374999998
+      ],
+      "n": 80
+     }
+    },
+    "t2r|bitter|verified": {
+     "binding energy": {
+      "auc": 0.4775,
+      "ci": [
+       0.35060937499999995,
+       0.603125
+      ],
+      "n": 80
+     },
+     "ligand efficiency": {
+      "auc": 0.55625,
+      "ci": [
+       0.429375,
+       0.675015625
+      ],
+      "n": 80
+     },
+     "CNN affinity": {
+      "auc": 0.59875,
+      "ci": [
+       0.47185937499999997,
+       0.718125
+      ],
+      "n": 80
+     },
+     "length (control)": {
+      "auc": 0.5,
+      "ci": [
+       0.3821640625,
+       0.615015625
+      ],
+      "n": 80
+     }
+    }
+   }
+  }
+ }
+}

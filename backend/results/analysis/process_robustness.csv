@@ -1,0 +1,22 @@
+run,reported_process,share_reported_stays_top,most_frequent_top_process,share_most_frequent,share_single_enzyme_top,n_distinct_top_processes,top_if_cost_ignored,top_if_cost_dominates,max_tier_in_reported,enzymes_in_top_ge_90pct
+negative_beta_casein_P02666,alcalase,1.0,alcalase,1.0,1.0,1,alcalase,alcalase,1,alcalase
+positive_2S_albumin_P19594,ficin + papain,0.549,ficin + papain,0.549,0.451,3,ficin + papain,alcalase,2,
+bovine_muscle__brothy,bromelain + neutrase + papain,1.0,bromelain + neutrase + papain,1.0,0.0,1,bromelain + neutrase + papain,bromelain + neutrase + papain,1,"papain,neutrase,bromelain"
+bovine_muscle__meaty,aspergillus_oryzae_protease + neutrase + papain,1.0,aspergillus_oryzae_protease + neutrase + papain,1.0,0.0,1,aspergillus_oryzae_protease + neutrase + papain,aspergillus_oryzae_protease + neutrase + papain,1,"papain,aspergillus_oryzae_protease,neutrase"
+bovine_muscle__umami_kokumi,alcalase + glutaminase + neutrase,0.99,alcalase + glutaminase + neutrase,0.99,0.01,2,alcalase + glutaminase + neutrase,alcalase + glutaminase + neutrase,2,"alcalase,glutaminase,neutrase"
+milk__kokumi,papain,0.838,papain,0.838,0.838,3,papain,papain,1,papain
+milk__umami_kokumi,aspergillus_oryzae_protease + ficin + glutaminase,0.737,aspergillus_oryzae_protease + ficin + glutaminase,0.737,0.023,4,aspergillus_oryzae_protease + ficin + glutaminase,ficin + papain,2,ficin
+mushroom__meaty,bromelain,0.357,bromelain,0.357,0.661,4,bromelain,papain,1,
+mushroom__umami,neutrase + papain,0.855,neutrase + papain,0.855,0.0,2,aspergillus_oryzae_protease + glutaminase + neutrase,neutrase + papain,1,neutrase
+pea_storage__mouthfulness,papain,1.0,papain,1.0,1.0,1,papain,papain,1,papain
+pea_storage__umami_kokumi,trypsin,0.759,trypsin,0.759,0.932,3,trypsin,papain,2,
+rice__umami_kokumi,aspergillus_oryzae_protease + glutaminase + papain,0.423,aspergillus_oryzae_protease + glutaminase + papain,0.423,0.366,3,aspergillus_oryzae_protease + glutaminase,papain,2,
+salmon__brothy,ficin + neutrase + papain,0.979,ficin + neutrase + papain,0.979,0.002,4,aspergillus_oryzae_protease + ficin + neutrase,ficin + neutrase + papain,2,"papain,ficin,neutrase"
+salmon__umami,aspergillus_oryzae_protease + glutaminase + neutrase,0.8,aspergillus_oryzae_protease + glutaminase + neutrase,0.8,0.0,3,aspergillus_oryzae_protease + glutaminase + neutrase,glutaminase + neutrase + papain,2,"neutrase,glutaminase"
+soy__umami_kokumi,aspergillus_oryzae_protease + ficin + glutaminase,0.888,aspergillus_oryzae_protease + ficin + glutaminase,0.888,0.015,3,aspergillus_oryzae_protease + ficin + glutaminase,ficin + glutaminase + papain,2,"ficin,glutaminase"
+soy_storage__kokumi,papain,0.609,papain,0.609,1.0,2,trypsin,papain,1,
+soy_storage__umami,ficin,0.876,ficin,0.876,0.877,3,ficin,ficin + neutrase,2,ficin
+soy_storage__umami_kokumi,bromelain + ficin + neutrase,0.89,bromelain + ficin + neutrase,0.89,0.11,2,aspergillus_oryzae_protease + ficin + neutrase,bromelain + ficin + neutrase,2,ficin
+wheat__kokumi,bromelain,0.578,bromelain,0.578,0.578,2,aspergillus_oryzae_protease + glutaminase,bromelain,1,
+wheat_gluten__kokumi,papain,0.418,trypsin,0.532,0.951,3,trypsin,papain,1,
+wheat_gluten__umami,neutrase,1.0,neutrase,1.0,1.0,1,neutrase,neutrase,1,neutrase
